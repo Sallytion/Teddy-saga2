@@ -1,484 +1,217 @@
 "id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
-"li-4481003631","linkedin","https://www.linkedin.com/jobs/view/4481003631","","Senior Platform Software Engineer","Oracle","Noida, Uttar Pradesh, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/oracle","","","","","","","","","","","",""
-"li-4496415384","linkedin","https://www.linkedin.com/jobs/view/4496415384","","Fullstack Software Engineer (Remote)","Joblet-AI","Hyderabad, Telangana, India","2026-12-06","","","","","","",True,"","","","","","","https://www.linkedin.com/company/joblet-ai","","","","","","","","","","","",""
-"li-4481005468","linkedin","https://www.linkedin.com/jobs/view/4481005468","","Senior Platform Software Engineer","Oracle","Hyderabad, Telangana, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/oracle","","","","","","","","","","","",""
-"li-4498000631","linkedin","https://www.linkedin.com/jobs/view/4498000631","","Specialist - Java Developer","Nasdaq","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/nasdaq","","","","","","","","","","","",""
-"li-4498000632","linkedin","https://www.linkedin.com/jobs/view/4498000632","","Full Stack Developer – Java, Angular/React, AWS, DevOps","Nasdaq","Mumbai, Maharashtra, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/nasdaq","","","","","","","","","","","",""
-"li-4496412593","linkedin","https://www.linkedin.com/jobs/view/4496412593","","Frontend Developer","VLYX Media","Mumbai, Maharashtra, India","2026-12-06","fulltime","","","","","",False,"entry level","","","","**Company Description**
-VLYX Media is a full-service influencer marketing and talent management firm that helps brands drive measurable impact through digital storytelling and strategic collaborations. The company designs and executes data-driven influencer campaigns across YouTube, Instagram, and emerging platforms, connecting brands with highly relevant audiences. VLYX Media works closely with leading creators and top-tier brands to build scalable collaborations, performance-led campaigns, and creative strategies that translate engagement into business growth. The team is driven by the belief that true influence is rooted in authentic connections, creative impact, and clear results. Backed by early-stage institutional capital, VLYX Media is currently focused on scaling operations across India.
+"li-4498027566","linkedin","https://www.linkedin.com/jobs/view/4498027566","","Software Engineer – Platform Sustainment & Modernization (ICB2)","Broadcom","Greater Hyderabad Area","2026-12-07","fulltime","","","","","",False,"mid-senior level","","","","**Job Description:**
+**Focus:**
+Full-Stack Remediation, Platform Health & AI-Augmented Velocity
   
-**Role Description**
-As a Frontend Developer at VLYX Media, you will build and maintain user-facing interfaces for web applications that support influencer campaigns, talent management workflows, and brand collaborations. In this full-time remote role, you will implement responsive layouts, optimize performance, and ensure cross-browser compatibility while working closely with designers, backend developers, and marketing teams. Your day-to-day activities will include translating UI/UX designs into clean, maintainable code, integrating frontend components with backend APIs, and troubleshooting issues to improve reliability and user experience. You will contribute to code reviews, documentation, and continuous improvement of the frontend architecture and development processes.
   
+**Location:**
+Hyderabad, India
+  
+  
+**The Mission**
+At Rally, sustainment is not about passive bug-triage or repetitive maintenance—it is where real engineering mastery is forged. We are transforming how enterprise systems stay fast, clean, and reliable by integrating frontier AI developer tooling (Claude Code, Gemini, Copilot, and MCP) directly into our day-to-day engineering workflows.
+  
+  
+As a
+**Software Engineer (ICB2)**
+based in Hyderabad, you will be a core contributor to our global platform health and stability initiatives. You will work across modern Java services and React user interfaces to diagnose tricky production issues, safely refactor existing code, expand automated test coverage, and modernize legacy workflows. We are looking for an ambitious, intellectually curious engineer who embraces modern AI-assisted development tools to learn complex codebases quickly, isolate bugs in minutes, and deliver dependable, production-grade solutions.
+  
+  
+**What You Will Do**
+
+* Deliver High-Impact Production Fixes: Investigate, debug, and resolve defects across our full-stack ecosystem (Java backend, React frontend). Deliver well-tested, clean, and maintainable code patches.
+* Accelerate Discovery with Modern AI Tooling: Leverage AI coding assistants (Claude Code, Gemini, GitHub Copilot) to rapidly trace complex cross-file dependencies, understand unfamiliar code paths, analyze log traces, and draft targeted regression test suites.
+* Proactive Codebase Modernization: Identify brittle components and technical debt during everyday work. Refactor legacy routines, update obsolete patterns, and write comprehensive unit and integration tests to prevent regression.
+* Database Query & Data Layer Debugging: Analyze PostgreSQL query performance, debug data serialization and API payload issues, and ensure transactional consistency across application services.
+* Collaborate Globally: Partner in high-bandwidth, daily syncs and structured handoffs with US-based engineering teams, ensuring continuous operational coverage and shared technical standards.
+* Ship via Modern CI/CD Pipelines: Package and test services using Docker, maintain automated builds in Jenkins, and gain hands-on production troubleshooting experience in containerized Kubernetes and Google Cloud Platform (GCP) environments.
+
+**What You Bring To The Team**
+
+* Core Engineering Foundation
+* Backend Development (Java): Solid hands-on experience building, debugging, and maintaining backend applications in modern Java (object-oriented design, RESTful APIs, data structures, and multithreading fundamentals).
+* Frontend Development (React): Hands-on experience building and debugging responsive UIs with modern React (hooks, component lifecycle, state management, and API integration).
+* Relational Databases (PostgreSQL): Practical experience writing, analyzing, and optimizing SQL queries, understanding indexes, and debugging relational database interactions.
+* Container & Build Basics: Hands-on experience with Docker for local development and containerization, alongside practical exposure to automated CI/CD workflows (Jenkins, automated test runners, and structured configuration schemas).
+* The AI-Forward Multiplier
+* AI-Assisted Engineering: Demonstrated habit of using tools like Claude Code, Gemini, or GitHub Copilot to speed up bug isolation, generate test fixtures, and navigate unfamiliar code repositories.
+* Curiosity for Emerging Standards: Eagerness to explore next-generation tooling like the Model Context Protocol (MCP) to connect IDEs with deep project context.
+* Rigorous Verification Mindset: Sound engineering judgment to critically inspect and validate AI-generated suggestions, verifying logic against business rules, performance standards, and security best practices before merging.
+* Cloud & Infrastructure Awareness
+* Foundational exposure to cloud-native platforms (GCP preferred) and an understanding of Kubernetes concepts (pods, deployments, services, and log inspection).
+
+**Working Schedule & Operations**
+
+* US Overlap: Daily overlap of 2 to 3 hours with US business hours (EST/PST) for standups, technical syncs, and smooth handoffs.
+* Production Operations: Rotational participation in secondary on-call support and escalation handling for production incidents.
+
 **Qualifications**
 
-* Candidates should possess strong Front-End Development and Responsive Web Design skills, with experience in modern JavaScript frameworks and UI libraries.
-* Candidates should possess solid Web Development and Software Development skills, including familiarity with version control, testing, and performance optimization.
-* Candidates should possess a foundational understanding of Back-End Web Development to effectively integrate frontend components with APIs and services.
-* Candidates should possess good problem-solving abilities, attention to detail, and the capacity to write clean, maintainable, and well-documented code.
-* Candidates should possess effective communication and collaboration skills, with the ability to work remotely in cross-functional teams and manage tasks independently.
-* Experience with influencer marketing, media, or digital platforms, and a relevant degree or equivalent practical experience in computer science or related fields, is beneficial.","Marketing Services","https://in.linkedin.com/company/vlyxmedia","https://media.licdn.com/dms/image/v2/D560BAQGqbhMr9knffQ/company-logo_100_100/B56ZzbjEelKMAQ-/0/1773209930777/vlyxmedia_logo?e=2147483647&v=beta&t=H2HUGLtScgBS3LV7-oGSoczotKNTqdixAFcUyCZ6sfQ","","","","","","","","","","",""
-"li-4497756200","linkedin","https://www.linkedin.com/jobs/view/4497756200","","Generative AI Engineer","techolution","India","2026-12-06","fulltime","","","","","",False,"mid-senior level","","","","We are looking for an
-**Generative AI Engineer**
-with hands-on experience building
-**AI Agents and integrating messaging queues for asynchronous, event-driven execution**
-. The ideal candidate should have strong Python backend development skills, experience with frameworks such as LangGraph or CrewAI, and practical knowledge of RabbitMQ, Kafka, Celery, or AWS SQS to build scalable, reliable AI applications.
+* Bachelor’s Degree in Computer Science, Software Engineering, or a related field with 4+ years of progressive professional software engineering experience, OR a Master’s Degree with 2+ years of relevant experience.
+* Demonstrated hands-on experience debugging and enhancing full-stack enterprise web applications (Java + React + SQL).
+* Experience or strong readiness to work collaboratively across distributed global engineering teams (US/India).
+* An active portfolio, GitHub profile, or interview examples demonstrating how you use modern developer tools and AI assistants to accelerate your problem-solving.
 
-**Title : Generative AI Engineer**
-
-**Location :Remote Work**
-
-**Employment Type: Full-time**
-
-**Exp Range : 2-5 years**
-
-**No of Openings: 4**
-
+R028048","Semiconductor Manufacturing","https://www.linkedin.com/company/broadcom","https://media.licdn.com/dms/image/v2/C4E0BAQGDwy-AGAu-Hg/company-logo_100_100/company-logo_100_100/0/1631307574919?e=2147483647&v=beta&t=TEuRbKzkiYWzSUhnGev1Qwup66NHYtn8f5XoSmWIbpk","","","","","","","","","","",""
+"li-4498039041","linkedin","https://www.linkedin.com/jobs/view/4498039041","","Software Engineer – Platform Sustainment & Modernization","Broadcom","Greater Hyderabad Area","2026-12-07","","","","","","",False,"","","","","","","https://www.linkedin.com/company/broadcom","","","","","","","","","","","",""
+"li-4496417644","linkedin","https://www.linkedin.com/jobs/view/4496417644","","AI Fusion Engineer","Kraft House","Greater Hyderabad Area","2026-12-07","","","","","","",False,"","","","","","","https://www.linkedin.com/company/kraft-house","","","","","","","","","","","",""
+"li-4496413797","linkedin","https://www.linkedin.com/jobs/view/4496413797","","Senior Java Engineer | Spring Boot | Angular | Advanced SQL  -  Remote/ WFH","Remote_WFH_INDIA","Pune Division, Maharashtra, India","2026-12-07","","","","","","",True,"","","","","","","https://www.linkedin.com/company/remote-wfh-india","","","","","","","","","","","",""
+"li-4498035306","linkedin","https://www.linkedin.com/jobs/view/4498035306","","Full Stack Junior UI/UX","Encardio Rite","Delhi, India","2026-12-07","fulltime","","","","","",False,"mid-senior level","","","","**Job Description: Full Stack Engineer**
+**Department**
+: Edge of Technology
+  
+  
+**Location**
+: Remote (India)
+  
+  
+**Position Type**
+: Full-Time
+  
+  
+**Position**
+: Full Stack Engineer
+  
+  
+**Experience**
+: 3-5 Years
+  
+  
+**About The Role**
+We are seeking a passionate and skilled Full Stack Engineer to join Encardio’s Edge of Technology Center. In this role, you will help design, develop, and deploy web applications, dashboards, and APIs that power our sensor software, IoT platforms, remote sensing systems, GenAI tools, and business automation solutions.
+  
+  
+As a SWE, you will work across the full stack building intuitive React.js/ similar frontends and developing scalable backend services using Python or Node.js—while gaining hands-on experience with modern cloud-native technologies such as Vercel, Docker, Kubernetes, and AWS. You will collaborate closely with data engineers, data scientists, and automation specialists to create robust, user-centric digital products that support industrial IoT, analytics, and enterprise workflows.
+  
+  
 **Key Responsibilities**
 
-* Design, develop, and deploy production-ready
-  **AI Agents and Agentic AI workflows**
-  using Python and modern LLM frameworks.
-* Build
-  **event-driven AI agent architectures**
-  where agent execution is triggered, coordinated, and managed through messaging queues.
-* Integrate AI agents with
-  **RabbitMQ, Kafka, AWS SQS, Celery, or similar messaging and task-processing technologies**
-  .
-* Implement asynchronous agent execution, background processing, inter-service communication, and long-running workflows.
-* Develop multi-agent systems with agent routing, task delegation, coordination, state management, and execution tracking.
-* Integrate LLMs with external APIs, tools, and services using tool calling and function calling.
-* Work with Agentic AI frameworks such as
-  **LangGraph, AutoGen, CrewAI, LangChain**
-  , or similar technologies.
-* Build scalable backend services and REST APIs using
-  **Python, FastAPI, or Flask**
-  .
-* Design microservices and distributed systems to support reliable and scalable AI application execution.
-* Work with asynchronous programming, Redis, Pydantic, NoSQL databases, and caching mechanisms.
-* Develop RAG and knowledge retrieval capabilities using embeddings and vector databases to support agent workflows where required.
-* Optimize AI and backend services for performance, reliability, scalability, and production readiness.
-* Support application deployment and troubleshooting on GCP or AWS.
-
-**Qualifications:**
-
-* 2–4 years of experience in Python development with hands-on experience building AI-powered applications.
-* Strong practical experience developing
-  **AI Agents, Agentic AI workflows, and multi-agent systems**
-  .
-* Hands-on experience building
-  **RAG pipelines**
-  , including document ingestion, chunking, embeddings, vector databases, semantic search, and retrieval optimization.
-* Experience with agent orchestration, task delegation, agent routing, tool/function calling, and multi-step workflow execution.
-* Hands-on experience with
-  **LangGraph, LangChain, AutoGen, CrewAI**
-  , or similar frameworks.
-* Strong understanding of LLMs, prompt engineering, context management, and LLM integrations.
-* Experience integrating AI agents with
-  **RabbitMQ, Kafka, AWS SQS, or Celery**
-  for asynchronous and event-driven execution.
-* Understanding of message-driven agent workflows, inter-agent communication, background processing, retries, and failure handling.
-* Strong Python backend development skills using
-  **FastAPI ,**
-  REST APIs, and microservices.
-* Understanding of asynchronous programming, distributed systems, and idempotent task processing.
-* Experience with Pydantic, Redis, NoSQL databases, and external API integrations.
-* Working knowledge of Git and exposure to GCP or AWS.
-
-**Nice to Have:**
-Experience with
-**MCP (Model Context Protocol), Docker, Kubernetes, agent memory/state management, observability, and production-scale AI systems**
-.
-
-**About Techolution:**
-
-Techolution is the world’s leading FEA – Full Enterprise Automation specialist. We are trusted by boards and executive leaders who need AI with real business outcomes. Despite Gen AI, LLMs, and billions in investment, most enterprise AI programs aren't delivering results.
-
-Techolution fixes that with BPA 4.0. We take the power of big Tech’s Generic AI and multiply it with our Expert AI stack — resulting in business process automations that follow the same nuances as domain experts do on the job at an unprecedented speed.
-
-Our platform has delivered over $900M in AI ROI for our clients in less than a year, all while increasing their AI Adoption by 10x.
-
-**Our 3 power moves for ROI from AI:**
-
-**1. Value Finder -**
-We Identify high-impact AI and automation opportunities in enterprises and build solutions that deliver measurable value in as little as 30 days.
-
-**2. 100K Challenge:**
-Work on fast-paced AI initiatives where teams build solutions designed to generate 2× ROI within 100 days.
-
-**3. GE LEAP:**
-Contribute to enterprise AI transformation through our partnership with
-**Google**
-, helping scale Gemini-driven solutions across organizations.
-
-Visit us @www.techolution.com : To know more about our revolutionary core practices and getting to know in detail about how we enrich the human experience with technology.","IT Services and IT Consulting","https://www.linkedin.com/company/techolution-mobi","https://media.licdn.com/dms/image/v2/D4E0BAQFG9J-JthmrKQ/company-logo_100_100/B4EZzUQABAJkAU-/0/1773087491514/techolution_mobi_logo?e=2147483647&v=beta&t=ppQ3keEwxLWlqPIRZBIG95cOsOQPU3ZuI-I5AHzfgMY","","","","","","","","","","",""
-"li-4498000630","linkedin","https://www.linkedin.com/jobs/view/4498000630","","Principal Software Engineer","Quince","Bengaluru, Karnataka, India","2026-12-06","fulltime","","","","","",False,"director","","","","**ABOUT QUINCE**
-
-Founded in 2018, Quince was built to challenge the idea that nice things have to cost a lot. Our mission is simple: to make really high quality essentials for really low prices, produced fairly and sustainably. We believe everyone deserves exceptional craftsmanship and timeless design without the traditional markups. Quince is a direct-to-consumer (DTC) model that cuts out middlemen and leverages just-in-time manufacturing to minimize waste and maximize value.
-
-Quince is a tech company disrupting the retail industry by putting AI, analytics and automation at the center of everything we do. Our unwavering commitment to excellence and company values guide our teams and actions:
-
-* **Customer First**
-  : We prioritize customer satisfaction in every decision.
-* **High Quality**
-  : True quality means premium materials and rigorous production standards you can feel good about.
-* **Essential Design**
-  : We focus on timeless, functional essentials instead of chasing trends.
-* **Always a Better Deal**
-  : Innovation and transparency ensure value for both customers and partners.
-* **Social & Environmental Responsibility**
-  : We commit to sustainable materials, ethical production, and fair wages.
-
-Quince partners with world-class manufacturers across the globe and serves millions of customers. With strong investor backing and a focus on sustainable growth, we are a company that is rapidly scaling while maintaining a commitment to quality, simplicity, and radical price transparency.
-
-**OUR TEAM AND SUCCESS**
-
-At Quince, you will be part of a high-performing team that is redefining what quality, value, and sustainability mean in modern retail. We are a destination for builders, innovators, and operators to come together and challenge the status quo. Our collective ambition is bold. We are creating an entirely new category and customer experience – one that democratizes luxury and provides high quality products at radically low prices. That mission demands a world-class team committed to excellence.
-
-If you are motivated by impact, growth, and purpose, you will find a strong sense of belonging at Quince.
-
-**The Role**
+* Frontend Development
 
-**Principal Engineer**
 
-We’re looking for a
-**Principal Engineer**
-to help define the technical vision, architecture, and engineering strategy for some of Quince’s most critical systems.
++ Design and develop responsive, user-friendly interfaces using React.js and modern UI libraries like Keenthemes Metronic or Material UI.
++ Create visualization components for real-time and historical sensor data using libraries like Chart.js, Google Charts, or Recharts.
++ Ensure cross-browser compatibility and optimize UI performance for seamless user experiences.
++ Vibe Coding with Claude Code/ Cursor/ Codex or Similar.
 
-In this role, you will work across multiple engineering teams and business domains to solve complex technical and operational challenges. You will drive the architecture of highly scalable, reliable, and data-intensive platforms that power critical parts of the Quince customer and business experience.
+* Backend Development
 
-This is a
-**high-impact, hands-on technical leadership role**
-. You will operate across organizational boundaries, influence senior technical and business leaders, and help shape the long-term evolution of Quince’s technology platform.
 
-Success in this role means building systems that are scalable, resilient, observable, and easy to evolve while raising the overall engineering bar across the organization.
++ Develop and maintain REST APIs using Python (FastAPI/Flask) or Node.js to support frontend functionality and data pipelines.
++ Integrate APIs with databases (PostgreSQL/MySQL) and internal services for efficient data retrieval and processing.
++ Implement event-driven systems using Kafka for real-time data handling.
++ Explore integrations with OpenAI APIs for features like content summarization or AI-powered chatbots.
 
-Responsibilities
+* Workflow & Automation Integration
 
-Technical Strategy & Architecture
 
-* Define and drive the long-term technical vision and architecture for critical engineering domains.
-* Design and evolve highly scalable, reliable, and distributed systems supporting Quince's rapidly growing business.
-* Lead architecture decisions across multiple teams, balancing scalability, reliability, performance, simplicity, and speed of execution.
-* Identify opportunities to simplify systems, eliminate technical complexity, and build reusable platform capabilities.
-* Establish architectural patterns and engineering standards that enable teams to move quickly without compromising quality.
++ Build and support internal tools to connect APIs with automation platforms like n8n or Zapier for streamlined workflows.
++ Contribute to automating processes that interact with sensor data systems or analytics pipelines.
 
-Distributed Systems & Platform Engineering
+* DevOps & Deployment (Optional)
 
-* Design and build distributed, event-driven, and highly available systems operating at significant scale.
-* Develop platform capabilities that enable multiple engineering teams to build and operate products efficiently.
-* Establish strong patterns for APIs, data management, service communication, asynchronous processing, and system integrations.
-* Drive improvements in system reliability, observability, performance, and operational excellence.
-* Design systems with strong data integrity, fault tolerance, and graceful failure characteristics.
 
-Cross-Functional Technical Leadership
++ Learn and assist in containerizing applications using Docker and deploying them to Kubernetes (AWS EKS/GCP GKE).
++ Participate in CI/CD pipelines using GitHub Actions and explore GitOps practices with Argo CD.
++ Gain exposure to Terraform for Infrastructure-as-Code (IaC) and manage static content or reports on AWS S3.
 
-* Partner closely with product, engineering, data, operations, and business leaders to translate complex problems into scalable technical solutions.
-* Lead technical initiatives that span multiple teams and organizational boundaries.
-* Influence engineering roadmaps and investment decisions through strong technical judgment and business understanding.
-* Drive alignment on ambiguous and high-impact technical problems.
-* Represent engineering architecture and technical strategy in senior leadership discussions.
-
-AI-Native Engineering & Innovation
-
-* Drive adoption of AI-native engineering practices across teams.
-* Identify opportunities to leverage AI, automation, and intelligent systems to improve engineering productivity and business outcomes.
-* Partner with data science and engineering teams to integrate AI capabilities into production systems responsibly.
-* Establish technical approaches that balance AI innovation with reliability, security, observability, and correctness.
-* Help shape how Quince evolves its engineering practices as AI changes software development and system design.
-
-Engineering Excellence & Organizational Impact
-
-* Mentor and influence senior and staff-level engineers across the organization.
-* Raise the bar for system design, technical decision-making, engineering quality, and operational excellence.
-* Lead architecture reviews and provide guidance on critical technical decisions.
-* Contribute to engineering hiring, talent development, and technical calibration.
-* Build a culture of strong ownership, pragmatic engineering, and continuous improvement.
-
-Qualifications
-
-* **12+ years of software engineering experience**
-  building and scaling production systems.
-* Proven track record of designing and operating large-scale distributed systems.
-* Deep expertise in system architecture, distributed systems, event-driven architectures, and platform engineering.
-* Experience solving complex technical problems involving scale, reliability, data integrity, performance, and operational complexity.
-* Demonstrated ability to define technical strategy and architecture across multiple teams and business domains.
-* Experience building reusable platforms, frameworks, or infrastructure that enable other engineering teams.
-* Strong understanding of API design, data architecture, service-oriented systems, and cloud-native technologies.
-* Experience leading large, ambiguous, cross-functional technical initiatives from problem definition through execution.
-* Exceptional communication and stakeholder management skills, with the ability to influence both technical and business leaders.
-* Demonstrated ability to mentor senior engineers and drive engineering excellence across organizations.
-* Strong product and business judgment, with the ability to connect technical decisions to customer and business outcomes.
-* Experience leveraging AI-enabled development workflows and/or integrating AI capabilities into production systems is highly valued.
-
-**WHY QUINCE?**
-
-Joining Quince means being part of a mission-driven team reshaping retail. You will work alongside talented colleagues, tackle meaningful challenges, and contribute to building a more sustainable, accessible future for customers and partners alike.
-
-**EQUAL OPPORTUNITY & HIRING INTEGRITY**
-
-Quince provides equal employment opportunities to all employees and applications for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran or military status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws.
-
-Quince is committed to providing reasonable accommodations to qualified individuals with disabilities. If you need a reasonable accommodation to complete your application or to perform the essential functions of a role at Quince, please let us know by completing
-this accommodation form
-. We review all requests individually and will work with you to determine appropriate accommodations on a case-by-case basis.
-
-Employment is contingent upon successful completion of a background check. Quince will conduct background checks in compliance with applicable federal, state, and local laws.
-
-*Security Advisory: Beware of Frauds*
-
-At Quince, we're dedicated to recruiting top talent who share our drive for innovation. To safeguard candidates, Quince emphasizes legitimate recruitment practices. Initial communication is primarily via official Quince email addresses and LinkedIn; beware of deviations. Personal data and sensitive information will not be solicited during the application phase. Interviews are conducted via phone, in person, or through the approved platforms Google Meets or Zoom—never via messaging apps or other calling services. Offers are merit-based, communicated verbally, and followed up in writing. If personal information is requested to initiate the hiring process, rest assured it will be through secure and protected means.","Retail","https://www.linkedin.com/company/onequince","https://media.licdn.com/dms/image/v2/C560BAQHRt2JZ4eL1AQ/company-logo_100_100/company-logo_100_100/0/1674765799150/onequince_logo?e=2147483647&v=beta&t=dkiXSfg9dFJRqqoxbHpBdgH72tH5xctYi1bHbLrJMwE","","","","","","","","","","",""
-"li-4496422089","linkedin","https://www.linkedin.com/jobs/view/4496422089","","Associate Software Engineer","Joblet-AI","India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/joblet-ai","","","","","","","","","","","",""
-"li-4456200734","linkedin","https://www.linkedin.com/jobs/view/4456200734","","Forward Deployed Engineer IRC302349","GlobalLogic","Nagpur, Maharashtra, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/globallogic","","","","","","","","","","","",""
-"li-4389859038","linkedin","https://www.linkedin.com/jobs/view/4389859038","","Consultant - Python","Linedata","Mumbai Metropolitan Region","2026-12-06","","","","","","",False,"","","","","","","https://fr.linkedin.com/company/linedata","","","","","","","","","","","",""
-"li-4438510032","linkedin","https://www.linkedin.com/jobs/view/4438510032","","AI Senior Engineer","TELUS Digital","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://ca.linkedin.com/company/telus-digital","","","","","","","","","","","",""
-"li-4408621621","linkedin","https://www.linkedin.com/jobs/view/4408621621","","HSO IND | MS | D365 FO Senior Technical Consultant","HSO","Bengaluru, Karnataka, India","2026-12-06","fulltime","","","","","",False,"mid-senior level","","","","**Job Description**
-The IT D365 F&O Developer is responsible for designing, developing, customizing, and maintaining Microsoft Dynamics 365 Finance & Operations applications to meet business needs. The role focuses on delivering high-quality solutions that enhance operational efficiency, support digital transformation, and integrate seamlessly with other enterprise systems.
-  
-  
-Core Responsibilities
-  
-  
+* Cross-Team Collaboration
 
-* Develop, customize, and maintain D365 F&O functionalities using X++, Azure DevOps, and related Microsoft technologies.
-* Collaborate with functional consultants and business analysts to translate requirements into accurate, scalable technical solutions.
-* Integrate D365 F&O with other enterprise platforms (e.g., Power Platform, Azure Logic Apps, API frameworks).
-* Manage code promotion, deployments, and version control through Azure DevOps or Lifecycle Services (LCS).
-* Conduct performance tuning, troubleshooting, and technical support for both production and non-production environments.
-* Ensure adherence to Microsoft best practices, security standards, and ITIL-based service management processes.
 
-Technical Competences
-  
-  
++ Work closely with data engineers, automation specialists, and product teams to deliver high-quality, user-focused tools.
++ Participate in daily stand-ups, code reviews, and contribute to technical documentation.
++ Provide feedback to improve processes and ensure alignment with project goals.
 
-* Strong knowledge of D365 F&O architecture, data model, and extensibility framework.
-* Experience with X++, C#/.NET, SQL Server, and Power Platform (Power Apps, Power Automate).
-* Skilled in data integration (ODATA, Data Entities, REST APIs) and reporting (SSRS, Power BI).
-* Familiarity with version control, CI/CD pipelines, and automated testing within Azure DevOps.
-* Understanding of LCS project management, monitoring tools, and deployment strategies.
+**Key Deliverables**
 
-Domain Expertise
-  
-  
 
-* Financial and operational processes — general ledger, procurement, inventory, manufacturing, and project management.
-* Understanding of end-to-end ERP lifecycle: from design and configuration to deployment and support.
-* Experience working in industries such as manufacturing, retail, logistics, or professional services is a plus.
-* Awareness of compliance, audit trails, and data governance (especially in finance and operations contexts).
 
-Soft Skill Competences
-  
-  
 
-* Analytical thinking: Able to diagnose complex issues, find root causes, and propose structured solutions.
-* Collaboration: Works effectively in cross-functional teams, bridging communication between technical and business stakeholders.
-* Adaptability: Quickly learns new Microsoft technologies and adopts continuous improvement practices.
-* Communication: Explains technical concepts in clear, non-technical language and documents code and system logic precisely.
-* Accountability: Takes ownership of deliverables, ensuring development quality and adherence to timelines.
-* Proactive problem-solving: Identifies potential system risks or design flaws early and suggests alternatives.
-* Customer mindset: Understands how technical work supports business value and user experience.","Construction, Software Development, and IT Services and IT Consulting","https://nl.linkedin.com/company/hso","https://media.licdn.com/dms/image/v2/D4E0BAQGmYTnKFqmXUA/company-logo_100_100/company-logo_100_100/0/1687938602832/hso_logo?e=2147483647&v=beta&t=_7-lb-4A75tk00FkBHaKMrXfJePQvmkNnvAgJlIABis","","","","","","","","","","",""
-"li-4498970725","linkedin","https://www.linkedin.com/jobs/view/4498970725","","Web Development Intern","TalentConnect","India","2026-12-06","","","","","","",False,"","","","","","","https://in.linkedin.com/company/talentconnectindia1","","","","","","","","","","","",""
-"li-4498976865","linkedin","https://www.linkedin.com/jobs/view/4498976865","","Sr. Specialist Cyber Security","Magna International","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://ca.linkedin.com/company/magna-international","","","","","","","","","","","",""
-"li-4498971650","linkedin","https://www.linkedin.com/jobs/view/4498971650","","FULLSTACK WEB DEVELOPMENT INTERN","TalentConnect","India","2026-12-06","","","","","","",False,"","","","","","","https://in.linkedin.com/company/talentconnectindia1","","","","","","","","","","","",""
-"li-4466361532","linkedin","https://www.linkedin.com/jobs/view/4466361532","","Senior Sales Compensation Engineer","MongoDB","Gurugram, Haryana, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/mongodbinc","","","","","","","","","","","",""
-"li-4018733519","linkedin","https://www.linkedin.com/jobs/view/4018733519","","Lead Solutions Engineer","Cadence","Noida, Uttar Pradesh, India","2026-12-06","fulltime","","","","","",False,"mid-senior level","","","","**At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.**
-Understand/review Design specification and develop verification strategy/Test plan/coverage plan. Development of constrained random verification environments and verification components. Writing tests/sequences/functional coverage/assertions to meet verification goals. Developing c-based test cases for SOC verification.
-  
-  
-**Required Experience**
++ Fully functional React.js UI components and pages for internal tools and dashboards.
++ Secure, tested REST API endpoints to support frontend and automation needs.
++ API-driven integrations with automation tools or sensor systems.
++ Practical experience with deploying and monitoring web applications in production environments.
++ Comprehensive documentation for features, APIs, and tools developed.
 
-* Strong background on functional verification fundamentals, environment planning, test plan generation, environment development
-* System Verilog experience and experience with UVM based functional verification environment development is required.
-* Good knowledge of verilog/vhdl/C/C++/Perl/Python.
-* Expertise in AMBA protocols. (AXI/AHB/APB).
-* Good knowledge of at least one of the USB/PCIE/Ethernet/DDR/LPDDR or similar protocols
-* Good handle on using one or more version control software
-* Good handle on using one or more load sharing software
+**Qualifications**
 
-**Desirable Skills And Experience**
 
-* Prior experience with Cadence tools and flows is highly desirable.
-* Familiarity with ARM/CPU architectures is a plus.
-* Experience in developing c-based test cases for SOC verification
-* Some experience with assembly language programming
-* Good knowledge of some of the protocols like UART, I2C, SPI, JTAG
-* Embedded C code development and debug
-* Formal Verification experience
 
-Strong vocabulary, communication, organizational, planning, and presentation skills are essential. Ability to work independently and productively with high quality output and results in a fast paced and dynamic environment. Ability and desire to learn new methodologies, languages, protocols etc. Must be open to constant personal development and growth to meet the evolving demands of the semiconductor industry. Self-motivated and willing take up additional responsibilities to contribute to team’s success.
-  
-  
-**We’re doing work that matters. Help us solve what others can’t.**","Software Development","https://www.linkedin.com/company/cadence","https://media.licdn.com/dms/image/v2/C560BAQFORFBYBIoPHQ/company-logo_100_100/company-logo_100_100/0/1630668285973?e=2147483647&v=beta&t=2J-kabPjQZhiv-NQmJBV5GTY1H_oVFa73HtuaA2-b0M","","","","","","","","","","",""
-"li-4496404861","linkedin","https://www.linkedin.com/jobs/view/4496404861","","Application Security Engineer — XBE","XBE","India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/xbe","","","","","","","","","","","",""
-"li-4496414392","linkedin","https://www.linkedin.com/jobs/view/4496414392","","Artificial Intelligence And Machine Learning Intern","Perfionix AI","Nagpur, Maharashtra, India","2026-12-06","","","","","","",False,"","","","","","","https://in.linkedin.com/company/perfionix-ai","","","","","","","","","","","",""
-"li-4498012073","linkedin","https://www.linkedin.com/jobs/view/4498012073","","Senior Data Engineer","Cimpress India","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://in.linkedin.com/company/cimpress-india","","","","","","","","","","","",""
-"li-4482674008","linkedin","https://www.linkedin.com/jobs/view/4482674008","","Research Scientist - Nemotron India","NVIDIA","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/nvidia","","","","","","","","","","","",""
-"li-4498975799","linkedin","https://www.linkedin.com/jobs/view/4498975799","","Senior Specialist - Package Implementation","LTM","Chennai, Tamil Nadu, India","2026-12-06","fulltime","","","","","",False,"not applicable","","","","**Role description**
 
-GENERAL DESCRIPTION
++ Education: B.Tech in Computer Science, Information Technology, or related fields (recent graduates/freshers).
++ Strong understanding of programming fundamentals, data structures, and algorithms.
++ Familiarity with web development concepts (HTTP, REST, client-server architecture).
++ Basic knowledge or coursework in JavaScript, Python, or Node.js is a plus.
++ Enthusiasm for learning modern full-stack technologies and cloud-native tools.
 
-  
+**Technologies You Will Work On**
+**Frontend**
 
-The candidate will be the Test Automation Expert for Core banking projects and responsible for designing creating and implementing Test Automation architectures and Solutions
 
-  
 
-KEY FEATURES OF THE POSITION
 
-  
++ React.js
++ Keenthemes Metronic / Material UI
++ Chart.js, Google Charts, Recharts (for sensor data visualization)
 
-Functional Technical
+**Backend**
 
-  
 
-Define automation architecture and solutions for standalone as well as integrated testing for T24 across all modules for cloud and Onprem architecture
 
-  
 
-Design solution to test microservice applications and streaming platform like Kafka
++ Python (FastAPI/Flask)
++ Node.js (optional)
++ REST APIs
++ Kafka (for event-driven systems)
++ OpenAI API (for AI-powered features like chatbots or summarization)
 
-  
+**Automation & Integration**
 
-Review and analyse Business requirements and system specifications to define test automation approach scope and implement it
 
-  
 
-Design solutions for API testing mocks stubs and simulators needed for test automation
 
-  
++ Zapier / n8n
++ OpenAI APIs (e.g., for content summarization or assistant features)
 
-Define and implement the CICD integration and DevOps solutions to ensure continuous testing and execution
+**Data & Storage**
 
-  
 
-Drive the overall DevOps and test strategy to ensure shift left optimize test cycles while maintaining high standards of quality
 
-  
 
-Design and implement test data management solutions for large and complex application landscapes and their testing cycles
++ PostgreSQL / MySQL
++ AWS S3 (for static content and reports)
++ Trino / Athena (for querying sensor data)
++ Redis (for caching)
 
-  
+**DevOps Tools**
 
-Work collaboratively with various team to achieve goals
 
-  
 
-Proactively raise issues risks and recommend optimal solutions
 
-  
++ Git / GitHub
++ Docker
++ GitHub Actions (for CI/CD)
++ Argo CD (for GitOps deployment)
++ Terraform (for Infrastructure-as-Code)
 
-SKILLS REQUIREMENTS OF THE POSITION
+**Infrastructure & Monitoring**
 
-  
 
-Technical
 
-  
 
-Expertise in Core Java and related concepts
++ Kubernetes (AWS EKS/GCP GKE)
++ Prometheus + Grafana (for logging and metrics dashboards)
 
-  
+**Soft Skills**
 
-Expertise in Test Automation tool chain Cucumber TestNG Selenium Rest Assured etc
 
-  
 
-Experience in implementing test automation for large T24 implementations and hands on knowledge of T24 across modules and concepts like COB testing OFS IRIS T24 Outbox
 
-  
-
-Need to have solid understanding on API automation
-
-  
-
-Good understanding of CI CD pipelines and tools like Gitlab preferred Jenkins etc
-
-  
-
-Good understanding of containerized env and techs like Docker Kubernetes
-
-  
-
-Development experience with hands on exp on Spring boot or similar is preferred
-
-  
-
-Very good understanding of best practices clean code policies branching strategies and security scans
-
-  
-
-Experience with cloud platforms like Azurepreferred
-
-  
-
-Experience on Kafka streaming platforms like Confluent Kafka IBM MQ etc
-
-  
-
-Personal and Social
-
-  
-
-Excellent communication Stakeholder management skills
-
-  
-
-Good work ethics
-
-  
-
-Good problemsolving abilities
-
-  
-
-Good team player
-
-  
-
-Systematic and meticulous
-
-  
-
-Ability to lead teams effectively across locations","IT Services and IT Consulting","https://in.linkedin.com/company/ltm-larsenandtoubrocompany","https://media.licdn.com/dms/image/v2/D560BAQF75jntvhYbCg/company-logo_100_100/B56aIvKIg8H0AI-/0/1796087515466/ltm_larsenandtoubrocompany_logo?e=2147483647&v=beta&t=q1YMm6ZhcVC-SMli1n1LuWxCsxhEEtQIT7Gr95FFksk","","","","","","","","","","",""
-"li-4497788979","linkedin","https://www.linkedin.com/jobs/view/4497788979","","Mission-Critical Control Systems Engineer (Airborne)","MomentuX Systems","Bengaluru, Karnataka, India","2026-12-06","","","","","","",False,"","","","","","","https://in.linkedin.com/company/momentux-systems","","","","","","","","","","","",""
-"li-4465145249","linkedin","https://www.linkedin.com/jobs/view/4465145249","","Solution Architect","Seismic","Hyderabad, Telangana, India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/seismic","","","","","","","","","","","",""
-"li-4481998234","linkedin","https://www.linkedin.com/jobs/view/4481998234","","Verification Engineer - PCIE","NVIDIA","Bengaluru, Karnataka, India","2026-12-06","fulltime","","","","","",False,"entry level","","","","NVIDIA is seeking an elite Verification Engineer to verify the design and implementation of the next generation of PCI Express controllers for the world’s leading GPUs and SOCs. This position offers the opportunity to have real impact in a dynamic, technology-focused company impacting product lines ranging from consumer graphics to self-driving cars and the growing field of artificial intelligence. We have crafted a team of outstanding people stretching around the globe, whose mission is to push the frontiers of what is possible today and define the platform for the future of computing.
-  
-  
-At NVIDIA, our employees are passionate about parallel and visual computing. We're united in our quest to transform the way graphics are used to solve some of the most complex problems in computer science. The GPU started out as an engine for simulating human imagination, conjuring up the amazing virtual worlds of video games and Hollywood films. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. NVIDIA is increasingly known as “the AI computing company.”
-  
-  
-**What You’ll Be Doing**
-
-* Responsible for verification of the ASIC design, architecture, golden models and micro-architecture of PCIE controllers at IP/sub-system levels using state-of-the-art verification methodologies such as UVM.
-* Build reusable bus functional models, monitors, checkers and scoreboards following coverage driven verification methodology.
-* Expected to understand the design specification and implementation, define the verification scope, develop test plans, tests, and the verification infrastructure and verify the correctness of the design.
-* You will be collaborating with architects, designers, and pre and post silicon verification teams to accomplish your tasks.
-
-**What We Need To See**
-
-* B.Tech./ M.Tech. with 2+ years of relevant experience
-* Experience in verification at Unit/Sub-system/SOC level using Verilog and SystemVerilog
-* Background with verification of IP or interconnect protocols (e.g. PCI Express, USB, SATA)
-* Experience in developing and working in functional coverage based constrained random verification environments
-* Experience in DV methodologies like UVM/VMM and exposure to industry standard verification tools for simulation and debug
-
-**Ways To Stand Out From The Crowd**
-
-* Excellent problem solving skills
-* Knowledge of PCIE protocol - Gen3 and above
-* Proficiency in Testbench development using SystemVerilog
-* Perl, Python or similar scripting and SW programming language experience
-* Good debugging and analytical skills
-* Good interpersonal skills & dream to work as a great teammate
-
-With competitive salaries and a generous benefits package, Nvidia is widely considered to be one of the most desirable employers in the world. We have some of the most brilliant and talented people in the world working for us. If you are creative, autonomous and love a challenge, we want to hear from you.
-  
-  
-We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.
-  
-  
-, , JR2023399","Computer Hardware Manufacturing","https://www.linkedin.com/company/nvidia","https://media.licdn.com/dms/image/v2/D560BAQGV36q2EowSyw/company-logo_100_100/company-logo_100_100/0/1724881581208/nvidia_logo?e=2147483647&v=beta&t=oCxt8kGhi0AfLuVDY7D_jzkUIEe-fAV5Q5eLaRxXzOE","","","","","","","","","","",""
-"li-4497798742","linkedin","https://www.linkedin.com/jobs/view/4497798742","","Tech-founding ( Equity only )","Thirdline","India","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/thirdinebyentrext","","","","","","","","","","","",""
-"li-4498993289","linkedin","https://www.linkedin.com/jobs/view/4498993289","","Assistant Vice President, Asset Analytics","HSBC","Mumbai, Maharashtra, India","2026-12-06","","","","","","",False,"","","","","","","https://uk.linkedin.com/company/hsbc","","","","","","","","","","","",""
-"li-4429040156","linkedin","https://www.linkedin.com/jobs/view/4429040156","","Data Scientist","Black & Veatch","Pune/Pimpri-Chinchwad Area","2026-12-06","","","","","","",False,"","","","","","","https://www.linkedin.com/company/black-and-veatch","","","","","","","","","","","",""
++ Strong communication skills to collaborate effectively with cross-functional teams.
++ Analytical mindset and problem-solving abilities to tackle technical challenges.
++ Proactive troubleshooting skills to identify and resolve issues efficiently.
++ Eagerness to learn and adapt in a fast-paced, innovative environment.","Civil Engineering, Engineering Services, and Appliances, Electrical, and Electronics Manufacturing","https://in.linkedin.com/company/encardiorite","https://media.licdn.com/dms/image/v2/C4D0BAQEk78QquEHkwA/company-logo_100_100/company-logo_100_100/0/1662186767511/encardio_rite_electronics_pvt_ltd_logo?e=2147483647&v=beta&t=LbEsXfQTkU-cgkCabuPyTrXwUV2yJtHqv9uR_nwbDAI","","","","","","","","","","",""
+"li-4498998764","linkedin","https://www.linkedin.com/jobs/view/4498998764","","Core AI Engineer","Sycamore","Bengaluru, Karnataka, India","2026-12-07","","","","","","",False,"","","","","","","https://www.linkedin.com/company/sycamore-labs","","","","","","","","","","","",""
+"li-4498028549","linkedin","https://www.linkedin.com/jobs/view/4498028549","","AI Integration Engineer","P99SOFT","Hyderabad, Telangana, India","2026-12-07","","","","","","",False,"","","","","","","https://www.linkedin.com/company/p99soft","","","","","","","","","","","",""
+"li-4498021860","linkedin","https://www.linkedin.com/jobs/view/4498021860","","AI Architect","P99SOFT","Hyderabad, Telangana, India","2026-12-07","","","","","","",False,"","","","","","","https://www.linkedin.com/company/p99soft","","","","","","","","","","","",""
+"li-4496427192","linkedin","https://www.linkedin.com/jobs/view/4496427192","","Solution Architect (Payments or Cards)","Socium - Teams Done Differently","India","2026-12-07","","","","","","",False,"","","","","","","https://uk.linkedin.com/company/socium-teams-done-differently","","","","","","","","","","","",""
