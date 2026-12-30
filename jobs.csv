@@ -1,567 +1,1770 @@
 "id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
-"li-4416655295","linkedin","https://www.linkedin.com/jobs/view/4416655295","","Senior Software Developer","Euronext","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","We are looking for a
-**Senior Microsoft Stack Developer**
-to join our Corporate Functions technology team.
+"li-4497968226","linkedin","https://www.linkedin.com/jobs/view/4497968226","","Senior Application Software Engineer","Oracle","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/oracle","","","","","","","","","","","",""
+"li-4506529707","linkedin","https://www.linkedin.com/jobs/view/4506529707","","Python Developer","Loyalty Juggernaut","Hyderabad, Telangana, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**About LJI**
+
+Loyalty Juggernaut (LJI) is a leading B2B SaaS company redefining how enterprises drivecustomer engagement and loyalty. Our flagship platform, GRAVTY®, enables globalbrands to turn loyalty programs into measurable, revenue-generating growth engines.
+
+Built as an AI-first, next-generation solution, GRAVTY® helps organizations deliverpersonalized, real-time experiences at scale, increasing customer lifetime value anddeepening brand relationships. Headquartered in Palo Alto, California, LJI partners withenterprises across 16 major industries, including airlines, retail, hospitality, financialservices and telecommunications.
+
+**Our Global Impact:**
+
+* 400+ Million members connected through our platform.
+* 100+ Global Brands trust us to drive loyalty and brand devotion.
+* 3-Time Winner of “Best Technology Innovation in Loyalty”.
+* Global recognitions for Excellence in Loyalty Management under numerous categories.
+* Recognized as a ‘Strong performer’ in The Forrester Wave™ Loyalty Platforms, Q4 2025.
+
+Explore more about us at www.lji.io.
+
+**About the Role**
+
+You will join the Backend API team, which builds and runs the services behind GRAVTY using Python frameworks like Django and Flask. You will build REST APIs and backend services, develop product features, troubleshoot issues and contribute to the performance, security and reliability of the platform.
+
+**What You Will OWN:**
+
+* Design, build and maintain REST APIs and backend services using Python frameworks like Django and Flask.
+* Turn requirements into clear technical designs and develop scalable product features.
+* Keep APIs fast, secure and reliable, including data models, queries, caching and background jobs.
+* Investigate and fix bugs found in testing and production, and implement solutions to prevent recurring issues.
+* Write clean, reusable code with unit tests, documentation and participate in code reviews.
+* Work with product, QA, architects, customer success and engineering teams to understand and deliver features.
+* Use AI coding tools effectively and work with the AI team to bring AI features into the product.
+* Take ownership of features from development through release and production support.
+
+**You Will Be a GREAT FIT if You:**
+
+* 1 to 4 years of Professional experience in Python, with hands-on experience in Django, Flask or FastAPI.
+* Strong understanding of REST APIs, authentication and access control.
+* Good knowledge of SQL databases, preferably PostgreSQL.
+* Understanding of data structures, algorithms and object-oriented programming.
+* Working knowledge of Git.
+* Exposure to AWS services, Docker and CI/CD pipelines.
+* Practical experience with AI or interest in using AI tools in development.
+* Strong problem-solving skills, ownership and communication abilities.
+
+**Nice to have**
+
+* Experience with Redis, microservices and multi-tenant SaaS products.
+* Experience in loyalty, payments, travel or retail systems.
+* Public code repository or projects demonstrating API development.","Software Development","https://www.linkedin.com/company/loyalty-juggernaut","https://media.licdn.com/dms/image/v2/D4D0BAQHNaDVxDfUKog/company-logo_100_100/B4DaH5iZleKEAI-/0/1795187907144/loyalty_juggernaut_logo?e=2147483647&v=beta&t=Np4Auv-PjLM_Aw-g5dOHgHHGPnnkA__xIUrOBR1SM3E","","","","","","","","","","",""
+"li-4497955686","linkedin","https://www.linkedin.com/jobs/view/4497955686","","Senior Platform Software Engineer","Oracle","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","accommodation-request_mb@oracle.com","**Job Description**
+Owns moderately complex components within platform services or SDKs; leads team-level improvements to integration frameworks and developer tooling. Performs deep debugging across a bounded set of distributed services, driving fixes that protect downstream consumers and upgrade paths. Analyzes usage, performance, and error budgets for specific platform surfaces; implements targeted resilience and capacity optimizations. Authors and curates team-scoped documentation, samples, and adoption guidance.
   
   
-This role will focus on building integrations between corporate systems and developing new applications and platforms hosted in
-**Azure**
-, including
-**Web APIs, Web Apps, Azure Functions**
-, and more.
+**Responsibilities**
+**Key Responsibilities**
+**Platform Software Development:**
+
+* Own a bounded platform component (service module, SDK area) and evolve its contracts for multi-tenant use.
+* Perform deep debugging across a limited-service graph; drive compatibility-safe remediation plans.
+* Implement targeted resilience/capacity patterns and document adoption guidance for team consumers.
+
+**Software Development and Coding - Design, Testing, and Optimization:**
+
+* Designs software solutions and analyzes and helps identify requirements to achieve business and operational goals, independently.
+* Adheres to and suggests improvements to all phases of the software development lifecycle.
+* Utilizes working knowledge to develop new software features and enhancements following design specifications and develops documents to clarify software design and code.
+* Leads code reviews in designated areas to help drive improvements.
+* Conducts debugging and troubleshooting to identify and fix moderately complex software issues. Develops fixes for identified issues.
+* Implements software testing (e.g., functional and non-functional testing), quality assurance processes, software error logging, monitoring, and observability for effective debugging, ensuring review by manager and/or lead throughout the process.
+* Exercises judgment and discretion to conduct performance profiling and optimization of coding.
+* Troubleshoots and resolves moderately complex issues related to application programming interface (API) functionality and integration.
+* Implements moderately complex API versioning, lifecycle, and interoperability strategies.
+
+**Software Architecture - Software System Structural Design:**
+
+* Designs and develops software, systems, and services aligned to pre-defined system architecture.
+* Develops working knowledge of software architecture decisions and best practices.
+* Collaborates with team leads to review work to ensure alignment with software architecture.
+* Implements moderately complex performance optimization and scalability strategies in software design.
+
+**Issue/Defect Collaboration - Software Products Support:**
+
+* Collaborates within and beyond immediate team to understand customer issues and align solutions.
+* May provide technical guidance and support to customers regarding customer-reported issues, independently.
+* Coaches, mentors, and guides others to advocate for customers' interests and suggests product enhancements based on feedback.
+* Influences team to ensure customer satisfaction through timely resolution of issues and effective communication.
+* Implements customer issue and/or defect handling and training processes, independently.
+* Investigates and troubleshoots complex product maintenance issues to ensure customer agreement on short- and long-term solutions (e.g., future enhancements).
+
+**Practices and Standards Compliance - Security and Compliance:**
+
+* Collaborates with the team to establish and follow development practices and coding standards.
+* Exercises judgment and discretion to ensure code quality and adherence to broad acceptance criteria during development.
+* Keeps up to date with industry best practices and applies them to software development processes.
+* Implements secure coding practices to prevent security vulnerabilities.
+
+**Development Operations - System Maintenance:**
+
+* Performs periodic maintenance and testing operations for systems that require upgrading or patching (e.g., for critical vulnerabilities).
+* Exercises judgment and discretion to drive improvements, ensure automation, testing, and debugging of systems to ensure service/product availability, health, support, and reliability.
+
+**Core Responsibilities**
+**Planning & Execution:**
+
+* Independently manages work, monitoring timelines and deliverables to ensure projects or initiatives stay on track and meet requirements. Proactively prioritizes work and adapts to resource or timeline shifts, suggesting adjustments to maintain project efficiency.
+
+**Collaboration & Partnership:**
+
+* Collaborates across teams to align on expectations and achieve shared objectives. Builds and maintains a comprehensive understanding of business, stakeholder, and/or customer needs to build and support effective partnerships. Actively listens to diverse perspectives and asks questions to ensure understanding of others.
+
+**Problem Solving:**
+
+* Independently identifies and addresses standard and non-standard issues in accordance with standard practices, escalating more complex issues as appropriate. Analyzes data and/or information from multiple sources to troubleshoot standard and non-standard errors. Contributes to knowledge sharing and best practices.
+
+**Continuous Learning:**
+
+* Embraces continuous learning by actively seeking to build knowledge and new skills and/or tools and staying current with industry trends and best practices. Seeks out and leverages feedback and training to improve skills. Contributes to a culture of continuous learning and knowledge sharing with team members.
+
+**Continuous Improvement:**
+
+* Develops ideas and recommends updates to increase the efficiency and effectiveness of processes, protocols, and workflows within a team. Seeks input from team members on alternative approaches and methods for improving work.
+
+**About Us**
+Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that promise into a better future for all. Discover your potential at a company leading the way in AI and cloud solutions that impact billions of lives.
   
   
-The candidate will collaborate closely with teams based in
-**Porto and Bangalore**
-, working in an environment that embraces cutting-edge technologies and AI-driven automation.
+True innovation starts when everyone is empowered to contribute. That’s why we’re committed to growing a workforce that promotes opportunities for all with competitive benefits that support our people with flexible medical, life insurance, and retirement options. We also encourage employees to give back to their communities through our volunteer programs.
+  
+  
+We’re committed to including people with disabilities at all stages of the employment process. If you require accessibility assistance or accommodation for a disability at any point, let us know by emailing accommodation-request\\_mb@oracle.com or by calling 1-888-404-2494 in the United States.
+  
+  
+Oracle is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Oracle will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.","IT Services and IT Consulting","https://www.linkedin.com/company/oracle","https://media.licdn.com/dms/image/v2/D4E0BAQHYCgYovUuPtQ/company-logo_100_100/company-logo_100_100/0/1665755678957/oracle_logo?e=2147483647&v=beta&t=55lZDJhHdt3oPj2_gdPpymKz6Wv_9atXeO-CBFzAm6c","","","","","","","","","","",""
+"li-4505367388","linkedin","https://www.linkedin.com/jobs/view/4505367388","","JAVA DEVELOPER | JAVA | SPRING BOOT | REST APIs | MICROSERVICES - Mumbai/Pune","Remote_WFH_INDIA","Mumbai, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"entry level","","","","🚀 WE'RE HIRING: JAVA DEVELOPER | JAVA | SPRING BOOT | REST APIs | MICROSERVICES
+  
+  
+AgileEngine is looking for a strong, hands-on Java Developer to join an exciting engagement with, focused on developing high-performance, scalable client-facing APIs for Sustainability & Climate data products.
+  
+  
+📍 Locations: Mumbai | Pune
+  
+  
+🏢 Work Mode: Work from Office (WFO)
+  
+  
+💼 Experience: 4–8 Years
+  
+  
+🚨 CRUCIAL REQUIREMENTS – MUST HAVE
+  
+  
+🔥 1. Java & Spring Boot – MUST HAVE
+  
+  
+- Strong hands-on experience with Java 11/17+.
+  
+- Experience with Spring Boot, Spring Security and Spring Data/JPA.
+  
+- Strong backend development and object-oriented programming skills.
+  
+  
+🔥 2. REST APIs & Microservices – MUST HAVE
+  
+  
+- Proven experience designing and developing REST APIs and microservices.
+  
+- Experience building scalable, high-throughput and low-latency APIs.
+  
+- Strong understanding of API design and integration.
+  
+  
+🔥 3. API Performance & Optimization – MUST HAVE
+  
+  
+- Experience with performance tuning, profiling and bottleneck resolution.
+  
+- Understanding of RPS, latency, throughput and scalability.
+  
+- Hands-on experience with load and stress testing.
+  
+  
+⚠️ OTHER IMPORTANT REQUIREMENTS
+  
+  
+- SQL and relational databases.
+  
+- Production troubleshooting and support.
+  
+- Automated testing using JUnit and integration testing.
+  
+- Docker, Kubernetes and cloud platforms, preferably GCP.
+  
+- CI/CD pipelines and monitoring tools such as Datadog.
+  
+- API security, OAuth2/OIDC and authentication/authorization.
+  
+  
+➕ NICE TO HAVE
+  
+  
+- Python programming.
+  
+- Sustainability & Climate domain experience.
+  
+- AI-assisted development, MCP and agentic AI.
+  
+- JMeter or Gatling.
+  
+  
+📩 TO APPLY, PLEASE SHARE:
+  
+  
+1. Email ID and updated resume.
+  
+2. Total years of experience.
+  
+3. Java experience (years).
+  
+4. Spring Boot experience (years).
+  
+5. REST API and microservices experience.
+  
+6. Experience with high-performance APIs and production optimization.
+  
+7. SQL/database experience.
+  
+8. Cloud and Kubernetes experience.
+  
+9. CI/CD and monitoring tools.
+  
+10. Current location.
+  
+11. Notice period / LWD.
+  
+12. Current CTC / Expected CTC.
+  
+13. English proficiency.
+  
+14. Are you willing to work from the office in Mumbai or Pune? (Yes/No)
+  
+  
+📩 Interested candidates, please share the above details ASAP.","IT Services and IT Consulting","https://www.linkedin.com/company/remote-wfh-india","https://media.licdn.com/dms/image/v2/D4D0BAQEFoLc6MuTJRg/company-logo_100_100/B4DZ8FbNX4JcAI-/0/1782502447001?e=2147483647&v=beta&t=7H4CEYm4-iHzWk7UIp8uObyN78Olf53DaDIx3hKZD1A","","","","","","","","","","",""
+"li-4499070230","linkedin","https://www.linkedin.com/jobs/view/4499070230","","Java Microservices Developer","Citi","Chennai, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"not applicable","","","","As an Applications Developer, AI and Java Microservices, you will design, build, and enhance application systems that combine Java engineering with modern AI and Gen AI tooling, including LLM orchestration and RAG. Working closely with Citi's technology team, you will shape application features that directly support business operations and customer-facing systems. This role offers the chance to apply intermediate-level programming expertise to real-world problems while growing into a trusted technical resource for your team.
+  
+  
+**Responsibilities**
+
+* Build and enhance application systems using Java and AI/ML tooling such as LLM orchestration and RAG, translating business requirements into working code.
+* Analyze existing applications to identify system enhancements, using scripting tools to interpret and refine code.
+* Partner with users, clients, and other technology teams to resolve issues and recommend effective programming solutions.
+* Install and support customer-facing applications to ensure reliable, secure performance.
+* Test and debug applications to identify vulnerabilities and strengthen system security.
+* Evaluate complex technical problems and recommend practical, implementable solutions.
+* Mentor junior analysts, sharing technical knowledge to build team capability.
+* Assess risk in daily decisions and escalate control issues to safeguard Citi and its clients.
+
+**Required Qualifications & Skills**
+
+* 4+ years of relevant experience in the financial services industry.
+* Intermediate-level experience in an applications development role.
+* Hands-on experience with Java, microservices, and AI/ML tooling such as LLM orchestration and RAG.
+* Clear and concise written and verbal communication skills.
+* Demonstrated problem-solving and decision-making abilities.
+* Ability to work under pressure and manage deadlines amid shifting priorities.
+* Bachelor's degree or equivalent practical experience.
+
+**What We Offer**
+At Citi, you will work alongside a global technology team building and evolving applications that power real client outcomes, with hands-on exposure to emerging AI and Java engineering practices.
+  
+  
+
+* A hybrid work model with 3 days in the office and 2 days working remotely, supporting a balanced routine.
+* Opportunities to build technical depth across Java, AI/ML, and modern application architectures.
+* Collaboration with global technology teams on high-impact projects.
+* Access to learning and development programs that support long-term career growth.
+* Resources that support financial wellbeing and work-life balance.
+
+Apply today to build innovative, AI-enabled applications that shape Citi's technology future.
+  
+  
+------------------------------------------------------
+  
+  
+**Job Family Group:**
+Technology
+  
+  
+------------------------------------------------------
+  
+  
+**Job Family:**
+Applications Development
+  
+  
+------------------------------------------------------
+  
+  
+**Time Type:**
+Full time
+  
+  
+------------------------------------------------------
+  
+  
+**Most Relevant Skills**
+Please see the requirements listed above.
+  
+  
+------------------------------------------------------
+  
+  
+**Other Relevant Skills**
+For complementary skills, please see above and/or contact the recruiter.
+  
+  
+------------------------------------------------------
+  
+  
+*Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.*
+*If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review*
+*Accessibility at Citi.*
+*View Citi’s EEO Policy Statement and the Know Your Rights poster.*","Banking, Financial Services, and Investment Banking","https://www.linkedin.com/company/citi","https://media.licdn.com/dms/image/v2/D4E0BAQFgF4xtqyXBcg/company-logo_100_100/company-logo_100_100/0/1719257286385/citi_logo?e=2147483647&v=beta&t=E0LjmXX_MaMB3pwg6W_ragjyCPSpChEG51ham_xSNVc","","","","","","","","","","",""
+"li-4411971776","linkedin","https://www.linkedin.com/jobs/view/4411971776","","Full Stack Desktop Developer","ExxonMobil India Careers","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/exxonmobil-india-careers","","","","","","","","","","","",""
+"li-4497947883","linkedin","https://www.linkedin.com/jobs/view/4497947883","","Application Developer-Cloud FullStack","IBM","Pune Division, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Introduction**
+A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences.
+  
+  
+**Your Role And Responsibilities**
+As an Application Developer: Cloud FullStack, you will develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components. You will utilize expertise in multiple layers of application development to deliver efficient and secure cloud-based solutions.
+  
+  
+**Your Primary Responsibilities Will Include**
+
+* Design and Develop Applications: Develop and deploy cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases.
+* Apply DevOps Methodologies: Apply DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications.
+* Collaborate on Cloud Environments: Work with senior level practitioners to design, build, and maintain cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools.
+* Integrate Multiple Technologies: Utilize expertise in multiple layers of application development, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases.
+
+**Preferred Education**
+Master's Degree
+  
+  
+**Required Technical And Professional Expertise**
+
+* Cloud-Based Application Development: Exposure to developing and deploying cloud-based applications using microservices design patterns, integrating front-end, back-end, and middleware components, and persisting data in NoSQL or RDBMS databases.
+* Multi-Layered Application Development: Exposure to utilizing expertise in multiple layers of application development, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases.
+* DevOps Methodologies and Tools: Exposure to applying DevOps methodologies and tools to ensure efficient development, testing, and deployment of cloud-based applications.
+* Cloud Environment Maintenance: Exposure to designing, building, and maintaining cloud environments, focusing on uptime, access, control, and network security using automation and configuration management tools.
+* Technology Integration: Exposure to integrating multiple technologies to deliver efficient and secure cloud-based solutions.
+
+**Preferred Technical And Professional Experience**
+
+* Cloud Security Knowledge: Exposure to cloud security measures, including uptime, access, control, and network security using automation and configuration management tools, is beneficial for this role.
+* Multi-Technology Integration: Familiarity with integrating multiple technologies, including Angular, React, CSS3, HTML5, Java, JEE, Spring, Hibernate, Groovy, REST/SOA services, APIGEE, API Connect, and NoSQL/RDBMS databases, is a plus.
+* DevOps Tool Expertise: Exposure to various DevOps tools and methodologies to ensure efficient development, testing, and deployment of cloud-based applications is desirable.","IT Services and IT Consulting","https://www.linkedin.com/company/ibm","https://media.licdn.com/dms/image/v2/D560BAQGiz5ecgpCtkA/company-logo_100_100/company-logo_100_100/0/1688684715866/ibm_logo?e=2147483647&v=beta&t=HPSmWLOCvdPkWO1nRWwjjmCNpaCqww20rSJ4E54QtxQ","","","","","","","","","","",""
+"li-4505368323","linkedin","https://www.linkedin.com/jobs/view/4505368323","","PYTHON DEVELOPER | PYTHON | FASTAPI | FLASK | DJANGO | REST APIs - Pune/Mumbai","Remote_WFH_INDIA","Mumbai, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"entry level","","","","🚀 WE'RE HIRING: PYTHON DEVELOPER | PYTHON | FASTAPI | FLASK | DJANGO | REST APIs
+  
+  
+AgileEngine is looking for a hands-on Python Developer to join an exciting engagement with,, focused on developing and maintaining Python applications, backend services, APIs and data-processing components supporting data and analytics products.
+  
+  
+📍 Locations: Mumbai | Pune
+  
+  
+🏢 Work Mode: Work from Office (WFO)
+  
+  
+💼 Experience: Relevant hands-on Python development experience required.
+  
+  
+🚨 CRUCIAL REQUIREMENTS – MUST HAVE
+  
+  
+🔥 1. Python Development – MUST HAVE
+  
+  
+- Strong hands-on Python software development experience.
+  
+- Ability to write clean, modular, reusable and maintainable code.
+  
+- Strong understanding of debugging and application development.
+  
+  
+🔥 2. APIs & Backend Development – MUST HAVE
+  
+  
+- Experience building and integrating REST APIs.
+  
+- Hands-on experience with frameworks such as FastAPI, Flask or Django.
+  
+- Experience developing backend applications and services.
+  
+  
+🔥 3. SQL & Database Integration – MUST HAVE
+  
+  
+- Strong SQL knowledge.
+  
+- Experience integrating Python applications with databases and data services.
+  
+  
+⚠️ OTHER IMPORTANT REQUIREMENTS
+  
+  
+- Git and version control.
+  
+- Automated testing, unit testing and regression testing.
+  
+- Production troubleshooting and performance monitoring.
+  
+- Experience collaborating with product, QA, research and operations teams.
+  
+  
+➕ NICE TO HAVE
+  
+  
+- ETL and batch processing.
+  
+- Cloud data integrations.
+  
+- Experience with data and analytics products.
+  
+- AI/ML integration into applications.
+  
+- Cloud platforms and CI/CD pipelines.
+  
+  
+📩 TO APPLY, PLEASE SHARE:
+  
+  
+1. Email ID and updated resume.
+  
+2. Total years of experience.
+  
+3. Python development experience (years).
+  
+4. FastAPI / Flask / Django experience.
+  
+5. REST API development experience.
+  
+6. SQL and database experience.
+  
+7. ETL / batch processing experience.
+  
+8. Cloud and CI/CD experience.
+  
+9. Automated testing experience.
+  
+10. Current location.
+  
+11. Notice period / LWD.
+  
+12. Current CTC / Expected CTC.
+  
+13. English proficiency.
+  
+14. Are you willing to work from the office in Mumbai or Pune? (Yes/No)
+  
+  
+📩 Interested candidates, please share the above details ASAP.","IT Services and IT Consulting","https://www.linkedin.com/company/remote-wfh-india","https://media.licdn.com/dms/image/v2/D4D0BAQEFoLc6MuTJRg/company-logo_100_100/B4DZ8FbNX4JcAI-/0/1782502447001?e=2147483647&v=beta&t=7H4CEYm4-iHzWk7UIp8uObyN78Olf53DaDIx3hKZD1A","","","","","","","","","","",""
+"li-4505385363","linkedin","https://www.linkedin.com/jobs/view/4505385363","","Python Developer (AI Products)","Sharedpro","Vadodara, Gujarat, India","2026-12-30","fulltime","","","","","",False,"entry level","","","","* No IT service projects. No client tickets. At Sharedpro you build our own AI products, on our own in-house NVIDIA GPU servers.
+
+What we're building:
+
+• AI Interviewer: holds a real spoken interview and answers in about 1.4 seconds, before the silence gets awkward
+
+• Turn-taking model: predicts when the AI should speak and when it should keep listening
+
+• Phone screening agent: calls candidates and has a natural conversation
+
+• Expression API: measures 48 dimensions of facial expression from video
+
+• Communication Lab: measures pace, pauses and clarity from the audio itself
+
+Speech, vision and language models, all in one team. We're backed by IIM Ahmedabad and 100X.VC.
+
+Role
+
+Full time, on site in Vadodara, 5 days a week. Up to ₹6 lakh a year (CTC), depending on experience.
+
+You'll take one or two of these products and own your part, from prototype to live:
+
+• Build Python services in FastAPI, with WebSockets for live audio and video
+
+• Get AI models running fast on our own GPUs
+
+• Connect speech, vision and language models into features people use
+
+• Release your work, watch how it does, and improve it
+
+What you get:
+
+• GPUs we own, so no waiting for a cloud budget
+
+• Work that goes live every week, not every quarter
+
+• A team that travels together too: Goa in 2025 and 2026
+
+Qualifications
+
+• 1 to 3 years of backend development experience
+
+• Strong Python, with FastAPI, Flask or Django
+
+• REST APIs, async code, and MySQL or PostgreSQL
+
+• Git, Docker and basic Linux
+
+You can learn these here: PyTorch, Triton, ONNX, Qdrant, speech and vision models, GPU tuning. Some Java is a plus.
+
+You don't need every line above. If you've built something hard in Python, apply.
+
+No cover letter. Send your CV, a link to something you built, and a few lines on the hardest bug you've fixed. Tell us your notice period too.
+
+Sharedpro is an equal opportunity employer. We hire on evidence of capability.","IT Services and IT Consulting","https://in.linkedin.com/company/sharedpro.in","https://media.licdn.com/dms/image/v2/C560BAQEM_U8lJLxvVQ/company-logo_100_100/company-logo_100_100/0/1641910158587/sharedproin_logo?e=2147483647&v=beta&t=3G7ehzxVsY5VOMCikNu2_X4aFyLWMhHbcH-IxexgoBQ","","","","","","","","","","",""
+"li-4463999100","linkedin","https://www.linkedin.com/jobs/view/4463999100","","Application Developer-Cloud FullStack","IBM","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/ibm","","","","","","","","","","","",""
+"li-4500052023","linkedin","https://www.linkedin.com/jobs/view/4500052023","","Senior Software Engineer","MongoDB","Gurugram, Haryana, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","MongoDB is seeking a Senior Software Engineer to join the Atlas Clusters Organization. The organization is responsible for building MongoDB Atlas, our database as a service offering and fastest growing product. Atlas allows users to deploy fault-tolerant, secure, globally distributed MongoDB clusters in just minutes. This includes developing software to interface with the three major cloud providers (AWS, Azure, and GCP) in order to bring security, durability, availability, and performance to all deployments of MongoDB.
+  
+  
+We are forming a new Atlas Clusters team in the Gurugram area. This team will focus on doing the engineering work to improve core functionality of the Atlas Cluster DBaaS product such as provisioning, scaling, and managing Atlas Clusters. The Senior Software Engineer who fills this position will be pivotal in growing that team.
+  
+  
+We are looking to speak to candidates who are based in Gurugram for our hybrid working model.
+  
+  
+What you’ll do
+  
+  
+
+* Build and design new features for MongoDB Atlas
+* Contribute to and lead complex technical projects
+* Work with stakeholders throughout MongoDB to build our roadmap and product offerings
+* Work with customers and support engineers to fix issues and become part of our on-call rotation
+* Collaborate with team members to develop our codebase, best practices, and design principles
+* Foster an inclusive and respectful work environment according to MongoDB's Core Values
+
+We’re looking for someone who
+  
+  
+
+* Has at least 6 years of professional software development experience
+* Is skilled at writing large-scale, distributed backend systems in a compiled language (Go, Java, C#, etc.).
+* Has experience with at least one major cloud provider technology (AWS, Azure, GCP)
+* Has led the launch of a new module and maintained it in production
+* Is eager to solve tough problems
+* Has excellent communication skills
+* Is curious, collaborative, and motivated
+
+Success Measures
+  
+  
+
+* In 3 months, you'll have shipped code into production and collaborated with the team to solve tough problems
+* In 6 months, you'll have contributed to a large project and joined our on-call rotation
+* In 12 months, you'll have designed new features, led development work, and become a go-to expert on parts of the system
+
+**About MongoDB**
+MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.
+  
+  
+With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.
+  
+  
+Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.
+  
+  
+To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!
+  
+  
+MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.
+  
+  
+MongoDB is an equal opportunities employer.
+  
+  
+*Req ID: 4273631650*","Software Development","https://www.linkedin.com/company/mongodbinc","https://media.licdn.com/dms/image/v2/C4D0BAQFKe8PwqzyHyA/company-logo_100_100/company-logo_100_100/0/1635171226992/mongodbinc_logo?e=2147483647&v=beta&t=XQ9gwijDSDjLOQk3lG85H5PUI5-eUAl6eAe-e3K01UA","","","","","","","","","","",""
+"li-4490418727","linkedin","https://www.linkedin.com/jobs/view/4490418727","","Product Software Engineer","Wolters Kluwer","Chennai, Tamil Nadu, India","2026-12-30","","","","","","",False,"","","","","","","https://nl.linkedin.com/company/wolters-kluwer","","","","","","","","","","","",""
+"li-4483299423","linkedin","https://www.linkedin.com/jobs/view/4483299423","","Lead Java Full Stack Developer","Cadence","Pune/Pimpri-Chinchwad Area","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.**
+MSC Software develops CAE software applications for high-end engineering simulation and engineering data management. MSC is looking for an experienced computer scientist who is familiar with profound Web programming and backend architecture experience to design and implement next generation simulation data management software architecture.
+  
+  
+EDUCATION (state degree and field)
+  
+  
+BTech or MTech in Computer Science, Engineering, or related fields.
+  
+  
+**Work Experience**
+5+ years of experience implementing commercial software.
+  
+  
+**Must Have**
+KNOWLEDGE, SKILLS AND ABILITIES
+  
+  
+
+* Strong proficiency in Java, JavaScript, Typescript
+* Experience in Angular 18+, Angular Material UI, HTML, CSS, SCSS, React
+* Deep knowledge of multi-layered software architecture incl. micro-service architecture
+* Experienced in working on complex object models
+* Knowledge of relational databases and SQL
+* Knowledge of data persistence and processing on heterogeneous cloud environments as well as in mixed hybrid space
+* Sound knowledge of Unix/Linux environments
+* Experience in Git, JIRA, Azure DevOps
+* Knowledge of scripting languages: Shell, Python etc.
+* Knowledge of multi-threading and synchronization
+
+**Added Advantage**
+
+* Knowledge of containerization technologies e.g. Docker
+* Knowledge in large, high-performance storage
+* Authentication technologies such as OAuth, SSO, OIDC
+* Web app testing (jest, playwright)
+* Basic knowledge of HPC environments and queueing systems
+* An appreciation for physics or engineering
+* Familiar with full-stack web architecture
+* Familiarity with automated testing patterns, including Web UI
+* Knowledge of coding guidelines and compliance
+* Good verbal and written communication skills
+
+**Duties/Responsibilities**
+
+* Develop software in CAE and SPDM (Simulation and Process Data Management) domain following set coding standards and in accordance with web applicable software development methodology and release processes
+* Implement automated test cases for delivered functionality
+* Provide technical solutions for the development, design, and systems integration
+* Utilize software engineering tools such as configuration management systems, build processes, and debuggers in the software development process
+* Provide Technical inputs in areas of estimation, feasibility, technology, automation, and project implementation
+
+**We’re doing work that matters. Help us solve what others can’t.**","Software Development","https://www.linkedin.com/company/cadence","https://media.licdn.com/dms/image/v2/C560BAQFORFBYBIoPHQ/company-logo_100_100/company-logo_100_100/0/1630668285973?e=2147483647&v=beta&t=2J-kabPjQZhiv-NQmJBV5GTY1H_oVFa73HtuaA2-b0M","","","","","","","","","","",""
+"li-4505388201","linkedin","https://www.linkedin.com/jobs/view/4505388201","","Software Engineer","setlmint.com","Mumbai, Maharashtra, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/setlmint.com","","","","","","","","","","","",""
+"li-4491187958","linkedin","https://www.linkedin.com/jobs/view/4491187958","","Software Engineer - Simcenter Inspire","Siemens Digital Industries Software","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","Company Overview : Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in our daily lives are being conceived and manufactured using our Product Lifecycle Management (PLM) software.
+  
+  
+Position Overview Division / Team: Commercial Software / Simcenter Inspire
+  
+  
+Simcenter Inspire is an advanced simulation-driven platform that supports multibody dynamics solutions within the Siemens Simcenter portfolio. It empowers engineers and analysts to rapidly simulate, analyze, and optimize complex mechanical systems and vehicle mechanisms from the conceptual design stage.
+  
+  
+The automotive vertical within Simcenter Inspire and Simcenter Motionview/Motionsolve is designed to enhance user experience in modeling and solving complex vehicle models and automotive sub-systems, and to accelerate vehicle dynamics, durability, and performance validation while minimizing physical prototyping.
+  
+  
+We are seeking a highly motivated Software Engineer to join the Simcenter Inspire development team. This person will be responsible for developing easy-to-use graphical user interfaces (GUIs), robust 1-D / 3-D mathematical models and libraries, and ensuring high software quality through automated testing and CI/CD practices.
+  
+  
+Specifically, the role encompasses:
+  
+  
+
+* Controller modelling for vehicle systems and simulation control.
+* Mathematical models of tire and road interactions to accurately simulate vehicle dynamics.
+* Product documentation to deliver high-quality technical reference and user guides.
+* Skill matrix creation and maintenance for MCPs (Model Context Protocols / AI agent capabilities).
+* Quality control processes and CI/CD management to oversee automated testing pipelines, build validation, and software release health.
+
+Key Responsibilities
+  
+  
+
+* Collaborate with Program Managers, Customer Support Teams, and occasionally customers to understand solution requirements and technical specifications.
+* Conceptualize, design, and develop clean, maintainable, and efficient code in Python, C++, and other object-oriented languages.
+* Develop 1-D / 3-D mathematical models and libraries of vehicle sub-systems, electrical sub-systems relevant to automobiles, full vehicle models, etc.
+* Conceptualize, design, and develop intuitive graphical user interfaces (GUIs) for automotive simulation workflows.
+* Maintain and develop source code on math models of controllers and tire-road interaction models that integrate seamlessly with solvers during simulation.
+* Leverage AI coding assistants (such as GitHub Copilot) effectively to accelerate coding tasks, boilerplate generation, and debugging.
+* Act as the first line of quality control for developed features, establishing and executing robust quality control processes and rigorous peer design reviews.
+* Manage, maintain, and expand CI/CD pipelines, automated test suites, and Build Validation Tests derived from real-world product usage scenarios.
+* Monitor product health, troubleshoot pipeline failures, and ensure seamless automated test execution across builds.
+* Produce high-quality source material, product documentation, and technical documentation for end users and internal teams.
+* Define and maintain skill matrices for MCPs (Model Context Protocols) to support AI agent capabilities and integrations.
+* Participate actively in agile development planning, status reporting, and knowledge-sharing sessions.
+
+**Qualifications**
+
+* Bachelor's or Master's degree in Mechanical Engineering or Automotive Engineering.
+* 3 - 7 years of professional software development experience.
+* Expertise in Python, C++, or other object-oriented programming languages.
+* Very strong grasp of fundamental concepts in mechanical and automotive engineering.
+* Good or highly adaptable in utilizing AI coding assistants (e.g., GitHub Copilot) to enhance coding productivity.
+* Hands-on experience with CI/CD management, pipeline maintenance, and automated testing workflows.
+
+**Preferred Skills**
+
+* Direct knowledge of vehicles in general and vehicle dynamics in particular, as utilized by automotive OEMs.
+* Solid understanding of multi-body dynamics and its usage in engineering simulations.
+
+**Additional Skills**
+
+* Excellent verbal and written communication skills, with the ability to articulate technical concepts clearly to peers and program managers.
+* Goal and team-oriented, driven to achieving high quality.
+* Strong time management and organizational skills with a passion for excellence.
+
+We are Siemens: At Siemens Software, flexibility is how we work—hybrid by default, built on trust and autonomy. Together, 30,000 people across more than 200 countries build technology that shapes the real world. You’ll grow through real projects, strong technical peers, and global mobility, backed by the scale and benefits of an industrial software leader. We’re committed to equality and inclusion, and we hire based on merit, skills, and impact. Bring your curiosity and creativity and help us shape tomorrow!.
+  
+  
+Our Commitment to Equity and Inclusion in our Diverse Global Workforce We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.
+  
+  
+Siemens Software. Transform the Everyday
+  
+  
+#SaaS","Software Development","https://www.linkedin.com/company/siemenssoftware","https://media.licdn.com/dms/image/v2/D4E0BAQFTiUh1DUJ3fA/company-logo_100_100/company-logo_100_100/0/1719793387652/siemenssoftware_logo?e=2147483647&v=beta&t=o3SrSdxMeP1br7rpKknaX62uVBkomXcqvR0mjnb0kBc","","","","","","","","","","",""
+"li-4483537921","linkedin","https://www.linkedin.com/jobs/view/4483537921","","Software Engineer: C/C++/Python & Layer 2 (L2), Layer 3 (L3), VXLAN | 5 to 9yrs| Bangalore","Cisco","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Meet The Team**
+The Cisco Data Center Networking (DCN) Engineering group leads innovation in building products that power the world’s largest networks. As the networking industry evolves and modernize to meet the needs of the modern Artificial Intelligence and Edge Computing workloads our team is uniquely positioned to drive this transformation.
+  
+  
+We work closely with large Hyperscale and Enterprise customers to meet their AI/ML networks solutions by building Cisco’s next generation Silicon One Asics based Nexus 9000 series Network platforms with innovative NX-OS based software solutions.
+  
+  
+Joining our team means working on transformative ideas that are shaping the future of Data center AI infrastructure. You’ll collaborate with industry leaders, contribute to innovative advancements in Data Center networking solutions, and drive revolutionary progress in the field. We value our customers and thrive on teamwork.
+  
+  
+Come prepared to grow, be inspired, and make a difference. Together, we are redefining what’s possible in the world of AI datacenter infrastructure routers and switches.
+  
+  
+**Your Impact**
+As a Software Engineer, you will design and develop a broad set of advanced networking features with emphasis in the Ultra-Low Latency(ULL)forwarding layer 1-3 services and HPT solutions. With the foundational capabilities of our next‑generation platforms already established, this role offers a true ground‑floor opportunity to drive the next phase of product growth. You will help shape our convergence strategy in the Hyperscaler data center space and deliver high‑impact features powering Web, Cloud, Data Center networking solutions.
+  
+  
+
+* Design, implement, and test C, C++, with Linux based operating systems to develop highly scalable software systems on high‑performance network devices.
+* Hands-on embedded software development with excellent trouble shooting skills
+* Build, optimize, and enhance the Port complex control plane, Layer2, Layer3 and PTP software’s leverage the capabilities of Cisco’s advanced Silicon One networking hardware/ASICs.
+* Champion AI/ML integration into the platform workflow, utilizing your demonstrated hands-on experience to design solutions that boost efficiency and remove delivery barriers
+* Collaborate closely with cross functional team lead engineers to ensure seamless development and integration of software modules to deliver high-quality solutions.
+* Proactively identifies and participates in the resolution of sophisticated problems that impact the direction of the business.
+* Develops and delivers innovative approaches that benefit customers and/or clients.
+* Contributes to the development of annual organizational objectives/priorities.
+* Builds and maintains long-term relationships with key stakeholders to ensure products and services reflect the needs and direction of the business.
+
+**Minimum Qualifications**
+
+* Masters/Bachelors ECE/CS with 4+ years of related experience in networking software development
+* Strong understanding and Hands-on development experience delivering large-scale embedded system control and data plane technologies, including L2/L3 networking and VXLAN-based EVPN fabrics using C/C++ as development language on a Linux based OS on networking switches and routers. Candidates must demonstrate deep technical fluency—beyond to provide architectural oversight and design guidance
+* Experience with Layer 2 (L2), Layer 3 (L3), VXLAN, PTP and ULL networking technologies, protocols, and data‑plane behaviors.
+* Experience in Python with the ability to develop scalable, maintainable, and production-ready software solutions.
+* AI Proficiency: Demonstrated hands-on experience building and integrating AI/ML solutions into software workflows, including a clear understanding of the associated risks
+
+**Preferred Qualifications**
+
+* Communication & Influence: Excellent verbal and written communication skills with the ability to synthesize complex technical updates.
+* Experience with Nexus 9000 series networking platform is a plus
+
+Why Cisco?
+  
+  
+At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.
+  
+  
+Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.
+  
+  
+We are Cisco, and our power starts with you.
+  
+  
+**Disclaimer**
+**About**
+To ensure that we hire the best talent in the right way, we follow a strict hiring process and recently, Cisco has been made aware of fraudulent recruiters claiming to be from the company. Please be advised that any communication from Cisco about careers will:
+  
+  
+
+* be in direct response to an application you have submitted through the company career site
+* begin with screening or an interview
+* originate from a Cisco email address, and
+* be conducted across email, phone, or WebEx
+
+Cisco will never make a job offer without conducting an interview process or ask you for money in any way. If you have been requested to apply for a role or have received an offer from a site other than https://careers.cisco.com or cisco.wd5.myworkday.com, do not provide any personal identifying information, including your Aadhaar or other personal identifying number, birth certificate, banking information, driver's license, or passport.
+  
+  
+If you are the target of a recruiting scam, consider filing a report with your local law enforcement authorities. Cisco bears no responsibility, and cannot be held liable, for any claims, damages, expenses, or other inconvenience resulting from or in any way connected to recruiting scams.","Software Development","https://www.linkedin.com/company/cisco","https://media.licdn.com/dms/image/v2/D560BAQFYnR_Zrm87Dg/company-logo_100_100/B56ZnMyVr4HUAQ-/0/1760077372453/cisco_logo?e=2147483647&v=beta&t=-FnJBwOSzJBs2mZI3Vt8hsrLNZhBuwEXpMas5hClACE","","","","","","","","","","",""
+"li-4500265313","linkedin","https://www.linkedin.com/jobs/view/4500265313","","Software Engineering II","Vontier","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","Software Engineer II
+  
+  
+The Software Engineer role requires to participate on the Agile Program team by working collaboratively to design, develop, and maintain software application and platform contributing to project planning and execution. This role will practice software design principles, data structures, algorithms and Agile development methodologies. This also includes identifying and resolving software defects by unit testing in Sprints, optimizing code, resolve performance issues, and other problems that may arise during development and after deployment. Taking ownership of the features will involve working closely with Product managers, Program managers, Security team and other engineers to define requirements, plan features, and ensure successful project delivery.
+  
+  
+As a self-motivated and innovative thinker, the SDE will work in a fast-paced and dynamic environment by learning new technologies, tools, and methodologies in the Payments domain and contribute to the team's effectiveness.
+  
+  
+
+* Location: Bangalore
+* Purpose of Position: Software Engineer will be responsible for the development and enhancement of the payment platforms
+* Key Responsibilities:
+* Design and Develop software for payments platform – core and feature enhancement
+* Verify and validate platform against legacy performance and full operating conditions
+* Conducting code reviews to maintain code quality, adherence to standards, and identify potential issues
+* Deliver quality and effective applications as per company and PCI standards
+* Sustaining Development and Integration
+* Create and maintain clear and comprehensive documentation, including design specifications, user guides, and code documentation.
+* Relationships
+* Reports to– Software Engineering Manager
+* Collaborates with Application Teams, Product Management, Security team
+* Daily interaction with members of the software development team and cross-functional teams
+* Education & Experience:
+
+Total Experience in years: 4-6 Years of Design and Development experience in C, C++
+  
+  
+Graduation/ Degree: B.E. Degree in Computer Science, Software Engineering, Computer Engineering or equivalent
+  
+  
+
+* Background and Skills:
+
+**The Ideal Candidate Must Have**
+
+* Knowledge of Linux OS and driver development
+* Excellent debugging, troubleshooting and problem-solving skills
+* Experienced in Multithreading, Socket Programming, UML
+
+**Preferred**
+
+* Embedded systems experience
+* Payments Domain (ISO 8583 Format, EMV understanding, Data Encryption. BIN ranges-PAN, End-to End transaction processing)
+* Multithreading
+* Experience in Scrum Framework
+* JIRA, SVN, GitHub
+* Measures of Performance
+* Project and Organization KPI Metrics
+* Ability to take on tasks of increasing complexity and ambiguity
+* What you will get:
+* Opportunity to work in a global environment
+* Exposure to various functions and on-site technical labs
+* Ability to create solutions that make for a positive customer experience
+* Exposure to work and interact with the global payment teams and learn about payment products
+* Opportunity to work in a flexible environment and with a very open-minded culture and ample opportunities to learn about Gilbarco products","Transportation Equipment Manufacturing","https://www.linkedin.com/company/vontier","https://media.licdn.com/dms/image/v2/D4E0BAQETMLUI1EeX5w/company-logo_100_100/B4EZoHTKoWIQAU-/0/1761059056515/vontier_logo?e=2147483647&v=beta&t=QCDLuFOcB6-ePkOPj_M0PeroRdExcn6g_eY6h2WRLlE","","","","","","","","","","",""
+"li-4505377257","linkedin","https://www.linkedin.com/jobs/view/4505377257","","Staff, Software Engineer","Walmart Global Tech India","Chennai, Tamil Nadu, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/walmartglobaltechindia","","","","","","","","","","","",""
+"li-4417939691","linkedin","https://www.linkedin.com/jobs/view/4417939691","","Senior Software Engineer","N-able","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Why N-able**
+At N-able, we’re not just helping businesses be secure —we’re redefining what it means to be cyber resilient. Our end-to-end platform blends AI-powered capabilities and flexible tech stacks, so customers can manage, secure, and recover with confidence. But the real power behind it all? Our people. We’re a global crew of N-ablites, who love solving complex problems, sharing knowledge, and delivering solutions that actually make a difference. If you're into meaningful work, fast growth, and a team that’s got your back, you’ll be surrounded by people who believe in what they do—and in you.
+  
+  
+We are looking for a Senior Software Engineer to join our multi-tenant services team working on one of N-able’s flagship products. You will design and build distributed systems that power Fusion’s technology stack, ensuring scalability, reliability, and performance.
+  
+  
+**What You'll Do**
+
+* 8+ years of total software development experience
+* Design and implement features across multiple layers (backend, services, APIs) using Go and modern distributed architectures.
+* Work with event-driven systems, microservices, and multi- threaded architectures.
+* Apply best practices for upsert patterns and distributed data management, including strategies for multiple data copies for
+* Collaborate on solutions leveraging DocumentDB, OpenSearch, SpiceDB, AWS Neptune, and GraphQL.
+* Write disciplined, high-quality code
+* Small, meaningful commits
+* Clear commit messages
+* Regular, high-quality PRs with system impact awareness
+* Apply strong testing practices:
+* Understand the testing pyramid
+* Implement unit tests, Ginkgo for behaviour-driven testing, and K6 for performance testing.
+* Participate in code and design reviews, providing technical feedback and guidance.
+* Identify and resolve complex issues, including debugging in customer environments.
+* Contribute to backlog estimation and scoping for team
+
+**What You'll Bring**
+
+* Proven ability or strong potential to work with Fusion's technology set:
+* Go, event-driven distributed systems, DocumentDB, OpenSearch, SpiceDB, AWS Neptune, GraphQL, microservices, multi-threaded architectures.
+* Solid understanding of distributed data practices and upsert patterns.
+* Experience with cloud-native design and commercial cloud platforms (AWS preferred).
+* Strong analytical and problem-solving skills.
+* Familiarity with Agile development practices.
+* Ability to balance long-term architectural strategy with short-term deliverables.
+* Bonus: Experience with C#, Java, or other languages; ASP.NET, Python, Angular, JavaScript, SQL.
+
+**Purple Perks**
+
+* Group Medical , Personal Accident & Term life coverage
+* Generous PTO and observed holidays
+* 2 Paid VoluNteer Days per year
+* Employee Stock Purchase Program
+* FuN-raising opportunities as part of our giving program
+* N-ablite Learning – custom learning experience as part of our investment in you
+* The Way We Work – our hybrid working model based on trust and flexibility
+
+**About N-able**
+At N-able, our mission is to protect businesses against evolving cyberthreats with an end-to-end cyber resilience platform to manage, secure, and recover. Our scalable technology infrastructure includes AI-powered capabilities, market-leading third-party integrations, and the flexibility to employ technologies of choice—to transform workflows and deliver critical security outcomes. Our partner-first approach combines our products with experts, training, and peer-led events that empower our customers to be secure, resilient, and successful.
+  
+  
+#SN
+  
+  
+# Hybrid","Computer and Network Security","https://www.linkedin.com/company/n-able","https://media.licdn.com/dms/image/v2/C4D0BAQE4CZl04FEMzw/company-logo_100_100/company-logo_100_100/0/1630559883938/n_able_logo?e=2147483647&v=beta&t=cP2rGsG3Aw8RGXClui8iiUMwiGpU319cPPpDgvi4XcM","","","","","","","","","","",""
+"li-4484089340","linkedin","https://www.linkedin.com/jobs/view/4484089340","","Vice President, Full-Stack Engineer","BNY","Pune/Pimpri-Chinchwad Area","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/bnyglobal","","","","","","","","","","","",""
+"li-4505384335","linkedin","https://www.linkedin.com/jobs/view/4505384335","","AI-Focused Backend Engineer","Plum","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**About Plum**
+Plum is an employee insurance and health benefits platform focused on making healthcare and insurance simple, accessible and inclusive for modern organizations.
+  
+  
+With healthcare costs rising significantly faster than general inflation, access to quality healthcare and insurance remains a challenge for millions of Indians. Plum is on a mission to provide the highest-quality insurance and healthcare to
+**10 million lives by FY2030**
+, through companies that care.
+  
+  
+Today, Plum protects thousands of companies and their employees, and is backed by
+**Tiger Global and Peak XV Partners**
+.
+  
+  
+**The Role**
+We are looking for an
+**AI-Focused Backend Engineer**
+to build scalable backend systems and intelligent AI-powered applications that improve how Plum operates and delivers value to its customers.
+  
+  
+This role sits at the intersection of
+**backend engineering, applied AI and automation**
+. You will design and develop reliable APIs and services while leveraging LLMs, AI agents, RAG and automation frameworks to solve complex business problems.
+  
+  
+You will work closely with Product, Engineering and business teams to identify opportunities, architect solutions and take them from concept to production. The ideal candidate combines strong backend fundamentals with a hands-on, AI-first approach to building software.
+  
+  
+**What You'll Do**
+**Backend Engineering & Architecture**
+
+* Design, develop and maintain scalable, low-latency and highly available backend services and APIs.
+* Build reusable, testable, secure and efficient code to power product features and internal applications.
+* Design and integrate databases, APIs and multiple data sources into reliable systems.
+* Drive architectural decisions around system design, performance, scalability and reliability.
+* Own backend projects end-to-end, from technical discovery and design to implementation, deployment and production maintenance.
+* Identify and drive improvements in code quality, system performance, security and engineering practices.
+
+**AI Engineering & Automation**
+
+* Design and build LLM-powered applications, AI agents, copilots and intelligent automation workflows.
+* Apply LLMs, prompt engineering, Retrieval-Augmented Generation (RAG) and agentic workflows to solve real-world business and product problems.
+* Build AI-powered services and integrate them into existing backend systems through APIs and microservices.
+* Experiment with AI development tools and coding agents to accelerate development, testing and debugging.
+* Develop evaluation frameworks, automated testing and feedback loops to measure the reliability and quality of AI applications.
+* Implement appropriate guardrails around data privacy, security, accuracy and responsible AI usage.
+
+**Product & Cross-functional Ownership**
+
+* Collaborate with Product, Frontend, UX and business stakeholders to identify high-impact problems and translate them into technical solutions.
+* Work with teams across Claims, Sales, Marketing, Finance and Customer Success to identify opportunities for AI-led automation.
+* Build and ship production-ready solutions, iterate based on feedback and drive adoption.
+* Take ownership of technical decisions, communicate trade-offs and contribute to improving overall engineering standards.
+
+**What We're Looking For**
+**Backend Engineering**
+
+* **5–7 years of experience**
+  building and shipping backend applications in production.
+* Strong proficiency in one or more backend technologies such as
+  **Node.js, Java, Python, Go or equivalent**
+  .
+* Hands-on experience with frameworks such as Express, NestJS, Spring Boot, Django, FastAPI or equivalent.
+* Strong understanding of RESTful APIs, microservices, asynchronous processing and distributed systems.
+* Experience working with relational and/or NoSQL databases such as PostgreSQL, MySQL, MongoDB or equivalent.
+* Understanding of system design principles, API scalability, performance optimization and high availability.
+* Experience with testing, debugging, monitoring, deployment and maintaining production-grade applications.
+
+**AI & Automation**
+
+* Hands-on experience building applications or workflows using LLMs and modern AI technologies.
+* Understanding of prompt engineering, RAG architectures, embeddings, vector databases and AI agents.
+* Experience integrating AI models and services into backend applications through APIs.
+* Familiarity with frameworks and tools such as LangChain, LlamaIndex, OpenAI APIs, or equivalent.
+* Experience with AI evaluation, automated testing, observability and techniques to improve the reliability of AI-generated outputs.
+* An AI-first development mindset, including practical use of tools such as Cursor, GitHub Copilot or other AI coding agents.
+
+**Ownership & Engineering Mindset**
+
+* Ability to own projects from problem discovery and solution design through production deployment.
+* Strong problem-solving skills and the ability to make sound technical decisions independently.
+* Comfortable working in a fast-paced, iterative environment with cross-functional teams.
+* Self-motivated, proactive and capable of driving projects with minimal supervision.
+* Strong focus on writing maintainable code and building reliable, secure and scalable systems.
+
+**Bonus Points**
+
+* Experience building and maintaining production-grade AI agents or automation platforms.
+* Experience with cloud infrastructure and deployments on AWS, GCP or Azure.
+* Familiarity with event-driven architectures, queues and workflow orchestration.
+* Experience with vector databases and AI evaluation frameworks.
+* Contributions to open-source backend or AI projects.
+* Experience maintaining production-grade open-source software.
+
+**Proof of Work Matters**
+We value demonstrated engineering ability and real-world problem-solving.
+  
+  
+We'd love to see:
+
+* GitHub repositories or open-source contributions.
+* AI-powered applications, agents or automation workflows you've built.
+* Backend systems or APIs you've designed and shipped.
+* Technical write-ups, architecture documents or demos explaining your work.
+
+**Working, production-grade solutions and demonstrable ownership matter more than familiarity with a long list of tools.**","Wellness and Fitness Services, Mental Health Care, and Insurance","https://www.linkedin.com/company/plumhq","https://media.licdn.com/dms/image/v2/D4E0BAQF0goLNq82tLg/company-logo_100_100/B4EZ992SFNHwAI-/0/1784522810068/plumhq_logo?e=2147483647&v=beta&t=wbdWP7jvUvOKd9JaAAaloqninMpCeaCTtJBUZ1ZoCVs","","","","","","","","","","",""
+"li-4506530756","linkedin","https://www.linkedin.com/jobs/view/4506530756","","Full Stack Engineer - Node.js and React","HYrEzy Tech Solutions","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**About The Company**
+Our client is a US-headquartered payments company that is building its India engineering centre in Bengaluru. The India team owns core payment products from start to finish and works closely with the US leadership. We will share the company name with shortlisted candidates.
+  
+  
+**About The Role**
+You will own features from start to finish across Node.js services and React screens on a payments platform used by merchants in the US. You will work on both sides of the product, from the data model and API to the page that the customer sees.
+  
+  
+**Location:**
+Bengaluru
+  
+  
+**Employment type:**
+Full time
+  
+  
+**Experience:**
+3 to 7 years in full stack development
+  
+  
+**What You Will Do**
+
+* Build features across Node.js and TypeScript APIs and React interfaces
+* Design data models and APIs together with the product team
+* Write clean, tested code and take features from idea to production
+* Deploy and run services on AWS, and watch how they perform after release
+* Improve page speed, API response time and overall reliability
+* Review code and help raise engineering standards in a growing team
+* Work with designers, product managers and US engineers in short release cycles
+
+**What We Are Looking For**
+
+* 3 to 7 years of full stack development with Node.js and React
+* Strong TypeScript or modern JavaScript
+* Good knowledge of SQL databases such as PostgreSQL or MySQL, and REST API design
+* Hands-on experience with AWS
+* Experience in a product company, with ownership of features from start to finish
+* Clear communication in English, as you will work with colleagues in the US
+
+**Good to have**
+
+* Experience in payments or fintech
+* CI/CD pipelines and infrastructure as code, such as Terraform
+* Experience as an early member of a new engineering team
+
+**Why consider this role**
+
+* You join early and help shape how the India engineering centre works
+* You own complete work, not only small tasks
+* You work directly with product and engineering leaders in the US
+
+Skills: typescript,aws,rest apis,node.js,postgresql,react","Financial Services","https://www.linkedin.com/company/hyrezy-tech-solutions","https://media.licdn.com/dms/image/v2/D4D0BAQGSBB7cXutjAQ/company-logo_100_100/company-logo_100_100/0/1738214390481?e=2147483647&v=beta&t=ezpTilBzfrL-PrViHNLbLJsnD_allTYnr25EEBSpkmA","","","","","","","","","","",""
+"li-4506533552","linkedin","https://www.linkedin.com/jobs/view/4506533552","","Senior Backend & Systems Engineer","8th Element","Hyderabad, Telangana, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/8thelement-ai","","","","","","","","","","","",""
+"li-4475561412","linkedin","https://www.linkedin.com/jobs/view/4475561412","","Engineer Senior, Software (. Net ,C#, CI/CD)","FIS","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","****Position Type ~****
+Full time
+  
+  
+****Type Of Hire ~****
+Experienced (relevant combo of work and education)
+  
+  
+****Education Desired ~****
+Bachelor of Computer Engineering
+  
+  
+****About The Role****
+As the world works and lives faster, FIS is leading the way. Our fintech solutions touch nearly every market, company and person on the planet. Our teams are inclusive and diverse. Our colleagues work together and celebrate together. If you want to advance the world of fintech, we'd like to ask you~ Are you FIS?
+  
+  
+****About The Role~****
+We are seeking an experienced
+**Senior Software Engineer**
+to design, develop, maintain, and support business-critical enterprise applications and services. This role requires strong technical expertise, end-to-end ownership, and the ability to lead complex initiatives that improve application reliability, scalability, security, and operational efficiency. The ideal candidate combines software development excellence with strong problem-solving skills and a passion for delivering high-quality solutions that drive business outcomes.
+  
+  
+****What You Will Be Doing****
+
+* Design, develop, test, and maintain enterprise software applications and services using modern software engineering practices
+* Lead the delivery of complex technical initiatives and participate in architectural and design discussions
+* Analyze, troubleshoot, and resolve production issues while driving root cause analysis and long-term corrective actions
+* Support and enhance CI/CD pipelines, deployment automation, and engineering productivity tools
+* Collaborate with product owners, business analysts, QA engineers, operations teams, and other stakeholders to deliver high-quality solutions
+* Implement secure coding practices and address application security vulnerabilities
+* Contribute to application reliability, performance tuning, monitoring, and operational excellence initiatives
+* Mentor junior engineers through technical guidance, design reviews, and knowledge sharing
+* Drive continuous improvement through automation, process optimization, and engineering best practices
+* Participate in production support, release activities, and critical incident management as required
+
+****What You Bring****
+
+* Strong experience in software development using .Net Core, ASP.Net, C#, REST APIs and SQL Server
+* Experience with CI/CD pipelines, source control systems, automated deployments, and DevOps practices
+* Strong debugging, troubleshooting, and production support skills
+* Experience working with highly available, business-critical systems in an enterprise environment
+* Knowledge of application security practices and vulnerability remediation
+* Ability to lead technical initiatives and influence engineering decisions
+* Strong collaboration and communication skills across technical and business teams
+* Experience mentoring developers and contributing to technical excellence across the organization
+
+****What We Offer You****
+
+* Opportunity to work on mission-critical fintech platforms supporting global clients
+* Exposure to large-scale enterprise software development, reliability engineering, and modernization initiatives
+* Opportunities to lead high-impact technical projects and influence technology direction
+* A collaborative environment focused on innovation, learning, and continuous improvement
+* Clear career growth opportunities into Lead Engineer, Principal Engineer, Solution Architect, Engineering Manager, and other technical leadership roles
+* Strong focus on professional development, technical excellence, and career advancement
+
+**Privacy Statement**
+FIS is committed to protecting the privacy and security of all personal information that we process in order to provide services to our clients. For specific information on how FIS protects personal information online, please see the Online Privacy Notice.
+  
+  
+**Sourcing Model**
+Recruitment at FIS works primarily on a direct sourcing model; a relatively small portion of our hiring is through recruitment agencies. FIS does not accept resumes from recruitment agencies which are not on the preferred supplier list and is not responsible for any related fees for resumes submitted to job postings, our employees, or any other part of our company.
+  
+  
+#pridepass","IT Services and IT Consulting and Financial Services","https://www.linkedin.com/company/fis","https://media.licdn.com/dms/image/v2/C4E0BAQEok08w8MNWeg/company-logo_100_100/company-logo_100_100/0/1630604009918/fis_logo?e=2147483647&v=beta&t=4PIOVvHDTogV3t-fHvRHv65pndeXYtyVGJLIPi-whE0","","","","","","","","","","",""
+"li-4506534446","linkedin","https://www.linkedin.com/jobs/view/4506534446","","Senior Backend Engineer - Node.js and TypeScript","HYrEzy Tech Solutions","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/hyrezy-tech-solutions","","","","","","","","","","","",""
+"li-4455622547","linkedin","https://www.linkedin.com/jobs/view/4455622547","","Lead Engineer II – Senior Engineer, Authentication and Authorization IRC302231","GlobalLogic","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/globallogic","","","","","","","","","","","",""
+"li-4467705706","linkedin","https://www.linkedin.com/jobs/view/4467705706","","Lead Software Development Engineer","Envestnet","Trivandrum, Kerala, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Description**
+**Job Location**
+The primary work location for this role is Trivandrum with a hybrid work model.
+  
+  
+**About Envestnet**
+Envestnet is an adaptive WealthTech company that is redefining the future of wealth management by helping advisors meet the moment with its comprehensive technology, actionable insights, and industry leading support. Backed by over 25 years of experience and approximately $7.0 trillion in platform assets, Envestnet is trusted by over one third of financial advisors across leading banks, wealth managers, brokerages, and RIAs.
+  
+  
+For a deeper look at how Envestnet is shaping the future of financial advice, visit www.envestnet.com.
+  
+  
+**The Team You’ll Join**
+On the Tamarac development team, we build one of the industry’s most advanced portfolio management and trading platforms for RIAs. We tackle complex engineering challenges every day—from large scale data ingestion and analytics to deep system integrations, high performance trading algorithms, and a robust full stack web experience used by thousands of advisors.
+  
+  
+  
+  
+As we continue to scale the platform—supporting 50+ million trades annually—we’re modernizing our architecture to meet growing demand while delivering innovative, advisor focused features. Our engineers collaborate across disciplines to build AI powered insights, enhance cross platform capabilities, and design resilient, cloud native systems.
+  
+  
+  
+  
+This is a rare opportunity to join us in shaping the technical roadmap of a leading trading platform—driving how we scale, evolve, and deliver capabilities that elevate both the advisor and client experience, with real world impact from day one.
+  
+  
+**How You’ll Contribute**
+Responsible for building scalable, secure platforms in support of Envestnet business operations, including wealth management, financial data aggregation and advisor-driven technology solutions. Works across cloud-based architectures, integrating complex data sources and APIs to deliver reliable, high-performance systems. Collaborates with product managers, data scientists and compliance stakeholders to meet both business and regulatory requirements
+  
+  
+
+* Architects and designs systems, services, or platforms with broad impact.
+* Leads technical decision-making for major features or initiatives.
+* Breaks down complex problems into scalable and maintainable solutions.
+* Drives cross-team collaboration and align technical solutions with business goals.
+* Establishes and enforces best practices in architecture, coding, and deployment.
+* Mentors engineers across multiple levels and contribute to talent development.
+* Anticipates technical risks and proactively implement mitigation strategies.
+* Leads incident response and root cause analysis for critical issues.
+* Influences roadmap planning through technical insight and feasibility analysis.
+* Ensures system scalability, reliability, and performance at enterprise scale.
+* Leads cross-functional initiatives involving engineering, product, and business teams.
+* Designs and improves enterprise-grade CI/CD frameworks, deployment strategies, and automation pipelines.
+* Partners with DevOps/SRE to define infrastructure patterns (scalability, observability, resilience).
+* Actively utilizes agentic coding tools throughout the SDLC to accelerate feature delivery and drives adoption of AI-assisted development practices across the team.
+
+**What You’ll Need To Bring**
+
+* Candidates should demonstrate the relevant experience, skills, and capabilities needed to successfully perform in the role. Relevant experience may be gained through current responsibilities, prior roles, project work, leadership opportunities, or other comparable experiences.
+* Strong technical background with .NET, C#, RESTful APIs, and API management solutions.
+* Experience with SQL and NoSQL databases including PostgreSQL, SQL Server, and Redis.
+* Experience with AWS services including EC2, S3, API Gateway, Lambda, RDS, EKS, CloudWatch, and SQS.
+* Experience with Kubernetes, Docker, Kafka, CloudFormation, CDK, Terraform, DevOps practices, automation, agile delivery, Scrum, and test-driven development.
+* Experience designing, delivering, or integrating production-grade AI/ML systems, LLM-based applications, AI platform capabilities, and agentic workflows.
+* Strong knowledge of AI cost control, evaluation, governance, LLM integration patterns, stateful agents, memory patterns, and practical AI use case delivery.
+* Experience with event-driven architecture, asynchronous messaging, cloud infrastructure, and observability practices.
+* Demonstrated ability to lead architectural decisions, define technical standards, conduct code reviews, and communicate trade-offs to technical and non-technical stakeholders.
+* Experience in fintech, reporting, real-time financial platforms, or regulated production environments requiring strong data consistency, idempotency, fault tolerance, and scalability.
+* Hands-on experience using agentic coding tools such as Claude Code or GitHub Copilot to accelerate feature delivery, code review, testing, and SDLC execution.
+
+**Nice-to-Haves**
+
+* Bachelor's degree in Computer Science, Engineering, Information Systems, or related field required; master's degree preferred.
+* Software engineering experience, including technical leadership for major features, systems, services, or platforms with broad impact.
+
+**Why You’ll Enjoy Working at Envestnet**
+
+Help shape the future of WealthTech. At Envestnet you’ll gain hands-on experience and collaborate with some of the industry’s brightest minds to deliver meaningful, innovative solutions that make a real difference.
+  
+  
+We value flexibility in how and where work gets done, and we recognize strong performance with meaningful rewards—because your contributions should drive both business success and your own personal growth. If you’re looking for a place where your work has impact, your development is supported, and your contributions are truly valued, Envestnet is where you can build your future.
+  
+  
+The opportunity is now!
+  
+  
+***Our Investment in You***
+*At Envestnet, our total rewards philosophy is designed to attract, motivate, and grow exceptional talent. We offer competitive, market-aligned compensation complemented with performance-linked incentives and rewards programs that recognize and reward impact.*
+*In addition, we provide a comprehensive suite of benefits - subject to Envestnet’s plan eligibility rules - that support your overall well-being, including medical insurance for you and your family, annual health check-ups, free online doctor consultations and telemedicine services, subsidized health club memberships, and an employee assistance program. Our investment in you means supporting you professionally, financially, and personally at every stage of your journey with us.*
+***Our Commitment to Inclusion & Belonging***
+*Envestnet is an Equal Employment Opportunity employer and does not discriminate in employment on the basis of religion, race, color, caste, sex, gender, gender identity or expression, pregnancy, age, disability, medical condition, nationality, ethnic origin, marital status, or any other status protected under applicable Indian law. This commitment is in accordance with the Constitution of India and applicable labor and employment laws. All employment decisions are made solely based on merit, qualifications, performance, and business needs.*
+*We strive to provide an inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation, please contact us at*
+*[email protected]*
+*. Please include your full name, the title of the role you are applying for, and the accommodation necessary to assist you with the recruiting process.*
+***Recruitment Fraud***
+*At Envestnet, safeguarding the trust and safety of job seekers is a top priority. We are aware that scammers may impersonate Envestnet recruiters or create fake job opportunities to deceive candidates. Review the information on our*
+*recruitment fraud awareness page*
+*to help you recognize and avoid recruitment fraud.*
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.","Financial Services","https://www.linkedin.com/company/envestnet","https://media.licdn.com/dms/image/v2/D4E0BAQFZ6j1GaU4CMQ/company-logo_100_100/B4EZx7lmQjJgAQ-/0/1771599979971/envestnet_logo?e=2147483647&v=beta&t=9nAq-bHwV2etSz_g-UVim71s6v11y7F77nqF47TT2PQ","","","","","","","","","","",""
+"li-4497473229","linkedin","https://www.linkedin.com/jobs/view/4497473229","","Staff Wireless Engr- WLAN-Platform-Kernel Development","Extreme Networks","Chennai, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","privacyinquiries@extremenetworks.com","Extreme Networks, Inc. (EXTR) is a leader in AI-powered cloud networking, focused on delivering simple and secure solutions that help businesses address challenges and enable connections among devices, applications, and users. We push the boundaries of technology, leveraging the powers of artificial intelligence, analytics, and automation. Tens of thousands of customers globally trust our AI-powered cloud networking solutions and industry-leading support to enable businesses to drive value, foster innovation, and overcome extreme challenges.
+  
+  
+Inclusion is one of our core values and in our DNA. We are committed to fostering an inclusive workplace that embraces our differences and creates an atmosphere where all our employees thrive because of their differences, not in spite of them.
+  
+  
+Become part of Something big with Extreme! As a global networking leader, learn why there’s no better time to join the Extreme team.
+  
+  
+**Job Description**
+What you will do (Job Specific Details on the nature of the job and responsibilities).
+  
+  
+**Roles And Responsibilities**
+
+* Design and develop software on Access point for our market verticals
+* Contribute to functional specifications and product definitions
+* Design/Develop software independently and rapidly in an Agile environment
+* Develop unit test strategy/programs for software that you develop
+* Strong desire to learn new tools and technology is an absolute must.
+
+**Skills And Experience**
+
+* Bachelor's or graduate degree in computer science or engineering.
+* Excellent written, verbal, and interpersonal communication skills.
+* 8+ year of experience in embedded software development.
+* Experience with network products.
+* Good knowledge of network technology, TCP&IP stack/L2 Switching/L3 Routing etc.
+* In-depth understanding of Linux kernel and device driver software development.
+* Expert programming knowledge in C/C++.
+* Ability to be productive in flexible and dynamic work environment.
+* Strong analytical and problem-solving skills
+* Self-motivated and proactive with demonstrated creative and critical thinking capabilities.
+* Experience with Agile development process.
+
+**Preferred Experience**
+
+* Linux kernel and device drivers.
+* 802.11 WLAN Protocols.
+* Expert programming knowledge in C/C++
+* A quick learner with excellent communication skills
+* Tenacious in your approach to problem solving
+* Highly productive with minimal supervision
+* Eager to learn, adopt the latest technologies and best practices in your field
+
+**Job Description Summary**
+We are seeking a highly skilled WLAN- Platform developer with a minimum of 8-14 years track record of relevant work experience..
+  
+  
+**Qualifications**
+Basic Requirements and Preferred Qualifications for the job.
+  
+  
+We encourage people from underrepresented groups to apply. Come Advance with us! In keeping with our values, no employee or applicant will face discrimination/harassment based on: race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. Above and beyond discrimination/harassment based on “protected categories,” Extreme Networks also strives to prevent other, subtler forms of inappropriate behavior (e.g., stereotyping) from ever gaining a foothold in our organization. Whether blatant or hidden, barriers to success have no place at Extreme Networks.
+  
+  
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human oversight. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed —or to exercise any applicable privacy rights—please contact us at privacyinquiries@extremenetworks.com.
+  
+  
+Our full privacy statement is available here:Privacy Statement","Software Development","https://www.linkedin.com/company/extreme-networks","https://media.licdn.com/dms/image/v2/D4E0BAQFBVSBZTGmQvw/company-logo_100_100/B4EZ8d52DqJEAI-/0/1782913131030/extreme_networks_logo?e=2147483647&v=beta&t=PQTeC30ELecKhrploaXK5Zr8PvaxoCNqhsGLEHmyYUM","","","","","","","","","","",""
+"li-4447699782","linkedin","https://www.linkedin.com/jobs/view/4447699782","","Senior IT Developer","DSV - Global Transport and Logistics","Noida, Uttar Pradesh, India","2026-12-30","contract","","","","","",False,"mid-senior level","","","","Job Req Number: 123353
+  
+  
+Time Type: Full Time
+  
+  
+**Senior Full Stack Developer – Warehouse Management Solutions**
+Are you ready to help modernize strategic warehouse management applications as DSV and DB Schenker come together as the world's largest logistics company? And would you like to be part of a competence center focused on the future of warehouse management technology?
+  
+  
+Then join us and become part of a team driving the development, modernization and transformation of future Warehouse Management applications that support DSV's global logistics operations.
+  
+  
+**Develop & modernize enterprise-grade IT applications**
+DSV moves goods, data and entire supply chains for customers in more than 90 countries, and after merging with DB Schenker we are the world's largest transport and logistics company. A vital part of this is Contract Logistics, where we run warehousing, distribution and fulfilment across more than 1,600 warehouses and 16 million square metres.
+  
+  
+You join Contract Logistics IT, where you will be part of a WMS Competence Center. Here, you will contribute directly to the development, support and modernization of strategic warehouse management applications used across our global operations.
+  
+  
+Working closely with architects, product teams and business stakeholders, you will help evolve existing applications while building new capabilities using modern technologies and development practices. You will play an important role in transforming legacy applications into a modern, scalable, cloud-ready platform supporting DSV's future warehouse operations.
+  
+  
+The role is global, and will be based in Noida in India.
+  
+  
+**What You Will Do**
+
+* Develop and maintain enterprise applications using React, Spring Boot, Android and PostgreSQL.
+* Deliver software solution with industry best practices and high code quality and in line with security by design principles.
+* Contribute to the modernization of warehouse management applications from legacy Vaadin/Jakarta EE technologies toward a modern React and Spring Boot architecture.
+* Design and implement REST APIs and microservices supporting web, mobile and integration platforms.
+* Build high-quality, secure and scalable software following modern engineering practices.
+* Participate in cloud-native development and deployment using Azure, AWS and container technologies.
+* Work with CI/CD pipelines and DevSecOps practices to automate software delivery.
+* Troubleshoot, optimize and enhance existing applications to improve performance, stability and user experience.
+* Collaborate with architects, product owners and business stakeholders to deliver solutions aligned with DSV standards.
+* Participate in code reviews, knowledge sharing and continuous improvement activities within the development team.
+* Participate in application support, troubleshooting and root-cause analysis to ensure stable and reliable warehouse management operations.
+* Support the technical transformation journey towards future Warehouse Management applications and platforms.
+
+**In addition, we imagine that you:**
+
+* have 5+ years of IT experience developing enterprise-grade web and/or mobile applications.
+* Knowledge of supply chain, logistics and warehousing is a plus.
+* Strong hands-on development experience with modern full-stack technologies.
+* Hands-on technology skills in React, Spring Boot, PostgreSQL and Java.
+* Experience developing REST APIs and microservices-based applications.
+* Knowledge of technologies such as Vaadin and Jakarta EE is a plus.
+* Experience working with AWS and/or Azure cloud platforms.
+* Hands-on DevOps technology skills on Git/Bitbucket, Jenkins, SonarQube and JFrog Artifactory.
+* Experience with container technologies such as Kubernetes or OpenShift is an advantage.
+* Knowledge of OWASP secure coding practice.
+* You have experience working with distributed remote teams.
+* You are a problem solver, passionate about technology and motivated by delivering high-quality software.
+
+**Want to know more and apply?**
+We look forward to receiving your application via the link below as soon as possible. We will process the applications on an ongoing basis.
+  
+  
+***DSV – Global transport and logistics***
+*Working at DSV means playing in a different league.*
+*As a global leader in transport and logistics, we have been on an extraordinary journey of growth. Let's grow together as we continue to innovate, digitalise and build on our achievements.*
+*With close to 160,000 colleagues in over 90 countries, we work every day to offer solid services and meet our customers' needs and help them achieve their goals. We know that the best way to achieve this is by bringing in new talent, fresh perspectives and ambitious individuals like you.*
+*At DSV, performance is in our DNA. We don't just work – we aim to shape the future of logistics. This ambition fuels a dynamic environment built on collaboration with world-class team players, accountability and action. We value inclusivity, embrace different cultures and respect the dignity and rights of every individual. If you want to make an impact, be trusted by customers and grow your career in a forward-thinking company – this is the place to be.*
+**DSV – Global transport and logistics**
+Working at DSV means playing in a different league.
+  
+  
+As a global leader in transport and logistics, we have been on an extraordinary journey of growth. Let’s grow together as we continue to innovate, digitalise and build on our achievements.
+  
+  
+With close to 150,000 colleagues in over 90 countries, we work every day to offer solid services and meet our customers’ needs and help them achieve their goals. We know that the best way to achieve this is by bringing in new talent, fresh perspectives and ambitious individuals like you.
+  
+  
+At DSV, performance is in our DNA. We don’t just work – we aim to shape the future of logistics. This ambition fuels a dynamic environment built on collaboration with world-class team players, accountability and action. We value inclusivity, embrace different cultures and respect the dignity and rights of every individual. If you want to make an impact, be trusted by customers and grow your career in a forward-thinking company – this is the place to be.
+  
+  
+**Start here. Go anywhere**
+Visit dsv.com and follow us on LinkedIn and Facebook.","Transportation, Logistics, Supply Chain and Storage","https://dk.linkedin.com/company/dsv","https://media.licdn.com/dms/image/v2/C510BAQGmbZeX9rCx6w/company-logo_100_100/company-logo_100_100/0/1631348964584?e=2147483647&v=beta&t=KvtF9iJHHARP7ILmdMyGE4jRpmjwxx8pFMQ3gY15Fb0","","","","","","","","","","",""
+"li-4473280753","linkedin","https://www.linkedin.com/jobs/view/4473280753","","Senior Engineer, Search","Postman","Bengaluru East, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Who Are We?**
+Postman is the world’s leading API platform, used by more than 45 million+ developers and 500,000 organizations, including 98% of the Fortune 500. Postman is helping developers and professionals across the globe build the API-first world by simplifying each step of the API lifecycle and streamlining collaboration—enabling users to create better APIs, faster.
+  
+  
+The company is headquartered in San Francisco and has offices in Boston, New York, Austin, Tokyo, London, and Bangalore - where Postman was founded. Postman is privately held, with funding from Battery Ventures, BOND, Coatue, CRV, Insight Partners, and Nexus Venture Partners. Learn more at postman.com or connect with Postman on X via @getpostman.
+  
+  
+P.S: We highly recommend reading The ""API-First World"" graphic novel to understand the bigger picture and our vision at Postman.
+  
+  
+****The Opportunity****
+Search Team at Postman is responsible for enabling users to quickly find and get started with the APIs that they are looking for. Postman is growing at a rapid pace, and this manifests into an ever-increasing volume of data that users create and consume, within their teams and in the Public API Network. We focus on improving discovery and ease of consumption over this data.
+  
+  
+We are looking for a Senior Engineer with 6+ years of experience deep backend expertise on search and ETL systems and a strong product mindset, to lead core initiatives on our search platform. In this role, you'll work at the intersection of infrastructure, relevance, and developer experience—designing systems that power search across the platform. You’ll bring a bias for action, a strong backend foundation, and the curiosity to explore beyond traditional boundaries, including areas like high performance web services, high volume data pipelines, machine learning, and relevance tuning.
+  
+  
+**What You'll Do**
+
+* Own end to end architecture and roadmap of search platform consisting of distributed indexing pipelines, storage infra and high performance web servers.
+* Contribute to improving relevance of search results through signal engineering and better data models.
+* Keep the system performant and reliable to handle growing data volume and query traffic, while unblocking business requirements and managing risk.
+* Collaborate with cross-functional stakeholders like Product Managers, Designers, as well as other teams to drive initiatives.
+* Uphold operational excellence in the team, showing a bias for action and user empathy.
+* Quickly build functional prototypes to solve internal and external use-cases.
+* Scale the technical abilities of engineers in the team and uphold quality through code reviews and mentorship.
+
+**About You**
+
+* You have 6+ years of experience building applications in high level programming languages - Javascript, Python, Java etc. We code primarily in Python and Javascript.
+* You have worked on customer facing search solutions and have hands-on experience with search systems like ElasticSearch/Apache Solr/OpenSearch.
+* Experience building systems to orchestrate batch and streaming pipelines using Apache Kafka, Kinesis, Lambdas. Knowledge of compute engine/data processing engine like Apache Spark/ Apache Flink/ Ray.
+* You have displayed strength in AI, Natural Language Processing, Ranking Systems or Recommendation Systems.
+* You possess strong Computer Science fundamentals - Algorithms, Networking and Operating Systems, and are familiar with various programming tools, frameworks, and development practices.
+* You write testable, maintainable code with SOLID principles that’s easy to understand.
+* You are an excellent communicator who can articulate technical concepts to product managers, designers, support and other engineers.
+
+**What Else?**
+In addition to Postman's pay-on-performance philosophy, and a flexible schedule working with a fun, collaborative team, Postman offers a comprehensive set of benefits, including full medical coverage, flexible PTO, wellness reimbursement, and a monthly lunch stipend. Along with that, our wellness programs will help you stay in the best of your physical and mental health. Our frequent and fascinating team-building events will keep you connected, while our donation-matching program can support the causes you care about. We’re building a long-term company with an inclusive culture where everyone can be the best version of themselves.
+  
+  
+At Postman we value in person collaboration. We are in office 5 days a week for all roles based out of our hubs in San Francisco Bay Area, Boston, Austin, New York City, Tokyo and London. For roles based in Bangalore, employees currently work in the office three days a week and will transition to five days per week by the end of the year. We were thoughtful in our approach which is based on collaboration and grounded in feedback from our workforce, leadership team, and peers. The benefits of our in office model will be shared knowledge, brainstorming sessions, communication, and building trust in-person that cannot be replicated via zoom.
+  
+  
+**Our Values**
+At Postman, we create with the same curiosity that we see in our users. We value transparency and honest communication about not only successes, but also failures. In our work, we focus on specific goals that add up to a larger vision. Our inclusive work culture ensures that everyone is valued equally as important pieces of our final product. We are dedicated to delivering the best products we can.
+  
+  
+**Equal Opportunity**
+Postman is an Equal Employment Opportunity and Affirmative Action Employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status. Headhunters and recruitment agencies may not submit resumes/CVs through this website or directly to managers. Postman does not accept unsolicited headhunter and agency resumes. Postman will not pay fees to any third-party agency or company that does not have a signed agreement with Postman.","Software Development","https://www.linkedin.com/company/postman-platform","https://media.licdn.com/dms/image/v2/C560BAQFf8sH83foEVg/company-logo_100_100/company-logo_100_100/0/1654794308958/postman_platform_logo?e=2147483647&v=beta&t=vhUFiD_84RWtJWzqMFME4YJ9Jgnne9fH6DlCHgLCIEA","","","","","","","","","","",""
+"li-4496696922","linkedin","https://www.linkedin.com/jobs/view/4496696922","","SDE-1, Partner Engineering","Zinier","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**About Zinier**
+80% of the workers across the globe are Deskless. These are the people who keep our lights on and gas flowing, build roads and bridges, run our manufacturing factories, ensure that we get healthcare service, and provide us with reliable phone and internet connectivity. As entrepreneurs, have we considered solving their problems and making them more productive?
+  
+  
+Zinier is a company on a mission to empower frontline workers - and the people supporting them - to achieve greater things for themselves and the world around them. With the majority of workers worldwide being deskless, Zinier recognizes the need for Technology Equity to improve the lives and productivity of these workers who keep the world up and running.
+  
+  
+We have global team headquartered in Silicon Valley, with a hybrid workforce across the United States, Canada, Europe, Latin America, Singapore, and Bangalore, India, with leading investors that include Accel, ICONIQ Capital, Founders Fund, Newfund Capital, NGP Capital, Tiger Global Management, and Qualcomm Ventures LLC.
+  
+  
+What we're looking for
+  
+  
+We are looking for a SDE to join our rapidly expanding Engineering team.
+  
+  
+**Responsibilities**
+
+* Application Development – Design, develop, configure, and enhance business applications using the Zinier Low/No-Code Platform.
+* Module Development – Build new modules, workflows, business rules, UI components, and application capabilities based on product requirements.
+* Application Enhancement – Analyze existing modules and continuously improve functionality, usability, reliability, and performance.
+* Integration Development – Build and maintain integrations with REST APIs, third-party applications, enterprise systems, and other services.
+* End-to-End Development – Work across frontend, backend, APIs, integrations, and platform components to deliver complete solutions.
+* Testing & Quality Assurance – Develop unit, integration, and functional tests and ensure high-quality production releases.
+* Performance & Security – Identify and resolve performance bottlenecks and implement secure application development practices, including protection against XSS, CSRF/XSRF, and other common web vulnerabilities.
+* AI-Native Development – Build and integrate AI/LLM-powered capabilities such as copilots, intelligent automation, recommendations, and AI-assisted workflows.
+* Production Support – Diagnose and resolve application, integration, and production issues efficiently.
+* Collaboration – Work closely with Product Managers, Designers, Architects, QA, and other engineering teams to deliver robust solutions.
+* Version Control & Deployment – Follow engineering best practices using Git, CI/CD pipelines, code reviews, and automated testing.
+* Continuous Improvement – Identify opportunities to improve application architecture, development processes, platform capabilities, and engineering productivity.
+
+**Required Skills**
+
+* 2–4 years of software development experience building scalable web applications.
+* Strong programming fundamentals in JavaScript/TypeScript.
+* Experience with modern frontend frameworks such as React.js or Angular.
+* Good understanding of asynchronous programming, AJAX/fetch, JSON, REST APIs, and web application architecture.
+* Experience with API integrations, authentication, authorization, and API security.
+* Experience with unit testing frameworks such as Jest, Jasmine, or Mocha.
+* Strong debugging and problem-solving skills.
+* Experience with Git and CI/CD practices.
+* Understanding of web performance optimization and cross-browser compatibility.
+* Ability to work effectively in a low-code/no-code application development environment.
+
+AI-Native Development — Must Have
+  
+  
+
+* Hands-on experience building or integrating applications powered by LLMs or AI services.
+* Experience with AI/LLM platforms or APIs such as OpenAI, Azure OpenAI, Vertex AI, Amazon Bedrock, or similar.
+* Experience designing and iterating on prompt flows and AI workflows.
+* Understanding of structured outputs, function/tool calling, RAG, or agentic workflows.
+* Ability to evaluate AI output quality and design mechanisms for monitoring, feedback, and continuous improvement.
+* Understanding of AI application security, data privacy, hallucination mitigation, and access control.
+
+Backend Development — Good to Have
+  
+  
+
+* Experience with Java/JEE, Spring Boot, and RESTful services.
+* Understanding of database design, schemas, and SQL/NoSQL databases.
+* Exposure to microservices architecture.
+* Experience with cloud platforms such as AWS, Azure, or GCP.
+
+What would make a candidate successful
+  
+  
+
+* Strong software engineering fundamentals rather than dependence on a particular framework.
+* Ability to translate business requirements into working applications.
+* Comfortable working across UI → business logic → APIs → integrations → data.
+* Strong troubleshooting and analytical skills.
+* Curiosity and willingness to learn new platform capabilities and AI technologies.
+* Ability to balance configuration, low-code development, and custom engineering appropriately.","Software Development","https://www.linkedin.com/company/zinier-inc","https://media.licdn.com/dms/image/v2/D4E0BAQHlDl-gu_XImw/company-logo_100_100/B4EZ5kdn0ZIgAI-/0/1779801947709/zinier_inc_logo?e=2147483647&v=beta&t=xZYW0VJlT19U1LnmMqW4HkDtpGv9cR__PNpvFjfo0x8","","","","","","","","","","",""
+"li-4499006475","linkedin","https://www.linkedin.com/jobs/view/4499006475","","Senior Application Developer","UPS","Chennai, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Before you apply to a job, select your language preference from the options available at the top right of this page.**
+Explore your next opportunity at a Fortune Global 500 organization. Envision innovative possibilities, experience our rewarding culture, and work with talented teams that help you become better every day. We know what it takes to lead UPS into tomorrow—people with a unique combination of skill + passion. If you have the qualities and drive to lead yourself or teams, there are roles ready to cultivate your skills and take you to the next level.
+  
+  
+**Job Description**
+**Job Summary**
+We are seeking a highly skilled Senior Application Developer with deep expertise in
+**Salesforce Service Cloud**
+and
+**AI-powered Agent Assist solutions**
+. This role focuses on designing, developing, and optimizing customer service applications that leverage
+**automation, AI, and data-driven insights**
+to enhance agent productivity and customer experience.
+  
+  
+The ideal candidate will have strong experience in
+**Salesforce platform development, Service Cloud features, and AI integrations**
+.
+  
+  
+**Primary Skills**
+Processes (Email to Case, Web to Case, Digital Engagement (Chat, Messaging), Phone to Case, CTI Vendors, Omnichannel, Knowledge, Case Routing, Queues, Public Groups, and User Group Assignments)
+  
+  
+
+* Strong Experience with building the integrations between Salesforce and Cloud/On-Prem external applications using REST, SOAP APIs, Oath and Single Sign-On
+* Analytical skills and strong experience debuging and resolve issues/defects
+* Experience with Salesforce Governor limits
+* Knowledge of the Best Practices used for development and implementation of the Salesforce applications, ability to lead the development of the end-to-end Salesforce solutions using OOB, Configuration and Customization - Lightning components, APEX Class, Triggers, Visualforce pages, Formulas
+* Working experience with automation of the business processes using Salesforce automation tools: Lightning flows, Workflows, Assignment Rules, and Alerts
+* Experience with data updates / data migration using Data Loader and other Salesforce tools
+* Partisipate in discussions and negotiations with business representatives about requested functionality
+* Participate in the code reviews and ensure the code achieves appropriate test coverage
+* Ability to author technical solution approach and design documentation
+* Working experience of the DevOps processes: migrate changes from development to QA to production environment using Flosum
+* Salesforce Certification: Admin, Platform Developer 1
+
+**Secondary Skills**
+
+* Knowledge of the Scaled Agile Methodology including program increments, PI Planning, Scrum of Scrums, and other Scaled Agile ceremonies. Participate in daily scrum meetings, analyze, and assign user stories to agile development team
+* Some Project Management Skills
+* Strong understanding of the Microsoft productivity suite (Excel, Word, Power Point)
+* English written and verbal communication skills
+* Self-Motivated learner
+
+**Employee Type**
+Permanent
+  
+  
+UPS is committed to providing a workplace free of discrimination, harassment, and retaliation.","IT Services and IT Consulting","https://www.linkedin.com/company/ups","https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_100_100/company-logo_100_100/0/1630543904509/ups_logo?e=2147483647&v=beta&t=ZlYNNyZUkJhl218rt_algFrcadJRa9Ht2BdZho6-wss","","","","","","","","","","",""
+"li-4499027148","linkedin","https://www.linkedin.com/jobs/view/4499027148","","Hardware Security Module Gateway","Citi","Chennai, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"not applicable","","","","The Digital S/W Engineer Intmd Analyst is a developing professional role. Deals with most problems independently and has some latitude to solve complex problems. Integrates in-depth specialty area knowledge with a solid understanding of industry standards and practices. Good understanding of how the team and area integrate with others in accomplishing the objectives of the subfunction/ job family. Applies analytical thinking and knowledge of data analysis tools and methodologies. Requires attention to detail when making judgments and recommendations based on the analysis of factual information. Typically deals with variable issues with potentially broader business impact. Applies professional judgment when interpreting data and results. Breaks down information in a systematic and communicable manner. Developed communication and diplomacy skills are required in order to exchange potentially complex/sensitive information. Moderate but direct impact through close contact with the businesses' core activities. Quality and timeliness of service provided will affect the effectiveness of own team and other closely related teams.
+  
+  
+**Responsibilities:**
+
+* Hands on experience on Hardware Security Module related functionality integration, Crypto functions, Certificate-based encryption/decryption, and digital signatures.
+* Drive secure JWT signing/verification and cryptographic engineering via HSMs, ensuring compliance with PKCS#11, FIPS 140, and banking security standards.
+* Turn tech stack and application design into code on multiple development platforms
+* Address a variety of responses to problems, questions, or situations by applying established criteria to directly influence development outcomes. In doing so, use the right technology to solve technical challenges required to deliver small scale features and functions and / or supporting aspects of a larger program effort.
+* Responsible for applications systems analysis and programming activities that may include assisting with feasibility studies, time and cost estimates and implementation of new or revised applications systems and programs.
+* Accountable for development, design, construction, testing and implementation and write secure, stable, testable and maintainable code.
+* Expected to operate with autonomy, while some oversight and direction may be required.
+* Engage in digital applications development, risk technology, Middleware, Mainframe applications, Non-Mainframe applications, Analytic Model Development and Application support activities to meet specific business needs of user areas and to test systems to ensure integrity of deliverables.
+* Expected to provide sound understanding of application development concepts and principles and a basic knowledge of concepts and principles in other technology areas.
+* On occasion, may need to consult with users, clients and other technology groups on issues and recommend programming solutions for customer exposed systems.
+* Take the time to fully learn the functionality, architecture, dependencies, and runtime properties of the systems involved with your projects. This includes the business requirements, applications/services, runtime operations (including trouble management/associated support strategies), and maintenance.
+* Understand the business context and the associated customer use cases.
+* Understand the team’s technologies and are able to evaluate system designs and architecture as you participate in solution discussions, development and the creation of application / systems documentation.
+* Drive clarity into technical implementation by driving system build and performance discussions, providing technical context to team members as required and competently represent your team’s systems to others both inside and outside Digital.
+* Occasionally need guidance from peers and / or manager as the team’s operating procedures and technology is well defined.
+* Build and maintain integrated project development schedules that account for internal / external dependencies, differing SDLC approaches, numerous constraints, and adequately factor in contingency for unplanned delays.
+* Negotiate features and associated priority and help the team and their customers reach consensus.
+* Verbal and written communication is clear and concise.
+* Clearly articulate development and timeline dependencies.
+* Have good working relationships with team members, manager, and peers.
+* Improve team development related processes that accelerate delivery, drive innovation, lower costs, and improve quality.
+* Ensure self and peers are actively seeking ways to objectively measure productivity. (i.e., SonarQube Findbugs). This will include a focus on automating code quality, code performance, unit testing, and build processing in the CI/CD pipeline (RTC, Jenkins, RLM)
+* Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency.
+* Independently exercise judgement and decision-making in managing day-to-day responsibilities, including evaluating complex situations, resolving issues, and determining appropriate courses of action. Drive and influence delivery of work within area of responsibility, contributing to operational priorities and ensuring progress against timelines. Will be accountable for delivery outcomes, including quality and timelines, and may have a measurable impact on business results within scope. In addition, will provide oversight on execution by reviewing outputs, guiding approach where required, and addressing gaps to ensure delivery meets expected standards. Take ownership of decisions and deliverables within remit, applying analytical thinking and professional expertise to solve problems and ensure effective outcomes.
+* Support execution of business decisions within the function by translating direction into actionable steps and ensuring effective follow‑through. Address non‑routine situations and practical challenges by applying judgement to identify solutions or take decisions within scope. Will support effective functioning of the business area by ensuring processes are implemented consistently and outputs meet expected standards. Operate across varied and evolving situations, exercising discretion to respond to changing requirements and priorities, while ensuring reliability, timeliness, and quality in execution within defined scope.
+* Applies domain expertise and advanced analytical capability to deliver outputs aligned with established standards and professional benchmarks. Evaluate business requirements by analyzing complex issues, forming well‑reasoned views, and recommending practical, implementable solutions. Apply structured thinking, analytical rigor, and creativity in approaching work, particularly in situations where standard methodologies may require refinement. Exercise sound professional judgement in interpreting requirements and determining appropriate courses of action, taking into account the broader business context and potential implications.
+
+**Qualifications:**
+
+* 4-10 years in an Apps Development role. Demonstrated execution capabilities.
+* Strong analytical and quantitative skills; Data driven and results-oriented
+* Experience in running high traffic, distributed, cloud-based services
+* Experience in affecting large culture change
+* Experience leading infrastructure programs
+* Skilled at working with third party service providers
+* Excellent written and oral communication skills
+
+**Education:**
+
+* Bachelor’s/University degree or equivalent experience
+
+------------------------------------------------------
+  
+  
+**Job Family Group:**
+Technology
+  
+  
+------------------------------------------------------
+  
+  
+**Job Family:**
+Digital Software Engineering
+  
+  
+------------------------------------------------------
+  
+  
+**Time Type:**
+Full time
+  
+  
+------------------------------------------------------
+  
+  
+**Most Relevant Skills**
+Please see the requirements listed above.
+  
+  
+------------------------------------------------------
+  
+  
+**Other Relevant Skills**
+For complementary skills, please see above and/or contact the recruiter.
+  
+  
+------------------------------------------------------
+  
+  
+*Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.*
+*If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review*
+*Accessibility at Citi.*
+*View Citi’s EEO Policy Statement and the Know Your Rights poster.*","Banking, Financial Services, and Investment Banking","https://www.linkedin.com/company/citi","https://media.licdn.com/dms/image/v2/D4E0BAQFgF4xtqyXBcg/company-logo_100_100/company-logo_100_100/0/1719257286385/citi_logo?e=2147483647&v=beta&t=E0LjmXX_MaMB3pwg6W_ragjyCPSpChEG51ham_xSNVc","","","","","","","","","","",""
+"li-4498695943","linkedin","https://www.linkedin.com/jobs/view/4498695943","","Senior Application Developer","UPS","Chennai, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Avant de postuler à un emploi, sélectionnez votre langue de préférence parmi les options disponibles en haut à droite de cette page.**
+Découvrez votre prochaine opportunité au sein d'une organisation qui compte parmi les 500 plus importantes entreprises mondiales. Envisagez des opportunités innovantes, découvrez notre culture enrichissante et travaillez avec des équipes talentueuses qui vous poussent à vous développer chaque jour. Nous savons ce qu’il faut faire pour diriger UPS vers l'avenir : des personnes passionnées dotées d’une combinaison unique de compétences. Si vous avez les qualités, de la motivation, de l'autonomie ou le leadership pour diriger des équipes, il existe des postes adaptés à vos aspirations et à vos compétences d'aujourd'hui et de demain.
+  
+  
+**Job Summary**
+**Fiche de poste :**
+We are seeking a highly skilled Senior Application Developer with deep expertise in
+**Salesforce Service Cloud**
+and
+**AI-powered Agent Assist solutions**
+. This role focuses on designing, developing, and optimizing customer service applications that leverage
+**automation, AI, and data-driven insights**
+to enhance agent productivity and customer experience.
+  
+  
+The ideal candidate will have strong experience in
+**Salesforce platform development, Service Cloud features, and AI integrations**
+.
+  
+  
+**Primary Skills**
+Processes (Email to Case, Web to Case, Digital Engagement (Chat, Messaging), Phone to Case, CTI Vendors, Omnichannel, Knowledge, Case Routing, Queues, Public Groups, and User Group Assignments)
+  
+  
+
+* Strong Experience with building the integrations between Salesforce and Cloud/On-Prem external applications using REST, SOAP APIs, Oath and Single Sign-On
+* Analytical skills and strong experience debuging and resolve issues/defects
+* Experience with Salesforce Governor limits
+* Knowledge of the Best Practices used for development and implementation of the Salesforce applications, ability to lead the development of the end-to-end Salesforce solutions using OOB, Configuration and Customization - Lightning components, APEX Class, Triggers, Visualforce pages, Formulas
+* Working experience with automation of the business processes using Salesforce automation tools: Lightning flows, Workflows, Assignment Rules, and Alerts
+* Experience with data updates / data migration using Data Loader and other Salesforce tools
+* Partisipate in discussions and negotiations with business representatives about requested functionality
+* Participate in the code reviews and ensure the code achieves appropriate test coverage
+* Ability to author technical solution approach and design documentation
+* Working experience of the DevOps processes: migrate changes from development to QA to production environment using Flosum
+* Salesforce Certification: Admin, Platform Developer 1
+
+**Secondary Skills**
+
+* Knowledge of the Scaled Agile Methodology including program increments, PI Planning, Scrum of Scrums, and other Scaled Agile ceremonies. Participate in daily scrum meetings, analyze, and assign user stories to agile development team
+* Some Project Management Skills
+* Strong understanding of the Microsoft productivity suite (Excel, Word, Power Point)
+* English written and verbal communication skills
+* Self-Motivated learner
+
+**Type De Contrat**
+en CDI
+  
+  
+*Chez UPS, égalité des chances, traitement équitable et environnement de travail inclusif sont des valeurs clefs auxquelles nous sommes attachés.*","Internet Publishing","https://www.linkedin.com/company/ups","https://media.licdn.com/dms/image/v2/C4D0BAQFX6tdg3bkrBQ/company-logo_100_100/company-logo_100_100/0/1630543904509/ups_logo?e=2147483647&v=beta&t=ZlYNNyZUkJhl218rt_algFrcadJRa9Ht2BdZho6-wss","","","","","","","","","","",""
+"li-4505388114","linkedin","https://www.linkedin.com/jobs/view/4505388114","","AI Engineer (Full Time)","SolvusAI","India","2026-12-30","fulltime","","","","","",False,"entry level","","","careers@solvusai.com","**About SolvusAI**
+
+SolvusAI is an AI-first technology company building intelligent, scalable products across GenAI, ML, and automation – from HRTech to enterprise productivity.
+
+We're the force behind Talverge - an AI-powered talent intelligence platform helping organizations streamline decisions and accelerate outcomes. At SolvusAI, curiosity, ownership, and execution matter more than hierarchy.
+
+**Key Responsibilities**
+
+**AI & Local Models**
+
+* Build and maintain production LLM workflows (prompts, structured outputs, RAG, and evaluation)
+* Deploy and run local/open-source models (Ollama, vLLM, Hugging Face) alongside cloud LLM APIs
+* Develop embeddings, semantic search, NLP/ML, and low-latency streaming/conversational AI
+
+pipelines
+
+**Backend & WebSockets**
+
+* Build and scale async FastAPI (Python) REST APIs and WebSocket servers for concurrent AI workloads
+* Handle background tasks, caching, auth, error handling, and observability reliably
+
+**Frontend**
+
+* Build responsive UI features using React and Tailwind CSS and integrate REST & WebSocket APIs
+
+**Databases & Docker**
+
+* Design schemas, queries, and indexes across modern databases (PostgreSQL, MongoDB, vector stores)
+* Write and maintain Dockerfiles and multi-container setups for local dev and deployment
+
+**Ownership & Collaboration**
+
+* Own Talverge features end-to-end – from design and implementation to deployment and production stability
+* Participate in stand-ups, code reviews, and clear technical documentation in a remote team
+
+**Must-Have Skills**
+
+* 1 – 2 years of hands-on experience shipping production full-stack AI/LLM products
+* Python & FastAPI – Scalable async REST APIs, concurrency, and background jobs
+* WebSockets – Building, scaling, and debugging real-time WebSocket pipelines
+* Frontend – React + Tailwind CSS with REST and WebSocket integration
+* Docker – Dockerfiles, Compose, and containerized workflows
+* Local Model Runs – Serving local/open-source models (Ollama, vLLM, llama.cpp, or Hugging Face)
+* LLMs & ML/NLP – GenAI APIs (OpenAI, Gemini, Hugging Face), RAG, embeddings, and prompt engineering
+* Databases – Schema design, queries, and indexing across relational & NoSQL databases (e.g., PostgreSQL, MongoDB)
+* Ownership Mindset – Self-driven, accountable, and reliable in a remote setup
+
+**Good to Have**
+
+* **Data science skills**
+  – Model building, data cleaning, and data preprocessing
+* Vector databases or hybrid search (pgvector, Qdrant, Pinecone)
+* Real-time voice/audio AI or streaming STT/TTS APIs
+* Redis, task queues (Celery/APScheduler), or cloud CI/CD (Azure, AWS, GitHub Actions)
+* Multi-tenant architectures, RBAC, and auth (JWT, OAuth)
+
+**Why Join SolvusAI?**
+
+* Own core features of Talverge directly in production from day one
+* Work on a modern stack: FastAPI, WebSockets, Docker, React, local models, and multi-LLM pipelines
+* Lean, high-ownership remote team where execution and impact matter
+
+**Only Apply If**
+
+* Available to start from the 1st week of January 2027
+* Available full-time (no part-time)
+* You strongly believe in ownership and taking responsibility for outcomes
+
+**Think you're a fit?**
+
+To be considered for this role, sharing your application over email is required. Send your CV and GitHub/portfolio link (highlighting any shipped full-stack, FastAPI, WebSocket, Docker, or local-model projects) to
+**careers@solvusai.com**
+with the subject: ""AI Engineer Jan 2027 – [Your Name]""","Technology, Information and Internet","https://www.linkedin.com/company/solvusai","https://media.licdn.com/dms/image/v2/D560BAQH_dhQ0XQQ2xA/company-logo_100_100/company-logo_100_100/0/1721444301640?e=2147483647&v=beta&t=m-LlBAbYI3AUVo27gOgLmPyGDDmmhbRIzGwovuqMq7I","","","","","","","","","","",""
+"li-4490192488","linkedin","https://www.linkedin.com/jobs/view/4490192488","","Staff Engineer - Kafka Codebase and Internals","PhonePe","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"director","","","","Our goal is to make digital payments so easy, safe and universally accepted that people never feel the need to carry cash or cards again. We believe India is at the cusp of a new mobile revolution, which will change the way we manage our money on the go. We see ourselves facilitating this change, through technology and dogged customer centricity.
+  
+  
+At PhonePe, we take extra care to make sure you give your best at work, Everyday! And creating the right environment for you is just one of the things we do. We empower people and trust them to do the right thing. Here, you own your work from start to finish, right from day one.
+  
+  
+Being enthusiastic about tech is a big part of being at PhonePe.
+  
+  
+If you like building technology that impacts millions, ideating with some of the best minds in the country and executing on your dreams with purpose and speed, join us!
+  
+  
+**Job Description**
+**About the Role**
+We are building an in-house team to maintain and contribute to our internal Apache Kafka distribution. This is not an operations role — you will work on the Kafka codebase itself: the broker, the KRaft controller, the protocol, the clients, and the storage layer. You will be our technical anchor for all things Kafka internals, driving upstream contributions, backporting critical fixes, and shaping our internal distribution to meet the needs of a large-scale production fleet.
+  
+  
+We already do this successfully with GlusterFS, where we maintain an in-house distribution backed by deep upstream expertise. We want to replicate that model for Kafka.
   
   
 **Key Responsibilities**
 
-* Application Development
+* Own our internal Kafka distribution: branch management, patch curation, release cutting, upgrade planning
+* Contribute upstream to Apache Kafka — bug fixes, KIPs, code reviews, design discussions
+* Diagnose and fix deep broker/controller issues: replication, partition reassignment, KRaft consensus, log storage, ISR management, protocol handling
+* Build custom patches for production needs that aren't suitable for upstream (performance tuning for our workload profile, observability hooks, operational safety valves)
+* Establish engineering practices for Kafka development within the team: how we test, how we benchmark, how we validate patches before rolling them out
+* Mentor a supporting engineer and grow the team's capability over time
+* Act as the internal authority on Kafka internals — advise platform teams on configuration, capacity planning, and architectural decisions that require knowledge of broker behavior
+* Act as the primary interface for audit and compliance teams, ensuring PhonePe Kafka distribution meets various compliance and regulatory standards
 
-+ Design, develop, and maintain applications using the Microsoft technology stack (.NET, C#).
-+ Build and optimise Azure-hosted solutions such as Web APIs, Web Apps, and Azure Functions.
-
-* Systems Integration
-
-+ Develop and maintain integrations between corporate systems ensuring scalability and security.
-
-* Innovation & Automation
-
-+ Leverage AI tools and automation technologies, including GitHub Copilot and MCP servers, to enhance development efficiency.
-
-* Collaboration
-
-+ Work closely with distributed teams in Porto and Bangalore to deliver high-quality solutions.
-+ Participate in code reviews, architecture discussions, and agile ceremonies.
-
-* Continuous Improvement
-
-+ Stay current with emerging Microsoft technologies and cloud-native patterns.
-+ Advocate best practices in DevOps, CI/CD, and cloud security.
-
-**Required Skills & Experience**
-
-* Technical Expertise
-
-+ 5+ years of experience in Microsoft stack development (C#, .NET Core, ASP.NET).
-+ Strong experience with Azure services (Functions, App Services, API Management, Storage, etc.).
-+ Proficiency in RESTful API design and integration patterns.
-
-* Cloud & DevOps
-
-+ Hands-on experience with CI/CD pipelines, GitHub Actions, and containerisation (Docker/Kubernetes).
-
-* Other
-
-+ Familiarity with AI-assisted development tools (e.g., GitHub Copilot).
-+ Strong problem-solving and analytical skills.
-+ Excellent communication skills for cross-location collaboration.
-
-**Preferred Qualifications**
-
-* Microsoft Certified: Azure Developer Associate or equivalent.
-* Experience in enterprise-scale integrations and cloud-native architectures.
-
-**Euronext Values**
-**Unity**
-
-* We respect and value the people we work with
-* We are unified through a common purpose
-* We embrace diversity and strive for inclusion
-
-**Integrity**
-
-* We value transparency, communicate honestly and share information openly
-* We act with integrity in everything we do
-* We don’t hide our mistakes, and we learn from them
-
-**Agility**
-
-* We act with a sense of urgency and decisiveness
-* We are adaptable, responsive and embrace change
-* We take smart risks
-
-**Energy**
-
-* We are positively driven to make a difference and challenge the status quo
-* We focus on and encourage personal leadership
-* We motivate each other with our ambition
-
-**Accountability**
-
-* We deliver maximum value to our customers and stakeholders
-* We take ownership and are accountable for the outcome
-* We reward and celebrate performance
-
-We are proud to be an equal opportunity employer. We do not discriminate against individuals on the basis of race, gender, age, citizenship, religion, sexual orientation, gender identity or expression, disability, or any other legally protected factor. We value the unique talents of all our people, who come from diverse backgrounds with different personal experiences and points of view and we are committed to providing an environment of mutual respect.
-  
-  
-**Additional Information**
-This job description is only describing the main activities within a certain role and is not exhaustive. It does not prevent to add more tasks, projects.","Financial Services","https://www.linkedin.com/company/euronext","https://media.licdn.com/dms/image/v2/D4E0BAQHF3gxSrZ1ByQ/company-logo_100_100/B4EZzn1tP.JEAQ-/0/1773416142249/euronext_logo?e=2147483647&v=beta&t=SnXlQ2Bv5yEvwGNjzGdTu4FKB2Csdec7buDYm8jljI4","","","","","","","","","","",""
-"li-4506291781","linkedin","https://www.linkedin.com/jobs/view/4506291781","","Senior Engineer, Java Full Stack","Nationwide","Hyderabad, Telangana, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","If you’re passionate about being part of a dynamic organization that enables a Fortune 100 company with nearly $70 billion in annual sales to drive innovation and adopt new technologies that deliver business results, then Nationwide’s Technology team could be the place for you! At Nationwide®, “on your side” goes beyond just words. Our customers are at the center of everything we do and we’re looking for associates who are passionate about delivering extraordinary care.
-  
-  
-5-6 Years of Java Full stack development
-  
-  
-**Required Skills**
-**Backend Development**
-Java (11/17+)
-  
-  
-Spring Boot
-  
-  
-REST API Development
-  
-  
-Microservices Architecture & Design Patterns
-  
-  
-JPA/Hibernate
-  
-  
-Design Patterns
-  
-  
-**Front-End**
-Angular (for Full-Stack profiles)
-  
-  
-**Database**
-Oracle Database
-  
-  
-SQL Performance Tuning & Query Optimization
-  
-  
-**Cloud & DevOps**
-AWS(EC2, S3, Lambda, BedRock, RDS)
-  
-  
-Kubernetes
-  
-  
-GitHub Actions (CI/CD)
-  
-  
-**Performance & Scalability**
-Application Performance Tuning
-  
-  
-JVM Performance Analysis
-  
-  
-**AI**
-Prompt Engineering
-  
-  
-AI Agent Frameworks
-  
-  
-**AI/LLM Integration**
-JIRA
-  
-  
-Splunk
-  
-  
-New Relic
-  
-  
-**Preferred / Good-to-Have Skills**
-Integration & API Management
-  
-  
-Apigee
-  
-  
-API Security (OAuth 2.0, JWT)
-  
-  
-**Event Streaming**
-Apache Kafka
-  
-  
-**Deployment & Operations**
-Harness
-  
-  
-Rancher
-  
-  
-**Job Description Summary**
-If you’re enthusiastic about delivering secure technology solutions to support a company providing extraordinary care to its customers, then Nationwide Technology is the place for you. Nationwide's industry-leading technology workforce embraces an agile work environment and a collaborative culture to deliver outstanding solutions and results. If that sounds like something you aspire to, we want to hear from you!
-  
-  
-As a Senior Software Engineer, you will focus primarily on providing high quality, efficient technology solutions to business partners by crafting new software applications or modifying and/or supporting existing packaged or custom-built applications. In this capacity, you’ll analyze, code, configure, test, debug, document and maintain applications.
-  
-  
-**Job Description**
-**Key Responsibilities:**
-
-* Analyses, solutions, develops, tests, debugs, documents and deploys software according to standards and best practices.
-* Applies secure software and systems engineering practices throughout the delivery lifecycle to ensure our data and technology solutions are protected from threats and vulnerabilities.
-* Uses DevSecOps practices, tooling and techniques.
-* Drives continuous improvement and learning through ongoing training, practice and innovation.
-* Manages project priorities, deadlines and deliverables proactively.
-* Additional responsibilities may include collaboration across teams and adherence to company standards.
-
-**Qualifications & Experience**
-May perform other responsibilities as assigned.
-  
-  
-**Education**
-Undergraduate studies in computer science, management information systems, or other related degree. Technology experience or non-traditional technology certificates can be substituted for an undergraduate degree.
-  
-  
-**Experience**
-Two or more years of analysis and technology experience.
-  
-  
-**Technical Skills**
-
-* Business Requirements
-* CI/CD
-* Cloud Computing
-* Programming Languages
-* Software Development Life Cycle (SDLC)
-* Software Engineering
-* Software Testing
-* Systems Integration
-
-**Soft Skills & Attributes**
-
-* Strong communication and collaboration skills
-* Analytical and problem-solving mindset
-* Ability to work in agile and global environments
-* Time management and prioritization
-
-Proficiency in one or more programming language such as Java, C++, Python, JavaScript. Knowledge of software development lifecycle. Proven ability to tackle moderately sophisticated business and development problems. Ability to thrive in a team environment. Insurance/financial services industry knowledge a plus.
-  
-  
-**Additional Information**
-**Reporting Structure:**
-Reports to Technology Manager – India or higher.
-  
-  
-**Working Hours**
-Aligned to India business hours with flexibility for global collaboration.
-  
-  
-**Location Flexibility:**
-[Hybrid/Remote/In-office] with periodic in-office collaboration.
-  
-  
-**Equal Opportunity Statement**
-Nationwide is committed to diversity and inclusion. All qualified applicants will be considered without regard to race, gender, disability, religion, or other protected categories.","Financial Services","https://www.linkedin.com/company/nationwide","https://media.licdn.com/dms/image/v2/C4D0BAQEmUWit13ZQGw/company-logo_100_100/company-logo_100_100/0/1638453565394/nationwide_logo?e=2147483647&v=beta&t=Nc2f_XUm05K7RnhUF_86GHxaC82xi6bB9pL7vGBgtCc","","","","","","","","","","",""
-"li-4506500521","linkedin","https://www.linkedin.com/jobs/view/4506500521","","Senior Java Developer","Archer","Chennai, Tamil Nadu, India","2026-12-30","","","","","","",False,"","","","","","","https://uk.linkedin.com/company/meet-archer","","","","","","","","","","","",""
-"li-4506296681","linkedin","https://www.linkedin.com/jobs/view/4506296681","","Full stack web developer","MyAds360","Coimbatore, Tamil Nadu, India","2026-12-30","fulltime","","","","","",False,"entry level","","","","**Company Description**
-MyAds360 is a digital marketing company that focuses on tailored strategies rather than one-size-fits-all solutions. The team listens carefully to client goals and builds data-driven digital campaigns that support real business growth. MyAds360 works closely with founders and emerging brands, prioritizing long-term, meaningful results over short-term wins. The company values collaboration, transparency, and impact, creating an environment where professionals can contribute to measurable client success.
-  
-**Role Description**
-The Full Stack Web Developer will design, develop, and maintain web applications that support MyAds360’s digital marketing initiatives. Day-to-day responsibilities include building user-facing features, implementing responsive designs, developing and integrating back-end services and APIs, and ensuring high performance and security across the stack. The developer will collaborate with designers, marketers, and other developers to translate business requirements into technical solutions, troubleshoot issues, and optimize existing codebases. This is a full-time, on-site role based in Coimbatore, requiring close coordination with the local team and active participation in project planning and review sessions.
-  
 **Qualifications**
-  
+**What are we looking for?**
 
-* Demonstrated proficiency in Front-End Development, including modern JavaScript frameworks, HTML, and Cascading Style Sheets (CSS).
-* Strong Back-End Web Development skills with experience in server-side languages, APIs, and database design and management.
-* Hands-on experience in Full-Stack Development, integrating front-end and back-end components into cohesive, maintainable web applications.
-* Solid foundation in Software Development principles, including coding best practices, version control (e.g., Git), testing, and debugging.
-* Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent practical experience.
-* Ability to work on-site in Coimbatore, collaborate effectively in cross-functional teams, and communicate clearly with technical and non-technical stakeholders.
-* Familiarity with performance optimization, security best practices, and deployment workflows (e.g., CI/CD) is highly beneficial.
-* Experience in digital marketing or advertising technology platforms is a plus.","Marketing Services","https://in.linkedin.com/company/myads360","https://media.licdn.com/dms/image/v2/D560BAQFzrZ_oIsvuTg/company-logo_100_100/B56ZvXSq0THMAQ-/0/1768843556327?e=2147483647&v=beta&t=aetvChMXdLgYFhoYOH-XxN0YVR4_CUAYNL4XRIkNBd0","","","","","","","","","","",""
-"li-4505362091","linkedin","https://www.linkedin.com/jobs/view/4505362091","","Full Stack Engineer","Fly Goldfinch","New Delhi, Delhi, India","2026-12-30","fulltime","","","","","",False,"entry level","","","aashwin@flygoldfinch.com","**Full Stack Developer**
+* Deep familiarity with the Kafka codebase — you have read, modified, and debugged the broker, controller, or client internals. Not just operated Kafka, but worked on it.
+* Track record of upstream contribution — committed patches, participated in KIP discussions, reviewed PRs, or equivalent engagement with the Apache Kafka community. Active committer/PMC status is strongly preferred but not strictly required if your contribution history demonstrates equivalent depth.
+* Strong distributed systems fundamentals — consensus protocols, replication, exactly-once semantics, log-structured storage, distributed state machines. You understand these not as buzzwords but as engineering tradeoffs you've navigated.
+* Systems-level programming comfort — JVM internals (GC tuning, memory layout, JIT behavior), OS-level I/O (page cache, fsync semantics, zero-copy), networking (TCP tuning, socket buffers). Kafka performance work lives at this layer.
+* Experience maintaining a fork or distribution — you've managed the tension between carrying local patches and staying mergeable with upstream. You know what it costs to diverge and how to minimize that cost.
+* 8+ years of experience in systems/infrastructure software engineering, with a meaningful portion spent on Kafka or comparable distributed systems (Pulsar, Bookkeeper, Zookeeper, etcd, CockroachDB, etc.)
 
-**Fly Goldfinch | Delhi | On-site | Full-time**
-
-**Experience:**
-2–3 years
-
-**Salary:**
-₹10–15 LPA, based on skills
-
-**Location:**
-NDM-1, Netaji Subhash Place, Pitampura, Delhi (work from office)
-
-**About us**
-
-Fly Goldfinch has planned international holidays from Delhi since 2013. We're now building the technology to run and grow the business: customer websites, booking journeys and the internal systems our team uses every day.
-
-**The role**
-
-You'll own products from first discussion to live launch, including the database, back end, front end, deployment and support. You'll work directly with the people who use what you build.
-
-**What you'll do**
-
-* Build and maintain fast, mobile-first websites and web applications
-* Design databases, back-end services and secure APIs
-* Integrate payment gateways, CRM, WhatsApp, and flight and hotel APIs
-* Build internal tools for leads, quotations, bookings, payments and reporting
-* Manage deployment, monitoring, backups and security
-* Improve site speed, technical SEO and conversion tracking
-* Write clean, tested and documented code
-
-**Must have**
-
-* 2–3 years of professional full-stack experience
-* Strong JavaScript/TypeScript, with React or Next.js
-* Strong back-end skills in Node.js, Python or PHP
-* PostgreSQL or MySQL, including schema design and query optimisation
-* REST APIs, webhooks, authentication and third-party integrations
-* Git, and deployment on AWS, Google Cloud, Vercel or similar
-* At least two live products where you wrote a major part of the code
-* Everyday use of AI coding tools to work faster, with the ability to review, debug and explain every line you ship
-
+**Additional Information**
 **Good to have**
 
-* Travel, e-commerce or booking-platform experience
-* Payment gateway or WhatsApp Business API work
-* Experience with Amadeus, Sabre or hotel APIs
-* Docker, CI/CD or automated testing
-
-**Your first 90 days**
-
-* **30 days:**
-  Understand our systems and ship your first improvements
-* **60 days:**
-  Launch one complete feature or internal tool
-* **90 days:**
-  Own a product area and its roadmap
-
-**What you'll get**
-
-* Real ownership and direct access to decision-makers
-* Quick decisions, and work that goes live
-* Paid access to the AI tools you need
-
-**Hiring process**
-
-20-minute call → paid practical task → technical discussion → offer
-
-**To apply**
-
-Send your CV, GitHub and 2–3 live links to
-**aashwin@flygoldfinch.com**
-. For each project, tell us which parts you built and the hardest problem you solved.
-
-**Subject:**
-Full Stack Developer – Your Name","Hospitality","https://in.linkedin.com/company/flygoldfinch","https://media.licdn.com/dms/image/v2/C510BAQERk_YmiogZZg/company-logo_100_100/company-logo_100_100/0/1630628137617/trawish_logo?e=2147483647&v=beta&t=jqlnZd6DwkXuHTACAWCRSaNPHAXl8-TDsNWl0l-k8fE","","","","","","","","","","",""
-"li-4505349422","linkedin","https://www.linkedin.com/jobs/view/4505349422","","Software Engineer","Maxinor - The Venture Studio","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"entry level","","","","**We're Hiring: Software Engineer (1–2 Years of Experience)**
-
-**Location:**
-Remote
-
-**Employment Type:**
-Full-time
-
-**About the role**
-
-We’re hiring a full-time software engineer to build software end to end, whether that’s backend systems, mobile apps, AI systems or whatever the product needs. Most of your time goes into writing, shipping and improving software for client and in-house products.
-
-The role suits someone who has shipped real products and can manage their own work: planning their tasks, estimating honestly and delivering without close supervision.
-
-**What you’ll do**
-
-●    Build and ship backend services, APIs and databases.
-
-●    Build and release mobile apps for Android and iOS, native or cross-platform.
-
-●    Integrate third-party APIs, including LLMs, into working software.
-
-●    Write tests, review code, set up deployments and keep what you build running in production.
-
-●    Plan and track your own tasks, and keep the team posted on progress and blockers.
-
-**What we’re looking for**
-
-**Must have**
-
-●    One to two years of full-time experience building software at a startup, agency or product company.
-
-●    Some backend experience in any stack, with comfort around databases, APIs, Git and deployment. Frontend work is a plus.
-
-●    At least two projects you shipped and can walk us through, with links to the code or live product.
-
-●    Hands-on work across more than one area, such as backend, mobile, frontend or AI systems.
-
-●    Experience across the full software life cycle: gathering and writing requirements, drafting technical specs and breaking features into detailed tasks before building.
-
-●    Clear written and spoken English.
-
-●    Manages their own work: self-driven, organised and in the habit of following through without reminders.
-
-**Bonus**
-
-●    Experience building with LLMs, such as RAG, agents or AI features inside a product.
-
-●    Publishing and maintaining apps on the Play Store or App Store.
-
-●    Docker, cloud platforms or CI/CD.
-
-●    Client-facing experience, such as talking to clients, gathering their requirements or demoing your work.
-
-**How to apply:**
-https://forms.gle/Eyg8C6hcqaCssjke6","Venture Capital and Private Equity Principals","https://in.linkedin.com/company/maxinorventurestudio","https://media.licdn.com/dms/image/v2/D4D0BAQEi2kwXb8F1KQ/company-logo_100_100/B4DZ_MLJ_BJMAI-/0/1785836904688/maxinor_logo?e=2147483647&v=beta&t=zMJwt7TzL_jpFNFkrqNbQzHzBaOhQ5bWmv_QmMWfelk","","","","","","","","","","",""
-"li-4505354394","linkedin","https://www.linkedin.com/jobs/view/4505354394","","Product Engineer - II - Bengaluru","CS FOR ALL","Hanamakonda, Telangana, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/csforall-2025","","","","","","","","","","","",""
-"li-4506511076","linkedin","https://www.linkedin.com/jobs/view/4506511076","","Full Stack Engineer (Databricks, 5-7 yrs)","Archer","Pune Division, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","***Archer**
-is collaborating with
-**Accenture**
-to connect them with exceptional professionals for this role.*
-**Project Role**
-Full Stack Engineer
-  
-  
-**Project Role Description**
-Responsible for developing and/or engineering the end-to-end features of a system, from user experience to backend code. Use development skills to deliver innovative solutions that help our clients improve the services they provide. Leverage new technologies that can be applied to solve challenging business problems with a cloud first and agile mindset.
-  
-  
-**Must Have Skills**
-Databricks Unified Data Analytics Platform
-  
-  
-**Good To Have Skills**
-NA
-  
-  
-Minimum
-  
-  
-**7.5**
-**Year(s) Of Experience Is Required**
-**Educational Qualification :**
-15 years full time education
-  
-  
-**Summary**
-As a Full Stack Engineer, a typical day involves designing, developing, and engineering comprehensive features that span from the user interface to backend systems. This role requires actively contributing to the creation of innovative solutions that enhance client services. The workday includes collaborating with various teams to integrate new technologies and applying a cloud-first and agile approach to address complex business challenges. The role demands continuous engagement in problem-solving and delivering end-to-end system functionalities that align with evolving project requirements and client expectations.
-  
-  
-**Roles & Responsibilities**
-
-* Expected to be an SME, collaborate and manage the team to perform.
-* Responsible for team decisions.
-* Engage with multiple teams and contribute on key decisions.
-* Provide solutions to problems for their immediate team and across multiple teams.
-* Lead the design and implementation of scalable and maintainable software solutions.
-* Mentor junior team members to support their professional growth and development.
-* Coordinate cross-functional efforts to ensure alignment and timely delivery of project milestones.
-
-**Professional & Technical Skills**
-
-* Must To Have Skills: Proficiency in Databricks Unified Data Analytics Platform.
-* Experience with cloud computing environments and agile development methodologies.
-* Strong knowledge of both frontend and backend development frameworks and tools.
-* Ability to design and optimize data pipelines and workflows for performance and scalability.
-* Familiarity with continuous integration and continuous deployment practices.
-* Competence in troubleshooting and resolving complex technical issues in distributed systems.
-
-**Additional Information**
-
-* The candidate should have minimum 7.5 years of experience in Databricks Unified Data Analytics Platform.
-* This position is based at our Pune office.
-* A 15 years full time education is required.
-
-15 years full time education
-  
-  
-**About Accenture**
-Accenture is a leading global professional services company that helps the world’s leading businesses, governments and other organizations build their digital core, optimize their operations, accelerate revenue growth and enhance citizen services—creating tangible value at speed and scale. We are a talent- and innovation-led company with approximately 791,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ecosystem relationships. We combine our strength in technology and leadership in cloud, data and AI with unmatched industry experience, functional expertise and global delivery capability. Our broad range of services, solutions and assets across Strategy & Consulting, Technology, Operations, Industry X and Song, together with our culture of shared success and commitment to creating 360° value, enable us to help our clients reinvent and build trusted, lasting relationships. We measure our success by the 360° value we create for our clients, each other, our shareholders, partners and communities.
-  
-  
-Visit us at www.accenture.com
-  
-  
-**Equal Employment Opportunity Statement**
-We believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, military veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities.","Artificial Intelligence","https://uk.linkedin.com/company/meet-archer","https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM","","","","","","","","","","",""
-"li-4506506479","linkedin","https://www.linkedin.com/jobs/view/4506506479","","Product - Engineer II","CS FOR ALL News","Bengaluru, Karnataka, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/csforallnews","","","","","","","","","","","",""
-"li-4507338955","linkedin","https://www.linkedin.com/jobs/view/4507338955","","Principal Data Development Lead","HSBC","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**Job Title: Principal Data Development Lead**
-
-* We are looking for a principal-level developer who still wants to build and cares deeply about design. You will develop the user experience, APIs and supporting services for an internal platform that helps people across Asset Management understand the data behind business processes and improve its quality. Based in the Data and Analytics Office, you will work closely with business users and collaborate with data, AI and Technology colleagues to turn ideas into useful software. Technology leads production deployment and ongoing service operation, so you will build in partnership with them to the standards required for a secure, scalable and supported product.
-
-**In This Role, You Will**
-**This role suits you if you:**
-
-* build complete web applications with modern TypeScript front ends (whether Angular, React or Vue) and Python services behind them, deployed through pipelines to the cloud;
-* have shipped applications to production that people use, and can show the results;
-* care about design as much as code, and simplifying things is your instinct;
-* are comfortable developing within a business-led data team while collaborating closely with Technology to bring applications into production;
-* have a history of building and launching things, at work or in your own time, and a portfolio that shows it.
-* It is unlikely to suit you if your recent role has been mainly architecture or oversight rather than hands-on coding, if you have not built Python back-end services, or if you have worked on only one side of the stack. Experience beyond the core profile is welcome, but it cannot replace it.
-
-**Build data applications end to end**
-
-* Design and build the platform from interface to data layer, including TypeScript front ends (Angular or React), Python services and APIs (FastAPI ), and the data access, integration and transformation code behind them.
-* Translate loosely defined business and user needs into pragmatic designs and working software, iterating with users from prototype to pilot and, with Technology, into supported production services.
-* Architect for scale and change with clean service boundaries, performance under real load, and code that stays easy to extend as the platform grows.
-* Work with Technology colleagues on cloud deployment (Google Cloud), automated CI/CD pipelines, monitoring and the requirements for a secure and supported production service.
-* Build reusable components, API patterns and templates that make each subsequent platform capability faster to deliver.
-
-**Design Experiences People Want To Use**
-
-* Own UX and UI end to end. Understand business users' needs, sketch and test flows, and take designs from wireframe to polished interface without depending on a separate design team.
-* Simplify relentlessly, turning business processes, metadata, ownership, lineage, data-quality rules and exceptions into clear, intuitive views, and personalise experiences to each user's role and needs.
-* Design iteratively, using usage analytics and user feedback to measure engagement and refine what works.
-* Establish a design system and front-end patterns, built to accessibility standards (WCAG 2.2 AA).
-
-**Work with data , technology and AI colleagues**
-
-* Work with Data Architecture and Governance and Data Product Owners so platform capabilities reflect agreed data models, definitions, ownership and controls.
-* Partner closely with Technology architects, engineers and service colleagues on solution design, integration, security, deployment and support. Technology will lead production readiness, controlled release and ongoing service operation.
-* Bring the work of data scientists and AI specialists into the platform where it adds value, with appropriate APIs, guardrails and telemetry.
-
-**Lead agentic development practice**
-
-* Build day to day with GitHub Copilot and Claude Code, working in a spec-first way. Agree the plan, let agents implement in small increments, then review, test and refine.
-* Set up and maintain the team's AI development workflow, including repository instruction files (for example CLAUDE.md, AGENTS.md or Copilot custom instructions), reusable agent skills, custom agents and subagents, and MCP connections to approved tools. 3 PUBLIC
-* Build guardrails into the workflow, such as hooks and CI checks that enforce tests, linting and security scanning on AI generated code, and make sure no confidential data leaves approved boundaries.
-* Mentor colleagues in using these tools with judgement, including recognising when an agent's output should not be trusted.
-
-**Engineer to production standard**
-
-* Work within the bank's software development lifecycle, including version control, code review, automated testing, CI/CD, security scanning, clear API specifications (OpenAPI) and documentation.
-* Design for enterprise requirements from the outset, including authentication and authorisation , auditability, resilience and supportability, and meet data protection, information security and AI risk requirements.
-* Agree engineering standards, interfaces and production requirements with Technology colleagues so capabilities developed within the Data and Analytics Office can be deployed and supported through Technology-led processes.
-* Set development standards and reference patterns for colleagues contributing to application development, lead design and code reviews, and mentor others to deliver to a consistent standard.
-
-**To Be Successful You Will**
-
-* You should be able to evidence all of the following, through your portfolio and from roles in the last few years.
-* A track record of shipping web applications to production that real users adopted, with evidence of usage or engagement.
-* Experience at senior, staff, principal or lead level while remaining an active developer, with most of your recent time spent designing and writing code.
-* Expert TypeScript front-end development in at least one modern component framework (we use Angular and React; Vue is also relevant), with the depth to move comfortably between them, including state management, component design, testing
-* and performance.
-* Production experience building and securing Python APIs, ideally with FastAPI (Flask or Django also relevant), including Pydantic validation, asynchronous programming and API design.
-* Strong UX and UI design ability, shown through interfaces that make complex workflows or data simple to use, and the ability to design and prototype your own interfaces.
-* Well-architected, scalable code with sound application design, performance tuning and code that others can maintain.
-* Advanced SQL, data modelling and experience integrating multiple data sources and APIs into a coherent application.
-* Hands-on cloud experience (Google Cloud, Azure or AWS), including Docker, deploying through CI/CD pipelines, and running applications in production.
-* Engineering discipline covering Git, code review, automated testing (for example pytest, Playwright or framework test tools) and secure coding, including OAuth 2.0 and OpenID Connect.
-* Hands-on use of agentic coding tools (for example Claude Code, GitHub Copilot or Cursor) beyond autocomplete, including planning work for agents, giving them the right context through instruction files, skills or custom agents, and reviewing and testing what they produce.
-* A working understanding of metadata, data lineage, data quality and semantic layers, and why they matter to users.
-* Experience collaborating across business-led data teams and Technology to move software from rapid development into secure, supported production services.
-* Clear written and spoken English, and confidence working with senior stakeholders across time zones.
-* Exceptional design for data applications. You make dense, complex information feel simple and obvious, and your interfaces are as polished as they are useful.
-* Iterative, evidence-led design. You test with users, instrument usage and refine designs based on how people actually behave.
-* Personalisation. You have built experiences that adapt to a user's role, preferences or behaviour.
-* Code built to last. You have designed applications that scaled in users, data and features without being rewritten.
-* Measurable impact. You can point to growth in adoption or engagement that your work drove.
-* Also useful, but not essential - graph and relationship visualisation (for example React Flow, Cytoscape.js or D3), knowledge graphs, data catalogue or lineage tools, building LLM-enabled applications, Google Cloud specifically, and experience in financial services or another regulated environment.
-* By month 3 - a first improved user or a related data-- facing platform journey is live with real users, supporting business quality workflow and built on agreed front
-* By month 6 - end and API patterns. process onboarding reusable design and engineering patterns support faster, more consistent delivery, with the Data and Analytics Office and Technology working together to move prioritised capabilities through testing, controlled release and production support.
-* By month 12 - the platform supports wider use across Asset Management, with evidence of rising adoption and engagement, and contributing teams are shipping to shared development standards with sustainable Technology-led production and service arrangements.
-
-**Hsbc.Com/Careers**
-**You’ll achieve more at HSBC**
-HSBC is an equal opportunity employer committed to building a culture where all employees are valued, respected and opinions count. We take pride in providing a workplace that fosters continuous professional development, flexible working and, opportunities to grow within an inclusive and diverse environment. We encourage applications from all suitably qualified persons irrespective of, but not limited to, their gender or genetic information, sexual orientation, ethnicity, religion, social status, medical care leave requirements, political affiliation, people with disabilities, color, national origin, veteran status, etc., We consider all applications based on merit and suitability to the role.”
-  
-  
-Personal data held by the Bank relating to employment applications will be used in accordance with our Privacy Statement, which is available on our website.
-  
-  
-
-* Issued By HSBC Electronic Data Processing (India) Private LTD\\*\\*\\*","Financial Services","https://uk.linkedin.com/company/hsbc","https://media.licdn.com/dms/image/v2/D4E0BAQGF7uhTJxFBvQ/img-crop_100/img-crop_100/0/1717419425342?e=2147483647&v=beta&t=I5woEKBabyp7RpSl-br3-oYHJQokGQV6eDeXhSmiDUo","","","","","","","","","","",""
+* Apache Kafka Committer or PMC member
+* Experience with KRaft (the ZooKeeper-free controller)
+* Authored or co-authored a KIP
+* Experience with Kafka Streams or Kafka Connect internals (not just usage)`
+* Familiarity with Kafka's test infrastructure (system tests, Trogdor, ducktape)","Software Development and IT Services and IT Consulting","https://in.linkedin.com/company/phonepe-internet","https://media.licdn.com/dms/image/v2/D560BAQHLOrShxWW33g/company-logo_100_100/company-logo_100_100/0/1732870614932/phonepe_internet_logo?e=2147483647&v=beta&t=09gfiudcKM9d5Urbb5ZWLBlHIshGNxCo6uG3oQpoL_g","","","","","","","","","","",""
