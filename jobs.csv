@@ -1,569 +1,211 @@
 "id","site","job_url","job_url_direct","title","company","location","date_posted","job_type","salary_source","interval","min_amount","max_amount","currency","is_remote","job_level","job_function","listing_type","emails","description","company_industry","company_url","company_logo","company_url_direct","company_addresses","company_num_employees","company_revenue","company_description","skills","experience_range","company_rating","company_reviews_count","vacancy_count","work_from_home_type"
-"li-4507513727","linkedin","https://www.linkedin.com/jobs/view/4507513727","","Full Stack Developer – AI & Data Integrations","PETADATA","Hyderabad, Telangana, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","vaishuk@petadata.ai","**Position: Full Stack Developer AI & Data Integrations**
-**Location: Hyderabad ( 8 PM to 5 AM IST)**
-**Work Type: Full-Time**
-**Experience: 6+ Years**
-**PETADATA is looking for a skilled Full Stack Developer with 4+ years of experience to design, develop, and deliver scalable software solutions using modern full-stack technologies, AI-assisted development tools, and CRM/data platform integrations.**
-**Roles & Responsibilities**
-**Product Development**
+"li-4506582772","linkedin","https://www.linkedin.com/jobs/view/4506582772","","Product-Engineer II-Bengaluru","CS FOR ALL","Bengaluru, Karnataka, India","2026-12-31","","","","","","",False,"","","","","","","https://in.linkedin.com/company/csforall-2025","","","","","","","","","","","",""
+"li-4505721033","linkedin","https://www.linkedin.com/jobs/view/4505721033","","Product Engineer II - Bengaluru","CS FOR ALL","Bengaluru, Karnataka, India","2026-12-31","fulltime","","","","","",False,"entry level","","","","Experience: 3+ years
 
-* Design, develop, test, and deliver production-ready software applications.
-* Develop features from concept and prototype through production.
-* Utilize modern AI-assisted development tools to improve development productivity.
-* Build effective AI prompting and agentic workflows for software development.
-* Troubleshoot and resolve application and technical issues.
+Compensation: Approximately ₹50 LPA CTC
 
-**Architecture & Development**
+About InterviewCall
 
-* Contribute to system architecture, data models, service design, and technical decisions.
-* Develop clean, scalable, maintainable, and production-ready code.
-* Review, test, debug, and improve both developer-written and AI-generated code.
-* Follow software engineering best practices, coding standards, and design patterns.
-* Participate in code reviews and technical discussions.
+InterviewCall is a career technology company focused on transforming how software engineers prepare for interviews, develop technical expertise and access better career opportunities.
 
-**Full-Stack Development & Integrations**
+We are building technology-driven solutions to solve complex problems across technical assessments, personalised learning, career intelligence, recruitment and professional development.
 
-* Develop across frontend, backend, APIs, data processing, and integrations.
-* Build applications using TypeScript, React, Next.js, Node.js, and Python.
-* Develop and maintain REST and GraphQL APIs.
-* Build integrations with Salesforce, HubSpot, Zoho, and other CRM/data platforms.
-* Implement authentication, API integrations, data mapping, and transformation logic.
-* Collaborate with product and customer-facing teams to understand requirements and deliver solutions.
+We believe exceptional engineering is fundamental to building exceptional products.
 
-**Technical Quality & Delivery**
+About the Role
 
-* Ensure applications are scalable, secure, reliable, and maintainable.
-* Implement testing and quality assurance practices.
-* Work with Git, CI/CD, Docker, and cloud platforms.
-* Identify and resolve technical issues throughout the development lifecycle.
-* Evaluate and adopt relevant AI development tools and technologies.
-* Collaborate with cross-functional teams to deliver business and customer requirements.
+We are looking for an exceptional Software Development Engineer II who combines strong computer science fundamentals with practical engineering expertise, architectural thinking and a deep sense of ownership.
 
-**Note: Should be able to work independently and work in USA time zones**
-**Required Skills**
+You will work closely with our founding and engineering teams to design, build and scale reliable software products from the ground up.
 
-* 4+ years of professional software development experience.
-* Strong experience in full-stack development.
-* Strong proficiency in TypeScript, React, Next.js, Node.js, and/or Python.
-* Good understanding of REST and GraphQL APIs.
-* Experience with system design, data modeling, and software architecture.
-* Experience with Salesforce, HubSpot, Zoho, or similar CRM/data platforms.
-* Strong knowledge of APIs, authentication, data mapping, and data transformation.
-* Hands-on experience with Git, CI/CD, and Docker.
-* Experience with AWS, GCP, or Azure.
-* Experience with AI-assisted development and agentic coding workflows.
-* Familiarity with Cursor, Claude Code (CLI), Replit, and GitHub Copilot.
-* Ability to review and improve AI-generated code.
-* Good understanding of testing, code quality, scalability, and production reliability.
-* Strong problem-solving, communication, collaboration, and ownership skills.
+This is not a role where you simply execute predefined tasks. You will be expected to challenge assumptions, make technical decisions, solve ambiguous problems and take end-to-end ownership of critical systems.
 
-**Education**
-**Bachelor s degree in Computer Science, Information Technology, Engineering, or a related field.**
-**Candidates must attend Phone/video calls and in-person interviews. After selection, candidates will undergo background checks on Education and Experience.**
-**Please email your resume to vaishuk@petadata.ai**
-**After carefully reviewing your experience and skills, one of our HR team members will contact you about the next steps.**","Technology, Information and Internet","https://www.linkedin.com/company/petadata","https://media.licdn.com/dms/image/v2/D560BAQFsYGtaiOhCAw/company-logo_100_100/B56ZWMTfFzHQAQ-/0/1741815675083/petadata_logo?e=2147483647&v=beta&t=qMyQmcg0I-6pSPPFhchAtFueGoFtKAv9qkJVUjrndW8","","","","","","","","","","",""
-"li-4505394533","linkedin","https://www.linkedin.com/jobs/view/4505394533","","STAFF, SOFTWARE ENGINEER","Walmart Global Tech India","Bengaluru, Karnataka, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","**About The Team**
-Walmart's Global Tech Platforms (GTP) organization powers the tools, platforms, and services used by thousands of engineers across the company.
-  
-  
-The Walmart Schema Registry team builds the platform that keeps Walmart's data contracts consistent and safe to use. WSR runs on WCNP (Kubernetes on Azure AKS), stores metadata in Google Cloud Spanner, and integrates with GitHub Enterprise, PingFederate SSO, Artifactory, Concord, and LooperPro. Schemas are shared contracts across Walmart, so the work has wide impact.
-  
-  
-Your work will influence how software is delivered across Walmart and ultimately help millions of associates better serve hundreds of millions of customers worldwide.
-  
-  
-What You’ll Do
-  
-  
-Own architecture and design for the registry server (Rust, gRPC), including schema validation, compatibility rules, and codegen job orchestration.
-  
-  
-Lead the evolution of multi-language codegen (Java, Go, Rust) and artifact publishing across Artifactory, Concord, and LooperPro.
-  
-  
-Design the schema-as-code workflow on GitHub Enterprise, covering PR checks, approvals, merges, and releases, and drive secure-by-default identity and authorization practices.
-  
-  
-Define SLOs, observability, and on-call practices, and lead reliability and incident response for a production platform.
-  
-  
-Mentor engineers and partner with consumer teams and security reviewers through design reviews and technical standards.
-  
-  
+We value engineering depth, intellectual curiosity and execution capability over academic pedigree or years of experience alone.
 
-* Establish engineering best practices through code reviews, design reviews, technical standards, and mentoring.
+Key Responsibilities
 
-What You’ll bring
-  
-  
-10+ years of professional software engineering experience, with ownership of production distributed systems.
-  
-  
+1) Design, develop and maintain scalable, reliable and high-performance software systems.
 
-* Deep understanding of software architecture, design patterns, microservices, and platform engineering principles.
+2) Own the complete software development lifecycle, from requirement analysis and architecture to implementation, deployment and monitoring.
 
-Strong proficiency in Rust or Go, with experience building async, concurrent server software.
-  
-  
-Hands-on experience with gRPC, Protocol Buffers, and API design.
-  
-  
-Experience operating services on Kubernetes, and working knowledge of OAuth 2.0, OIDC, and JWT-based security.
-  
-  
-Experience with a globally distributed or relational database (such as Spanner, CockroachDB, or PostgreSQL) and a track record of technical leadership. Exposure to schema compatibility tooling, Maven/Artifactory, or GitHub App and CI integrations is a plus.
-  
-  
-**About Walmart Global Tech**
-Imagine working in an environment where one line of code can make life easier for hundreds of millions of people. That’s what we do at Walmart Global Tech. We’re a team of software engineers, data scientists, cybersecurity expert's and service professionals within the world’s leading retailer who make an epic impact and are at the forefront of the next retail disruption. People are why we innovate, and people power our innovations. We are people-led and tech-empowered.
-  
-  
-We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career. Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail.
-  
-  
-Walmart’s culture sets us apart, and we know being together helps us innovate, learn and grow great careers. This role is based in our Bangalore office for daily work, with the flexibility for associates to manage their personal lives.
-  
-  
-**Benefits**
-Beyond our great compensation package, you can receive incentive awards for your performance. Other great perks include a host of best-in-class benefits maternity and parental leave, PTO, health benefits, and much more.
-  
-  
-Belonging
-  
-  
-We aim to create a culture where every associate feels valued for who they are, rooted in respect for the individual. Our goal is to foster a sense of belonging, to create opportunities for all our associates, customers and suppliers, and to be a Walmart for everyone.
-  
-  
-At Walmart, our vision is ""everyone included."" By fostering a workplace culture where everyone is—and feels—included, everyone wins. Our associates and customers reflect the makeup of all 19 countries where we operate. By making Walmart a welcoming place where all people feel like they belong, we’re able to engage associates, strengthen our business, improve our ability to serve customers, and support the communities where we operate.
-  
-  
-Equal Opportunity Employer
-  
-  
-Walmart, Inc., is an Equal Opportunities Employer – By Choice. We believe we are best equipped to help our associates, customers and the communities we serve live better when we really know them. That means understanding, respecting and valuing unique styles, experiences, identities, ideas and opinions – while being inclusive
-  
-  
-Minimum Qualifications...Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.
-  
-  
-Minimum Qualifications:Option 1: Bachelor's degree in computer science, computer engineering, computer information systems, software engineering, or related area and 4 years’ experience in software engineering or related area.Option 2: 6 years’ experience in software engineering or related area.
-  
-  
-Preferred Qualifications...Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.
-  
-  
-Master’s degree in Computer Science, Computer Engineering, Computer Information Systems, Software Engineering, or related area and 2 years' experience in software engineering or related area
-  
-  
-Primary Location...Building 10 (sez), Cessna Business Park, Kadubeesanahalli Village, Varthur Hobli , India","Software Development","https://in.linkedin.com/company/walmartglobaltechindia","https://media.licdn.com/dms/image/v2/C4D0BAQEC3n4yU_w6bQ/company-logo_100_100/company-logo_100_100/0/1630541053165/walmartglobaltechindia_logo?e=2147483647&v=beta&t=KB5uAZVI1HRhFi7_oz2n8i2VD4Sx9DcqRNE-fpD1_zY","","","","","","","","","","",""
-"li-4505397508","linkedin","https://www.linkedin.com/jobs/view/4505397508","","Associate Developer (Fresher)","Esparks IT","Nawada, Bihar, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/esparksit","","","","","","","","","","","",""
-"li-4506561844","linkedin","https://www.linkedin.com/jobs/view/4506561844","","Microsoft Dynamics 365 CRM Developer","The UrbanIndia","Noida, Uttar Pradesh, India","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/the-urbanindia","","","","","","","","","","","",""
-"li-4506575270","linkedin","https://www.linkedin.com/jobs/view/4506575270","","AI Lead","The UrbanIndia","Indore, Madhya Pradesh, India","2026-12-30","fulltime","direct_data","yearly",3000000.0,5500000.0,"INR",False,"associate","","","","POSITION: AI LEAD
-  
-  
-BUDGET: ₹55 LPA
-  
-  
-LOCATION: Indore, Noida
-  
-  
-EXPERIENCE: 7–10 Years
-  
-  
-EMPLOYMENT TYPE: FTE (Full-Time Employment)
-  
-  
-WORK MODE: Onsite
-  
-  
-**Job Description**
-JOB OVERVIEW:
-  
-  
-We are looking for a hands-on, consultative AI Lead to sit at the front line of client engagements and turn AI ambition into working software. You will run discovery with clients, shape priority use cases into buildable solutions, and then personally build the prototypes, agents, and phase-0 MVPs that create client conviction and accelerate deal conversion.
-  
-  
-This is a forward deployed role: you work shoulder-to-shoulder with clients and the account team rather than behind a delivery firewall. Success is measured by how quickly a vague business problem becomes a demonstrable AI capability with a credible value hypothesis.
-  
-  
-It sits at the intersection of AI engineering, solution design, and business value — and is best suited to a strong builder who is comfortable in ambiguous, fast-moving sales cycles and enjoys being the technical voice in the room.
-  
-  
-**Experience**
-7 to 10 Years
-  
-  
-**Roles & Responsibilities**
+3) Translate complex business requirements into elegant and maintainable technical solutions.
 
-* DISCOVERY AND USE-CASE SHAPING
-* Run early-stage discovery sessions and working groups with clients and account teams.
-* Identify pain points, value levers, and high-impact AI opportunities across the client's process landscape.
-* Translate vague or complex client questions into clear solution hypotheses, initial architectural logic, and a prioritised use-case backlog.
-* Build AI scenarios and ""before/after"" narratives that illustrate meaningful business transformation, with measurable outcomes attached.
-* BUILD AND PROVE
-* Design AI solutions end to end for a given use case — LLM choice, prompt and context design, data sources, retrieval, tools, integrations, and a usable front end — working with the AI Architect on platform-level decisions.
-* Build prototypes, storyboards, demos, accelerators, and reusable agentic blueprints at pursuit speed.
-* Engineer and validate AI agents for reliability, reasoning quality, safety, and performance; stand up evaluation harnesses so claims are evidence-backed rather than anecdotal.
-* Lead PoCs, pilots, and phase-0 MVPs across industries, owning scope, timeline, and the technical outcome.
-* CLIENT-FACING CONTENT AND CONVICTION
-* Create client-ready material: solution and architecture decks, demo storylines, value frameworks, effort estimates, and inputs into proposals and SoWs.
-* Lead technical walkthroughs, deep-dives, and competitive differentiation discussions with client engineering and business stakeholders.
-* Refine solution narratives based on client feedback, objections, and market conditions.
-* CONTINUITY AND UPLIFT
-* Own a clean handover from pursuit to delivery — architecture intent, code, decisions, risks, and open questions documented and transferred.
-* Contribute reusable assets back to the practice: accelerators, agent patterns, eval suites, reference implementations.
-* Mentor 2–5 engineers on agentic engineering practice and raise the bar on prototype quality.
+4) Design robust APIs, data models, backend services and distributed system components.
 
-**Must-have Skills And Experience**
+5) Make informed architectural decisions considering scalability, latency, reliability, security and cost.
 
-* AGENTIC AI ENGINEERING
-* Hands-on working knowledge of defining and configuring prompts, instructions, tools, reasoning strategies, guardrails, memory, and orchestration in AI agent development.
-* Practical experience with multi-step and multi-agent workflows, tool/function calling, and failure handling (retries, fallbacks, human-in-the-loop).
-* RAG AND CONTEXT ENGINEERING
-* Strong experience with RAG pipelines: chunking and indexing strategy, embeddings, vector databases, hybrid and re-ranked retrieval, evaluation of retrieval quality.
-* Working understanding of tokenization, context-window management, and cost/latency trade-offs.
-* ENGINEERING CRAFT
-* Hands-on experience creating and maintaining Python libraries; working command of LangChain (or equivalent orchestration frameworks), Hugging Face, OpenAI/Anthropic APIs, and locally hosted open models.
-* Very strong experience developing RESTful APIs in Python with FastAPI (or similar) and integrating third-party services, UI components, and APIs.
-* Hands-on Docker-based deployment and disciplined use of Git/GitHub for source control, branching, and review — mandatory.
-* Enough front-end capability (React/Streamlit/Gradio or equivalent) to make a demo feel like a product.
-* MODEL PROVIDER AND HYPERSCALER GENAI PLATFORM KNOW-HOW
+6) Write clean, modular, testable and production-grade code.
 
-Working Familiarity Across The Major Frontier-model Providers And Hyperscaler AI Platforms, With Genuine In-depth, Hands-on Depth In At Least One Of The Following
+7) Identify and resolve performance bottlenecks, architectural limitations and technical debt.
+
+8) Investigate complex production issues and perform root cause analysis.
+
+9) Establish and maintain high engineering standards through code reviews, documentation and automated testing.
+
+10) Collaborate directly with product, business and engineering leadership.
+
+11) Evaluate emerging technologies, including AI-powered solutions, based on their practical business value.
+
+12) Contribute to the long-term technical architecture and engineering culture of InterviewCall.
+
+Minimum Qualifications
+
+1) At least 3 years of professional software development experience, excluding internships and academic projects.
+
+2) Strong understanding of Data Structures, Algorithms and computational complexity.
+
+3) Proficiency in at least one major programming language, such as Java, Python, Go, C++, C# or TypeScript.
+
+4) Strong understanding of object-oriented programming, software design principles and design patterns.
+
+5) Practical knowledge of Low-Level Design and High-Level System Design.
+
+6) Experience developing and maintaining production-grade backend services and APIs.
+
+7) Strong understanding of relational databases, SQL, indexing, transactions and data modelling.
+
+8) Familiarity with distributed systems, caching, concurrency and asynchronous processing.
+
+9) Experience with Git, automated testing, CI/CD and modern software development practices.
+
+10) Strong debugging, analytical and problem-solving capabilities.
+
+11) Ability to independently own complex engineering tasks with minimal supervision.
+
+12) Strong technical communication and decision-making skills.
+
+Preferred Qualifications
+
+1) Experience working in a product-based technology company, engineering-led startup or high-performing engineering team.
+
+2) Experience designing scalable distributed systems or high-throughput services.
+
+3) Experience with AWS, Google Cloud Platform or Microsoft Azure.
+
+4) Familiarity with Docker, Kubernetes and infrastructure automation.
+
+5) Experience with Redis, Kafka, RabbitMQ or similar technologies.
+
+6) Experience with observability, application monitoring and production incident management.
+
+7) Working knowledge of frontend engineering and modern web application architecture.
+
+8) Experience building AI-powered applications, LLM integrations or intelligent automation systems.
+
+9) Experience mentoring engineers and contributing to architectural decisions.
+
+10) Demonstrated history of delivering measurable technical or business impact.
+
+Who We Are Looking For
+
+We are particularly interested in engineers who:
+
+1) Can solve unfamiliar problems rather than simply reproduce known solutions.
+
+2) Understand the reasoning behind technical decisions.
+
+3) Think in terms of systems, trade-offs and long-term consequences.
+
+4) Take responsibility for outcomes, not just assigned tasks.
+
+5) Can balance engineering excellence with execution speed.
+
+6) Are comfortable working in a fast-moving, high-ownership environment.
+
+7) Maintain exceptionally high standards for their own work.
+
+8) Continuously challenge themselves to become better engineers.
+
+Why Join InterviewCall?
+
+1) Competitive compensation of approximately ₹50 LPA CTC.
+
+2) Direct collaboration with the founding and engineering leadership.
+
+3) Significant ownership of product architecture and technical decisions.
+
+4) Opportunity to build meaningful products from the ground up.
+
+5) Exposure to complex engineering and AI-driven product challenges.
+
+6) Opportunity to influence the company's engineering standards and technical direction.
+
+7) A role where your contributions can have a direct and measurable business impact.
+
+Selection Process
+
+Our selection process is designed to evaluate engineering capability rather than memorisation.
+
+Candidates can expect assessments covering:
+
+1) Data Structures and Algorithms
+
+2) Practical Coding and Machine Coding
+
+3) Low-Level Design
+
+4) High-Level System Design
+
+5) Past Engineering Experience and Technical Ownership
+
+6) Engineering Mindset and Cultural Alignment
+
+We welcome exceptional engineers from all academic and professional backgrounds.
+
+If you enjoy solving difficult problems, building impactful products and taking ownership of meaningful engineering challenges, we would like to hear from you.","Higher Education","https://in.linkedin.com/company/csforall-2025","https://media.licdn.com/dms/image/v2/D560BAQH5macIOEYhMA/company-logo_100_100/B56ZuxILdUI0AU-/0/1768203271172/csforall_2025_logo?e=2147483647&v=beta&t=1ouUk9vGsC2WgfvAWCmngPiPZ7skORdqoejN1lrU33w","","","","","","","","","","",""
+"li-4507557333","linkedin","https://www.linkedin.com/jobs/view/4507557333","","Senior Backend Engineer (Data Platform) | Python | PostgreSQL | SQL | API Development | 6+ Years | Remote","Client of SCHS","India","2026-12-31","","","","","","",True,"","","","","","","","","","","","","","","","","","",""
+"li-4507553431","linkedin","https://www.linkedin.com/jobs/view/4507553431","","Junior Java Developer (2+ Years Experience)","RELQ TECHNOLOGIES","India","2026-12-31","fulltime","","","","","",False,"entry level","","","","a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }
+  
+  
+Key Responsibilities
   
   
 
-* ANTHROPIC
-* Claude model family.
-* Claude API.
-* Tool use.
-* Extended thinking.
-* Claude Agent SDK.
-* MCP (Model Context Protocol) for tool and data connectivity.
-* Claude on Amazon Bedrock / Vertex AI.
-* OPENAI
-* GPT model family.
-* Responses/Assistants APIs.
-* Agents SDK.
-* Function calling.
-* Structured outputs.
-* Fine-tuning and batch APIs.
-* AWS
-* Amazon Bedrock (multi-model access, Knowledge Bases, Guardrails, Agents/AgentCore).
-* SageMaker.
-* The surrounding data and security services.
-* GOOGLE
-* Gemini model family.
-* Vertex AI (Model Garden, grounding, agent tooling).
-* Gemini enterprise offerings.
-* MICROSOFT AZURE
-* Azure OpenAI / Azure AI Foundry.
-* AI Agent Service.
-* AI Search for retrieval.
-* Azure-native integration patterns.
+* Develop, test, debug, and maintain Java-based applications.
+* Build and integrate RESTful APIs using Java and Spring Boot.
+* Write clean, efficient, reusable, and maintainable code.
+* Collaborate with senior developers, QA engineers, and cross-functional teams.
+* Work with relational databases such as MySQL and PostgreSQL.
+* Participate in code reviews, debugging, and performance optimization.
+* Identify and resolve application defects and technical issues.
+* Write unit tests using JUnit and Mockito.
+* Participate in Agile/Scrum development activities.
+* Maintain technical documentation and follow coding standards.","IT Services and IT Consulting","https://www.linkedin.com/company/relqtechnologies","https://media.licdn.com/dms/image/v2/D4E0BAQHXLPO6E_GF4Q/company-logo_100_100/B4EZVpSTKIGgAQ-/0/1741228159884/relqtechnologies_logo?e=2147483647&v=beta&t=5r0FZ1kb36Wf-K8MfwOTCiNl5ZFg_TnAxB6NJYfruYM","","","","","","","","","","",""
+"li-4506598032","linkedin","https://www.linkedin.com/jobs/view/4506598032","","AI/ML ENGINEER","Art Acquirer","Mohali district, India","2026-12-31","","","","","","",False,"","","","","","","https://in.linkedin.com/company/art-acquirer","","","","","","","","","","","",""
+"li-4507538864","linkedin","https://www.linkedin.com/jobs/view/4507538864","","Founding AI & Applied ML Systems Engineer","MennrTel","India","2026-12-31","fulltime","","","","","",False,"mid-senior level","","","","**About the Opportunity**
 
-**Additional Requirements**
+Our client is a lean, profitable, bootstrapped technology consultancy operating in stealth. You will be working directly with the founding team to build, deploy, and maintain production AI/ML infrastructure and applied tooling across multiple parallel client environments. Being bilingual in English with not a strong Indian accent is required for this role. A strange requirement, we know, but unfortunately this is a strict requirement for the client.
 
-* Able to explain why a given provider or platform fits a client's constraints — model capability, context window, latency, cost per interaction, data residency and privacy posture, enterprise controls, existing cloud commitments — rather than defaulting to a personal favourite.
-* Comfortable building the same use case on more than one stack, and keeping solutions reasonably provider-portable so a client is not architecturally locked in by a prototype.
-* CONSULTATIVE ABILITY
-* Demonstrated ability to turn ambiguous business problems into crisp AI use cases with clear value hypotheses and measurable outcomes.
-* Strong communication and articulation skills; able to hold a technical room and a business room in the same meeting.
-* Hands-on prototyping mindset — able to quickly build functional demos, agent workflows, and LLM-powered interactions that accelerate client conviction.
+If you care more about shipping clean code, solving hard technical problems, and getting paid well than climbing a corporate ladder, keep reading.
 
-**Good To Have**
+**What You’ll Actually Be Doing**
 
-* Prior pre-sales, consulting, or forward-deployed engineering exposure.
-* Depth in one or two industry domains (e.g. BFSI, healthcare/life sciences, retail, manufacturing, telecom).
-* Certification on a hyperscaler AI/ML track (AWS, Azure or Google), or equivalent demonstrable platform depth.
-* Familiarity with modern data platforms and their GenAI surfaces (Databricks, Snowflake Cortex, lakehouse patterns).
-* Experience with self-hosted / open-weight model deployment (vLLM, Ollama, Bedrock or Vertex custom endpoints) for clients with strict data-boundary requirements.
-* Exposure to LLM observability and evaluation tooling, and to responsible-AI and data-privacy considerations in regulated environments.
+* *Own End-to-End Delivery:*
+  Architect, build, and deploy applied AI/ML solutions (LLM orchestration, RAG pipelines, inference optimization, and backend microservices) across multiple active client environments.
+* *Operate Outside the Curtain:*
+  You will be the primary technical engine behind client-facing deliverables. You will write the code, manage the repos, and ensure production stability and handle client-facing meetings, standups, and stakeholder management.
+* *Rapid Context Switching:*
+  Jump seamlessly between different tech stacks, cloud environments (AWS/GCP), and problem domains without hand-holding.
+* *Automate the Workflow:*
+  Build internal tooling and agents that compress development cycles, automate routine ticket resolution, and streamline daily async reporting so the founder stays briefed before every client call.
+* *Maintain Strict Operational Security:*
+  Keep environments, credentials, and workspaces completely isolated across projects. Zero cross-contamination.
 
-**Candidate Information Required**
+**Who You Are**
 
-* Position
-* Candidate Name
-* Mobile
-* Email
-* Current Org
-* Current Location
-* Preferred Location
-* Experience
-* CTC
-* ECTC
-* Notice Period
-* Company Switched
+* *A True Builder:*
+  8+ years of production experience in Python, PyTorch/TensorFlow, modern LLM frameworks, Docker, Kubernetes, and cloud infrastructure.
+* *High-Trust & Discreet:*
+  You don’t need public credit, a flashy title, or a portfolio of logos to validate your ego. You value privacy, NDAs, and clean financial arrangements.
+* *Fast & Resourceful:*
+  When dropped into an unfamiliar codebase, you figure it out in hours, not weeks.
 
-**Hiring Conditions**
+**How to Apply**
 
-* No Job Hopper.
-* No Short Stints.
-* Only serving candidates are eligible.
-* Serving notice period must not exceed 20 days.
-* FTE – Onsite.
-* Locations: Indore, Noida.
-* Budget: ₹55 LPA.
+1. A link to your GitHub or a brief breakdown of the most complex production ML/infra system you’ve built from scratch.
+2. A Loom video talking about your prior experience.
+3. Your preferred async communication setup and weekly availability.
 
-Skills: data,agents,azure,context","IT Services and IT Consulting","https://www.linkedin.com/company/the-urbanindia","https://media.licdn.com/dms/image/v2/D4D0BAQHRWq_OXX_iTA/company-logo_100_100/B4DZWtJc4rHkAQ-/0/1742366693643/the_urbanindia_logo?e=2147483647&v=beta&t=Wlk-Q4XE-HsUWEeDRV5VOMqDmo2Zq_uJlAuve8q-0-0","","","","","","","","","","",""
-"li-4506575330","linkedin","https://www.linkedin.com/jobs/view/4506575330","","Frontend developer intern","BizNexxa","Greater Delhi Area","2026-12-30","","","","","","",False,"","","","","","","https://www.linkedin.com/company/biznexxa.ai","","","","","","","","","","","",""
-"li-4491305301","linkedin","https://www.linkedin.com/jobs/view/4491305301","","FBS DevOps Engineer","Capgemini","Pune Division, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","Specializes in building and supporting Agile environments, including development and maintenance of the toolchain supporting the Continuous Delivery Pipeline, integration of assets from Agile teams, end-to-end Solution testing, deployments and Release on Demand. Implements basic technical design, technology infrastructure, with support and guidance of senior level engineers. Utilizes basic understanding of business objectives and products to effectively support goals with underlying technologies.
-  
-  
-**Requirements**
-Utilizes technical and functional expertise in one or more DevOps domains to implement solutions with guidance from a more senior engineer.
-  
-  
-Implements solution deployment and communicates requirements for interactions with solution context. Demonstrates discipline to provide technical feasibility using a range of methods to ensure infrastructure stability.
-  
-  
-Implements the DevOps Architectural Runway to support new business features and capabilities.
-  
-  
-Supports and regularly review roadmap of DevOps strategy to address technical debt and automation needs.
-  
-  
-Operates mainly in the context of the ART, working with Agile Teams and provide technical enablement concerning subsystems and capability areas for an ART with support from other senior DevOps engineers.
-  
-  
-Coordinates with a more senior level team members to ensure solutions are aligned with the enterprise larger vision regarding tooling and platforms.
-  
-  
-Collaboratively implements code deployment pipelines automation following established best practices and guidelines within the team or ART.
-  
-  
-Uses existing methods & platforms to provide high quality testing data to agile teams implementing infrastructure growth as reflected by the enterprise strategy.
-  
-  
-Partners with agile leaders to size items and evaluate and define the business case/justification operating in collaboration with infrastructure teams and other senior DevOps engineers.
-  
-  
-With assistance, creates and sets proof of concepts to validate solutions and MVPs. Participates in code reviews of other's work and participates in technical communities of practice.
-  
-  
-Participates in Program Increment (PI) planning and Pre- and Post-PI Planning, System and Solution Demos, and Inspect and Adapt events with the focus on the scope of work of an ART.
-  
-  
-Partners with stakeholders and architects to define the architectural approach, capability roadmap, and high-level objectives. Involved in demos, demonstrating the capabilities ART has contributed and reviewing the contributions of the other ARTs.
-  
-  
-Participates in SyncUP sessions with architects & agile teams to ensure consistency in how emerging DevOps technologies and tradeoffs are managed across the Train.
-  
-  
-Acts as a lean-agile practitioner who focuses on providing the support needed by the teams and ART to be self-organizing and self-managing. Supports teams in problem identification and decision-making.
-  
-  
-Focuses on coaching Dev team members specifically on DevOps items. Maintains a focus and commitment to innovating and relentless improvement.
-  
-  
-**Benefits**
-Competitive compensation and benefits package:
-  
-  
-
-* Competitive salary and performance-based bonuses
-* Comprehensive benefits package
-* Career development and training opportunities
-* Flexible work arrangements (remote and/or office-based)
-* Dynamic and inclusive work culture within a globally renowned group
-* Private Health Insurance
-* Pension Plan
-* Paid Time Off
-* Training & Development
-
-Note: Benefits differ based on employee level.
-  
-  
-**About Capgemini**
-Capgemini is a global leader in partnering with companies to transform and manage their business by harnessing the power of technology. The Group is guided everyday by its purpose of unleashing human energy through technology for an inclusive and sustainable future. It is a responsible and diverse organization of over 340,000 team members in more than 50 countries. With its strong 55-year heritage and deep industry expertise, Capgemini is trusted by its clients to address the entire breadth of their business needs, from strategy and design to operations, fueled by the fast evolving and innovative world of cloud, data, AI, connectivity, software, digital engineering and platforms. The Group €22.5 billion in revenues in 2023.
-  
-  
-https://www.capgemini.com/us-en/about-us/who-we-are/","IT Services and IT Consulting","https://fr.linkedin.com/company/capgemini","https://media.licdn.com/dms/image/v2/D4E0BAQHIL3HctxNfvg/company-logo_100_100/B4EZokv7VQIUAQ-/0/1761553135376/capgemini_logo?e=2147483647&v=beta&t=zG4Rnn4ZR9lwfNpFaLXXm6DKX3XwtS0cYTIC2dDtWfg","","","","","","","","","","",""
-"li-4505709072","linkedin","https://www.linkedin.com/jobs/view/4505709072","","Agentic AI Research & Development Intern","MacroEdtech™","Pune District, Maharashtra, India","2026-12-30","","","","","","",False,"","","","","","","https://in.linkedin.com/company/macroedtech","","","","","","","","","","","",""
-"li-4505399463","linkedin","https://www.linkedin.com/jobs/view/4505399463","","DeltaV Engineer","Etech Group","Pune Division, Maharashtra, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","","At E Tech Group, joining our team means joining a group of passionate and forward-thinking experts. We’re one of the largest engineering and system integration firms in the United States providing value for our clients through IT automation and control solutions for more than 30 years to the Life Sciences, Mission Critical, Metals & Mining, Warehousing & Distribution, and CPG/Food & Beverage industries. Our national and global scale allows us to help our clients develop and implement standardized solutions at any of their facilities regardless of physical location or the local resources available at that site.
-  
-  
-We are seeking a
-**Senior DeltaV/PLC Engineer**
-to be responsible for leading or contributing to detailed hardware and software design of process automation control systems projects. This includes defining architecture requirements, developing detailed software design specifications, programming PLC and SCADA applications, configuring thin client server applications, configuring process-based historian databases, tuning control loops, providing control system startup and commissioning services, troubleshooting existing control systems and providing control system qualifications. This a fantastic opportunity to lead/work on projects from concept through commissioning phases.
-  
-  
-****You Will:****
-
-* Provide application/control systems design and development for systems of varying complexity
-* Develop and evaluate alternative system solutions that meet stated requirements
-* Modifies program/system logic involving multiple systems and subsystems
-* Develop proficiency in several programming languages and control device networks for PLCs, PCs
-* Interact with customers to gain an understanding of the business environment. Defines scope, plans, and deliverables for assigned work
-* Work successfully in a team environment; focused strongly on customer service and continuous improvement
-* Be an ambassador who embodies our Core Values, prioritizing the success of E Tech Group, our clients, and the professional development of our associates.
-
-****You Have:****
-
-* Bachelor’s Degree in Engineering or related Engineering fields.
-* 5+ years of experience, or equivalent combination of education
-* Consulting experience
-* Proficiency in troubleshooting control systems and an understanding of process controls
-* Delta V experience
-* Rockwell experience with products such as: ControlLogix, CompactLogix, PlantPAx, Factory Talk Software Suite, Studio 5000, PLC5, SLC500, RSView, PanelView Plus, etc.
-* Other PLC platform experience (GE, Siemens, Modicon)
-* Other SCADA and HMI package experience (Proficy and Wonderware)
-* Experience implementing detailed control system electrical design packages
-* Working knowledge of control system networks (Ethernet, ControlNet, DeviceNet, etc.)
-* Understanding of Biopharmaceutical processes, GMP and validation
-* Knowledge of S88 Batch standards and experience implementing batch systems
-* Instrumentation experience
-* Excellent written and verbal communication skills
-* A DNA comprised of collaboration and teamwork.
-
-Apply for this position
-  
-  
-At E Tech Group, joining our team means joining a group of passionate and forward-thinking experts. We’re one of the largest engineering and system integration firms in the United States providing value for our clients through IT automation and control solutions for more than 30 years to the Life Sciences, Mission Critical, Metals & Mining, Warehousing & Distribution, and CPG/Food & Beverage industries. Our national and global scale allows us to help our clients develop and implement standardized solutions at any of their facilities regardless of physical location or the local resources available at that site.
-  
-  
-We are seeking a
-**Senior DeltaV/PLC Engineer**
-to be responsible for leading or contributing to detailed hardware and software design of process automation control systems projects. This includes defining architecture requirements, developing detailed software design specifications, programming PLC and SCADA applications, configuring thin client server applications, configuring process-based historian databases, tuning control loops, providing control system startup and commissioning services, troubleshooting existing control systems and providing control system qualifications. This a fantastic opportunity to lead/work on projects from concept through commissioning phases.
-  
-  
-****You Will:****
-
-* Provide application/control systems design and development for systems of varying complexity
-* Develop and evaluate alternative system solutions that meet stated requirements
-* Modifies program/system logic involving multiple systems and subsystems
-* Develop proficiency in several programming languages and control device networks for PLCs, PCs
-* Interact with customers to gain an understanding of the business environment. Defines scope, plans, and deliverables for assigned work
-* Work successfully in a team environment; focused strongly on customer service and continuous improvement
-* Be an ambassador who embodies our Core Values, prioritizing the success of E Tech Group, our clients, and the professional development of our associates.
-
-****You Have:****
-
-* Bachelor’s Degree in Engineering or related Engineering fields.
-* 5+ years of experience, or equivalent combination of education
-* Consulting experience
-* Proficiency in troubleshooting control systems and an understanding of process controls
-* Delta V experience
-* Rockwell experience with products such as: ControlLogix, CompactLogix, PlantPAx, Factory Talk Software Suite, Studio 5000, PLC5, SLC500, RSView, PanelView Plus, etc.
-* Other PLC platform experience (GE, Siemens, Modicon)
-* Other SCADA and HMI package experience (Proficy and Wonderware)
-* Experience implementing detailed control system electrical design packages
-* Working knowledge of control system networks (Ethernet, ControlNet, DeviceNet, etc.)
-* Understanding of Biopharmaceutical processes, GMP and validation
-* Knowledge of S88 Batch standards and experience implementing batch systems
-* Instrumentation experience
-* Excellent written and verbal communication skills
-* A DNA comprised of collaboration and teamwork.
-
-Apply for this position","Software Development","https://au.linkedin.com/company/etech-group","https://static.licdn.com/aero-v1/sc/h/aajlclc14rr2scznz5qm2rj9u","","","","","","","","","","",""
-"li-4507517524","linkedin","https://www.linkedin.com/jobs/view/4507517524","","Senior Testing Lead - Automation, Performance, Security & Functional QA","PETADATA","Hyderabad, Telangana, India","2026-12-30","fulltime","","","","","",False,"mid-senior level","","","divyam@petadata.ai","**Position: Senior Testing Lead - Automation, Performance, Security & Functional QA**
-**Location: Hyderabad ( 8 PM to 5 AM IST)**
-**Work Type: Full-Time/Onsite**
-**Experience: 8+ Years**
-**PETADATA is looking for a highly experienced Senior Testing Lead with 8+ years of experience to own the overall quality strategy, build and scale test automation, and lead functional, performance, security, API, and data-validation testing for a data migration platform operating across cloud and on-premise environments.**
-**Roles & Responsibilities**
-**Quality Strategy & Leadership**
-
-* Own and define the overall QA and testing strategy across functional, automation, performance, security, and data-integrity testing.
-* Establish quality gates, release criteria, testing standards, metrics, and reporting.
-* Identify and prioritize testing efforts based on business and technical risk, especially data-correctness risks.
-* Build and manage the quality function with minimal supervision.
-* Mentor developers and QA engineers and promote a quality-first engineering culture.
-* Partner closely with Engineering, DevOps, Architecture, Security, and Implementation teams.
-
-**Test Automation**
-
-* Design and build test automation frameworks from scratch.
-* Develop automated UI, API, integration, and regression testing solutions.
-* Use tools such as Playwright, Cypress, Selenium, and REST/API automation frameworks.
-* Integrate automated testing into CI/CD pipelines.
-* Build scalable regression suites that improve release velocity and confidence.
-* Use programming languages such as Python, JavaScript/TypeScript, or Java for automation.
-
-**Functional & Migration Testing**
-
-* Own end-to-end functional testing across supported CRM platforms and migration scenarios.
-* Test standard and custom objects, relationships, transformations, mappings, and edge cases.
-* Design test scenarios based on real-world customer data migration use cases.
-* Validate migration correctness from source to destination.
-* Test multi-tenant behavior, configuration, and tenant data isolation.
-* Identify defects and ensure issues are properly investigated, resolved, and prevented from recurring.
-
-**Data Validation & Integrity**
-  
-  
-
-* Build automated source-to-target data validation frameworks.
-* Validate:
-
-+ Record counts
-+ Field-level accuracy
-+ Data mappings
-+ Relationships and associations
-+ Transformations
-+ Deduplication
-+ Overall data integrity
-
-* Use SQL and programmatic validation techniques to verify migration results.
-* Ensure migrated customer data remains complete, accurate, and consistent.
-
-**Performance Testing**
-
-* Design and execute load, stress, scalability, and performance testing.
-* Test large data volumes and high numbers of concurrent migrations.
-* Establish performance baselines, benchmarks, and SLAs.
-* Identify performance bottlenecks and work with Engineering and Architecture teams to resolve them.
-* Use tools such as k6, JMeter, Gatling, or Locust.
-* Integrate appropriate performance testing into the CI/CD pipeline.
-
-**Security Testing**
-
-* Perform and coordinate security testing across the application and platform.
-* Test tenant isolation and ensure no cross-tenant data access is possible.
-* Validate authentication and authorization controls.
-* Perform input validation and abuse-case testing.
-* Integrate SAST, DAST, and vulnerability scanning into CI/CD.
-* Coordinate penetration testing with internal security teams and external security vendors.
-* Support security and compliance requirements such as SOC 2 and ISO 27001 through appropriate testing evidence.
-
-**Technical Quality & Delivery**
-
-* Ensure software is secure, scalable, reliable, and production-ready.
-* Establish automated quality checks throughout the development lifecycle.
-* Collaborate with developers to identify defects early.
-* Review testing approaches and improve overall engineering quality.
-* Support both cloud and on-premise deployments.
-* Help establish reliable test environments using cloud, containers, and infrastructure automation.
-
-**Note: Should be highly self-directed, comfortable building the QA function from the ground up, and able to work effectively with distributed engineering teams across required time zones.**
-**Note: Should be able to work independently and work in USA time zones**
-**Required Skills**
-
-* 8+ years of professional QA / Test Engineering experience.
-* Strong experience leading QA strategy and quality engineering for software products.
-* Strong hands-on experience building test automation frameworks from scratch.
-* Proficiency with Playwright, Cypress, and/or Selenium.
-* Strong API and REST testing experience.
-* Strong programming experience with Python, JavaScript/TypeScript, or Java.
-* Hands-on experience integrating automated testing into CI/CD pipelines.
-* Experience with functional, integration, regression, and end-to-end testing.
-* Strong experience with performance/load testing using JMeter, k6, Gatling, Locust, or similar tools.
-* Working knowledge of security testing, including OWASP, authentication, authorization, tenant isolation, SAST, DAST, and vulnerability scanning.
-* Strong SQL and data-validation experience.
-* Experience validating source-to-target data integrity across multiple systems.
-* Strong understanding of data migration, ETL, integration, or data-intensive applications.
-* Experience testing multi-tenant SaaS applications.
-* Experience with cloud platforms such as AWS, Azure, or GCP.
-* Experience with on-premise/customer-deployed software is preferred.
-* Experience with Salesforce, HubSpot, Zoho, or similar CRM platforms is a plus.
-* Familiarity with Docker, containers, and IaC is a plus.
-* Exposure to chaos/resilience testing or contract testing is a plus.
-* Experience supporting SOC 2 / ISO 27001 or other compliance audits is preferred.
-* Strong problem-solving, communication, leadership, ownership, and decision-making skills.
-* Ability to independently establish testing processes, frameworks, quality standards, and release criteria.
-
-**Education**
-**Bachelor s degree in Computer Science, Information Technology, Engineering, or a related field is preferred.**
-**Candidates must attend phone/video calls and in-person interviews as required. After selection, candidates will undergo background checks on Education and Experience.**
-**Please email your resume to divyam@petadata.ai**
-**After carefully reviewing your experience and skills, one of our HR team members will contact you about the next steps.**","Technology, Information and Internet","https://www.linkedin.com/company/petadata","https://media.licdn.com/dms/image/v2/D560BAQFsYGtaiOhCAw/company-logo_100_100/B56ZWMTfFzHQAQ-/0/1741815675083/petadata_logo?e=2147483647&v=beta&t=qMyQmcg0I-6pSPPFhchAtFueGoFtKAv9qkJVUjrndW8","","","","","","","","","","",""
+**All candidates must be willing to sign a strict mutual NDA prior to the technical screen.**","Marketing Services","https://in.linkedin.com/company/mennrtel","https://media.licdn.com/dms/image/v2/D560BAQGNnNKT587_QA/company-logo_100_100/company-logo_100_100/0/1706167166846/mennrtel_logo?e=2147483647&v=beta&t=B8aEZZJf85SsnvOBZ7yxg3ZiJMIPeiTPhwG5wvpYwrY","","","","","","","","","","",""
+"li-4507368139","linkedin","https://www.linkedin.com/jobs/view/4507368139","","Specialist - Digital & AI Project","Nordex Group","Chennai, Tamil Nadu, India","2026-12-31","","","","","","",False,"","","","","","","https://de.linkedin.com/company/nordex","","","","","","","","","","","",""
+"li-4507559044","linkedin","https://www.linkedin.com/jobs/view/4507559044","","Technical Architect - .Net + React.Js/Angular + Azure","WinWire","Greater Bengaluru Area","2026-12-31","","","","","","",False,"","","","","","","https://www.linkedin.com/company/winwire","","","","","","","","","","","",""
